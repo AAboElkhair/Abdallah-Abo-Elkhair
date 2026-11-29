@@ -1,5 +1,156 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/</link><description>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</description><language>ar</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/feed.xml" rel="self" type="application/rss+xml"/><item><title>ISO 19650 لمخططي المعدات: من يطلب ماذا، وأين تُحفظ المعلومات</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/iso-19650-basics-for-equipment-planners/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/iso-19650-basics-for-equipment-planners/</guid><pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate><description>ينظّم ISO 19650 معلومات BIM عبر المتطلبات والخطط وبيئة البيانات المشتركة. نوضح ما يحتاج مخططو المعدات معرفته عن كل منها.</description><category>ISO 19650</category><category>BIM</category><category>إدارة المعلومات</category><category>تخطيط المعدات الطبية</category><content:encoded><![CDATA[<p>بيانات المعدات لا تفيد إلا إذا طلبها الشخص المناسب في الوقت المناسب وبصيغة يستطيع الآخرون الوصول إليها. وISO 19650 هو الإطار الذي ينظّم ذلك تمامًا. لا يلزمك إتقان المعيار لتعمل جيدًا داخله، لكن يلزمك أن تعرف مصطلحاته.</p>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/</link><description>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</description><language>ar</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/feed.xml" rel="self" type="application/rss+xml"/><item><title>مراجعة ISO 19650: ما الذي يتابعه مخططو المعدات</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/iso-19650-revision-equipment-planners/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/iso-19650-revision-equipment-planners/</guid><pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate><description>تقترح مسودات ISO 19650 الجديدة عملية واحدة لعمر الأصل كله وأسماء جديدة لوثائق مألوفة. ما المقترح، وما الساري حاليًا، وما الذي تفعله الآن.</description><category>ISO 19650</category><category>BIM</category><category>إدارة المعلومات</category><category>تخطيط المعدات الطبية</category><content:encoded><![CDATA[<p>ثلاثة مصطلحات مألوفة قد تحمل قريبًا أسماء جديدة: BIM execution plan وEIR وTIDP. مراجعة ISO 19650 ما زالت مسودة، فلا شيء يتغير في تعاقدك اليوم، لكن يفيدك أن تعرف إلى أين يتجه النص.</p>
+<h2>أين وصلت المراجعة</h2>
+<p>تدرج ISO إصدارات جديدة من الأجزاء 1 و2 و3 بصفة <strong>Draft International Standards</strong>. فُتح باب التعليق على مسودتي الجزأين 1 و2 في 10 مارس 2026، ثم تبعتهما مسودة الجزء 3.</p>
+<p>الإصدارات المنشورة ما زالت سارية. تسجل ISO أن ISO 19650-1:2018 روجع وأُكد في 2024، وذكرت إحاطة BSI وnima عن المسودات أن إصدارات 2018 باقية كما هي.</p>
+<p>والتوقيت لم يُحسم. يفيد ملخصان من القطاع بأن ISO نقلت المسودات لاحقًا إلى مرحلة «decision for new DIS ballot»، وهو ما يشير إلى جولة تصويت أخرى على المسودة. وكانت التوقعات السابقة تتراوح بين أواخر 2026 و2027. تعامل مع أي تاريخ على أنه مبدئي، وراجع صفحات ISO لمعرفة الحالة الحالية.</p>
+<h2>خمسة مقترحات تستحق المتابعة</h2>
+<p><img loading="lazy" alt="إنفوجرافيك: التغييرات المقترحة في ISO 19650 مقارنة بين البنية والمصطلحات المنشورة ومقترحات المسودة" src="images/iso-19650-revision-equipment-planners-changes-ar.webp" /></p>
+<p><strong>1. عملية واحدة لعمر الأصل كله.</strong> حاليًا يغطي الجزء 2 مرحلة التسليم، ويغطي الجزء 3 مرحلة التشغيل. ومن المقرر أن تحل مسودة الجزء 2 محل الاثنين بعملية واحدة لإدارة المعلومات.</p>
+<p><strong>2. الجزء 3 يصبح إرشادًا.</strong> تقدم مسودة الجزء 3 إرشادات لتطبيق العملية التي يشترطها الجزء 2.</p>
+<p><strong>3. أسماء جديدة لوثائق مألوفة.</strong> هذه مقترحات المسودة:</p>
+<ul>
+<li><strong>بدل BIM execution plan (BEP):</strong> المقترح هو <em>Information production plan</em>.</li>
+<li><strong>بدل Exchange information requirements (EIR):</strong> المقترح هو <em>Information production requirements</em>.</li>
+<li><strong>بدل خطط تسليم المعلومات TIDP وMIDP:</strong> المقترح هو <em>Information production schedule</em>.</li>
+</ul>
+<p><strong>4. أسماء الأطراف باقية، وفريق جديد يظهر.</strong> ذكرت مجموعة العمل أنها لا تقترح تغيير أسماء الأطراف، مثل appointing party وappointed parties. لكنها تقترح <strong>information management team</strong> على مستوى المؤسسة ومستوى المشروع.</p>
+<p><strong>5. روابط أوضح بمعايير ذات صلة.</strong> من المقرر أن يشير الجزء 1 إلى ISO 7817-1 الخاص بـ <strong>level of information need</strong>، وإلى ISO 29481-1 الخاص بـ <strong>information delivery manual</strong>.</p>
+<h2>ماذا قد يعني ذلك لتخطيط المعدات</h2>
+<p>تعيش معلومات المعدات طويلًا بعد التسليم. فقائمة معدات الغرفة تبدأ وثيقة تخطيط، ثم تغذي المشتريات والتركيب، وتنتهي في سجلات الفريق الذي يصون الأصل. والعملية الواحدة لعمر الأصل تضع هذه السلسلة في إطار واحد. وهذا سبب لأن يسأل المخططون مبكرًا عن بيانات المعدات التي سيحتاجها المشغّل، لا عما يجب أن تظهره مرحلة التصميم فقط.</p>
+<p>والإشارة إلى level of information need تدفع في الاتجاه نفسه. حدد الغرض من كل تبادل، ثم اطلب الهندسة والخصائص والوثائق التي يتطلبها ذلك الغرض. فمراجعة المشتريات وسجل الأصول نادرًا ما يحتاجان الحقول نفسها.</p>
+<p>هذه قراءات عملية لمقترحات مسودة، وليست متطلبات في أي معيار منشور.</p>
+<h2>أسئلة لاجتماع المشروع القادم</h2>
+<ul>
+<li>ما أجزاء ISO 19650 وإصداراته التي يستند إليها التعاقد؟</li>
+<li>إذا نُشر إصدار جديد أثناء المشروع، فهل يعتمده العقد تلقائيًا أم بتغيير متفق عليه فقط؟</li>
+<li>ما مخرجات المعدات التي ستتأثر بتغيير المصطلحات؟</li>
+<li>هل تظهر احتياجات المشغّل من المعلومات في المتطلبات الحالية، أم احتياجات فريق التصميم فقط؟</li>
+</ul>
+<h2>ما الذي تفعله الآن</h2>
+<ul>
+<li><strong>اعمل بالإصدار المذكور في تعاقدك.</strong> المسودة لا تحل محله.</li>
+<li><strong>أجّل إعادة تسمية القوالب.</strong> يمكن أن تتغير المصطلحات بين المسودة والنص النهائي.</li>
+<li><strong>أعدّ خريطة مصطلحات.</strong> احصر أماكن ظهور BEP وEIR وTIDP وMIDP في العقود والقوالب وخصائص النموذج وتسمية الملفات.</li>
+<li><strong>تتبّع بيانات المعدات حتى التسليم.</strong> دوّن من يطلبها، ومن ينتجها، ومتى تُراجع، وأين تنتهي.</li>
+<li><strong>كلّف شخصًا بمتابعة الحالة.</strong> شخص محدد يراجع صفحات ISO وهيئات المعايير الوطنية أفضل من فريق يعتمد على ملخصات وسائل التواصل.</li>
+</ul>
+<h2>الخلاصة</h2>
+<p>اتجاه المسودات واضح: إدارة معلومات على امتداد عمر الأصل كله، بلغة عملية أبسط. أما الصياغة والتواريخ فليست نهائية. استمر في التسليم وفق الإصدارات الحالية، واستغل وقت الانتظار لتعرف مسار معلومات معداتك.</p>
+<h2>المصادر</h2>
+<ul>
+<li><a href="https://www.iso.org/standard/89703.html" target="_blank" rel="noopener">ISO: ISO/DIS 19650-1</a> و<a href="https://www.iso.org/standard/89704.html" target="_blank" rel="noopener">ISO/DIS 19650-2</a> و<a href="https://www.iso.org/standard/90358.html" target="_blank" rel="noopener">ISO/DIS 19650-3</a></li>
+<li><a href="https://www.iso.org/standard/68078.html" target="_blank" rel="noopener">ISO: ISO 19650-1:2018</a></li>
+<li><a href="https://standards.iteh.ai/catalog/standards/cen/13c07545-2026-44c2-835a-c11c0e19fc5c/pren-iso-19650-1" target="_blank" rel="noopener">iTeh Standards: prEN ISO 19650-1 catalogue entry</a></li>
+<li><a href="https://pages.bsigroup.com/ISO-19650-Revision-Webinar" target="_blank" rel="noopener">BSI: Understanding the ISO 19650 revision (webinar page)</a></li>
+<li><a href="https://wearenima.im/proposed-changes-to-iso-19650-outlined-in-bsi-nima-webinar/" target="_blank" rel="noopener">nima: Proposed changes to ISO 19650 outlined in BSI/nima webinar</a></li>
+<li><a href="https://digitalconstructionplus.com/the-future-of-19650-is-in-your-hands/" target="_blank" rel="noopener">Digital Construction Plus: The future of 19650 is in your hands</a></li>
+<li><a href="https://help.plannerly.com/en/article/137-understanding-the-proposed-iso-19650-revisions" target="_blank" rel="noopener">Plannerly: Understanding the proposed ISO 19650 revisions</a></li>
+<li><a href="https://jcvirtualpm.co.uk/2026/10/12/iso-19650-revision-2026-what-is-changing-and-when/" target="_blank" rel="noopener">JC Virtual PMs: The ISO 19650 revision, what is changing</a></li>
+</ul>]]></content:encoded></item><item><title>LOD في BIM للمنشآت الصحية: ماذا تعني 300 و350 و400 و500</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/lod-in-healthcare-bim-explained/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/lod-in-healthcare-bim-explained/</guid><pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate><description>LOD 500 ليس درجة أعلى من LOD 400. ماذا يعني كل مستوى تطوير، وما الذي لا يغطيه، وكيف تكتب متطلبًا واضحًا لنمذجة المعدات.</description><category>LOD</category><category>BIM للمنشآت الصحية</category><category>تخطيط المعدات الطبية</category><category>معايير BIM</category><content:encoded><![CDATA[<p>عبارة «سلّموا النموذج بمستوى LOD 500» تبدو كأنها طلب لأفضل نموذج ممكن. لكن المواصفة تقول غير ذلك: LOD 500 لا يدل على مستوى أعلى من LOD 400. وإذا أساء فريق المشروع قراءة هذا السطر، فقد يذهب جهد نمذجة المعدات إلى المكان الخطأ.</p>
+<h2>ماذا يقيس LOD</h2>
+<p>في وثائق AIA وفي BIMForum LOD Specification يعني LOD <strong>مستوى التطوير</strong> (Level of Development) وليس مستوى التفصيل (Level of Detail). ويوضح إصدار 2025 الفرق: مستوى التفصيل هو مقدار التفاصيل الموجودة في عنصر النموذج، أما مستوى التطوير فهو مدى نضج التفكير في هندسة العنصر، وبالتالي مدى إمكانية اعتماد الآخرين عليه.</p>
+<p>وتترتب على ذلك ثلاث قواعد:</p>
+<ul>
+<li>ينطبق LOD على <strong>عناصر النموذج</strong>. والنموذج الذي يحقق مرحلة من مراحل المشروع يضم عادة مزيجًا من المستويات.</li>
+<li>لا يوجد تطابق صارم بين مستويات LOD ومراحل التصميم. فريق المشروع هو من يحدد ما تحتاجه كل مرحلة.</li>
+<li>متطلبات LOD حدود دنيا.</li>
+</ul>
+<h2>المستويات من خلال مثال واحد</h2>
+<p>التعريفات التالية ملخصة من المواصفة. أما المثال في كل مستوى، وهو كشاف عمليات مثبت في السقف، فهو للتوضيح وليس نصًا من المواصفة.</p>
+<ul>
+<li><strong>المستوى LOD 100:</strong> رمز أو تمثيل عام، وكل ما يُستنتج منه تقريبي. <em>مثال:</em> علامة تدل على أن الغرفة تحتاج كشافًا.</li>
+<li><strong>المستوى LOD 200:</strong> عنصر عام يمكن التعرف عليه، بحجم وشكل وموقع واتجاه تقريبية. <em>مثال:</em> كشاف عام قرب موضعه.</li>
+<li><strong>المستوى LOD 300:</strong> كما صُمّم، ويمكن قياس الكمية والحجم والشكل والموقع والاتجاه. <em>مثال:</em> الموضع والأبعاد التصميمية.</li>
+<li><strong>المستوى LOD 350:</strong> يضيف إمكانية قياس الواجهات مع العناصر المجاورة أو المعتمدة. <em>مثال:</em> تثبيت السقف ووصلات الخدمات جاهزة للتنسيق.</li>
+<li><strong>المستوى LOD 400:</strong> تفاصيل كافية للتصنيع والتجميع والتركيب. <em>مثال:</em> تفاصيل الدعم والتثبيت بمستوى Shop Drawings.</li>
+</ul>
+<p><img loading="lazy" alt="إنفوجرافيك: المستويات من LOD 100 إلى 400 كدرجات متصاعدة من التطوير الهندسي، وLOD 500 منفصل بوصفه سجلًا للحالة المنفذة أو القائمة" src="images/lod-in-healthcare-bim-explained-ladder-ar.webp" /></p>
+<p>نقطتان تستحقان الانتباه. يشير إصدار 2025 إلى أن محتوى LOD 300 ليس بالضرورة خاليًا من التعارضات. وقد أضاف BIMForum المستوى LOD 350 لأن الفرق احتاجت عناصر مطورة بما يكفي للتنسيق التفصيلي بين التخصصات. وفي فراغ سقف مزدحم بالأذرع المعلقة والكشافات ومجاري الهواء والحديد، يصنع هذا الفرق أثرًا حقيقيًا.</p>
+<p>أما LOD 400 فهو مستوى للتصنيع. ويلاحظ إصدار 2025 أن معظم النماذج تحتوي على عدد قليل من عناصر LOD 400 أو لا تحتوي عليها إطلاقًا، فلا تطلبه إلا حيث سيستخدمه أحد.</p>
+<h2>LOD 500 سؤال مختلف</h2>
+<p>LOD 500 تمثيل لحالة <strong>قائمة أو منفذة</strong> (as-constructed)، يُبنى من خلال المعاينة أو التحقق الميداني أو الاستكمال (interpolation). فهو يصف مصدر المعلومة، ولا يعني أن الهندسة أغنى.</p>
+<p>كما أنه لا يحدد دقة هذا السجل. تنص المواصفة على وجوب ذكر مستوى الدقة أو إرفاقه بعنصر النموذج، ويشير BIMForum في ذلك إلى مواصفة Level of Accuracy (LOA) الصادرة عن U.S. Institute of Building Documentation (USIBD). عبارة «As-Built LOD 500» دون دقة محددة تترك أهم سؤال بلا إجابة.</p>
+<h2>الهندسة ليست بيانات الأصل</h2>
+<p>قد يكون الشكل دقيقًا وفارغًا من المعلومات. فنظام LOD لا يتناول المعلومات النصية والرقمية مثل الشركة المصنعة ورقم الطراز والضمان. ويوصي إصدار 2024 بربطه بأدوات مثل COBie أو Information Delivery Specification (IDS) من buildingSMART. كذلك تنص إرشادات AIA على أن المعلومات غير الرسومية اختيارية أيًا كان LOD المحدد في جدول عناصر النموذج، فاتفقوا عليها صراحة.</p>
+<p>ويصف إصدار 2024 أيضًا المعيار ISO 7817-1 الخاص بـ <strong>level of information need</strong> بأنه مكمل لـ LOD وليس بديلًا مطابقًا له.</p>
+<h2>كيف تكتب المتطلب</h2>
+<p>استبدل بالسطر الواحد للنموذج كله مصفوفة قصيرة. ولكل مجموعة معدات اتفقوا على:</p>
+<ol>
+<li><strong>العنصر:</strong> ما المعدات والدعامات ووصلات الخدمات المشمولة.</li>
+<li><strong>المرحلة:</strong> متى يجب أن يصل كل بند إلى مستواه.</li>
+<li><strong>الغرض:</strong> فحص مساحة، أو تنسيق تعارضات، أو تصنيع، أو تسليم.</li>
+<li><strong>الهندسة:</strong> مستوى LOD اللازم لهذا الغرض.</li>
+<li><strong>البيانات:</strong> الخصائص المطلوبة في قائمة منفصلة.</li>
+<li><strong>المؤلف:</strong> من المسؤول عن كل عنصر.</li>
+<li><strong>الدقة:</strong> في LOD 500، التفاوت المسموح وطريقة التحقق منه.</li>
+</ol>
+<p>نادرًا ما يحتاج جهاز تصوير ثابت كبير وعربة متنقلة إلى الإجابة نفسها. وجّه التفاصيل حيث تعتمد عليها واجهة أو دعامة أو سجل تسليم.</p>
+<h2>الخلاصة</h2>
+<p>LOD وعد بمقدار ما يمكن الاعتماد على العنصر. حدده لكل عنصر ولكل غرض، واطلب البيانات منفصلة، وتعامل مع LOD 500 بوصفه سجلًا متحققًا منه بدقة معلنة، لا درجة ممتازة.</p>
+<h2>المصادر</h2>
+<ul>
+<li><a href="https://bimforum.org/wp-content/uploads/2026/01/LOD-Spec-2025-Part-I-Official.pdf" target="_blank" rel="noopener">BIMForum: Level of Development Specification, 2025 edition, Part I</a></li>
+<li><a href="https://bimforum.org/wp-content/uploads/2024/11/LOD-Spec-2024-Part-I-official-English.pdf" target="_blank" rel="noopener">BIMForum: Level of Development Specification, 2024 edition, Part I</a></li>
+<li><a href="https://bimforum.org/wp-content/uploads/2023/01/Supplement-to-LOD-Spec-2021-2022-12-29.pdf" target="_blank" rel="noopener">BIMForum: LOD Specification 2021 Supplement, December 2022</a></li>
+<li><a href="https://assets.aiacontracts.com/ctrzdweb02/zdpdfs/digital-practice-docs_guide.pdf" target="_blank" rel="noopener">AIA Contract Documents: Digital Documents Guide</a></li>
+</ul>]]></content:encoded></item><item><title>هل الغرفة جاهزة؟ قائمة تحقق قبل تركيب المعدات الطبية</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/pre-installation-checklist-medical-equipment-rooms/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/pre-installation-checklist-medical-equipment-rooms/</guid><pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate><description>قائمة تحقق عملية لغرف المعدات الطبية قبل التركيب: المسؤوليات، ومسار التوريد، والإنشاءات، والخدمات، ومراجعات السلامة، والتسليم.</description><category>تخطيط المعدات الطبية</category><category>التركيب</category><category>Commissioning</category><category>تخطيط المستشفيات</category><content:encoded><![CDATA[<p>قد يُطلب الجهاز ويُصنّع ويُشحن في موعده، ثم لا يجد مكانًا يذهب إليه. باب ضيق، أو مصدر كهرباء ناقص، أو متطلب سلامة لم يُراجع، قد يظهر يوم التوريد حين يكون إصلاحه أصعب. فحص ما قبل التركيب يقدّم هذه الأسئلة إلى وقت مبكر.</p>
+<p><img loading="lazy" alt="إنفوجرافيك: ست بوابات للجاهزية قبل التوريد: المسؤولية، والمسار، والإنشاءات، والخدمات، ومراجعات السلامة، والتسليم" src="images/pre-installation-checklist-medical-equipment-rooms-gates-ar.webp" /></p>
+<h2>1. حدد مسؤولًا عن كل بند</h2>
+<p>تجهيز الموقع عمل مشترك، والثغرات تظهر بين التخصصات. ويطلب جزء تخطيط المعدات في International Health Facility Guidelines (iHFG) إعداد مصفوفة مسؤوليات، تُدرج فيها خدمات مثل الغازات الطبية والتأريض والكهرباء والسباكة والأنظمة الميكانيكية أمام الأطراف. وقد تضع رسومات الشركة المصنعة لتخطيط الموقع تجهيزه على عاتق العميل. اقرأ الرسومات والعقد لكل بند رئيسي، ثم سجل من يصمم ومن ينفذ ومن يعتمد.</p>
+<h2>2. تحقق من مسار التوريد</h2>
+<p>افحص المسار كاملًا من نقطة التفريغ حتى الموضع النهائي:</p>
+<ul>
+<li>العرض والارتفاع الصافيان للأبواب والممرات والأسقف، بما فيها المنعطفات.</li>
+<li>أبعاد كابينة المصعد وحمولته حين ينتقل الجهاز بين الأدوار.</li>
+<li>وزن الحمولة مع عربات النقل ومعدات الرفع، مقارنة بقدرة أرضيات المسار.</li>
+<li>مساحة التفريغ، والعوائق الواجب إزالتها قبل وصول مركبة النقل.</li>
+</ul>
+<p>استخدم أبعاد الشحن من المورد، فقد تختلف عن مساحة الجهاز بعد التركيب. وخطط أيضًا للتوريد التالي: تنصح مذكرة مباني قديمة من NHS لأقسام التصوير (2001) بتخطيط الغرف لاستبدال الأجهزة، وتذكر إرشادات الرنين المغناطيسي البريطانية الحالية الاستبدال ضمن أسباب توفير باب كبير.</p>
+<h2>3. طابق الإنشاءات والخدمات مع بيانات الطراز نفسه</h2>
+<ul>
+<li><strong>الأرضية:</strong> قدرة التحمل والاستواء والتشطيب. وتأكد من مقاومة الخرسانة قبل تثبيت الـ anchors.</li>
+<li><strong>السقف والحوائط:</strong> دعامات القضبان والأذرع المعلقة والكشافات، بمراجعة مهندس إنشائي.</li>
+<li><strong>الكهرباء:</strong> الجهد، والتفاوت المسموح، والقدرة، ونوع التوصيلة، والتأريض، وأي مصدر احتياطي.</li>
+<li><strong>البيانات:</strong> عدد نقاط الشبكة ومواقعها، وأي وصول للدعم عن بُعد.</li>
+<li><strong>البيئة:</strong> حدود الحرارة والرطوبة والانبعاث الحراري من المورد.</li>
+<li><strong>المياه والصرف:</strong> حيث يحتاجها الجهاز، بالجودة المطلوبة.</li>
+</ul>
+<p>استخدم وثائق تخطيط الموقع الخاصة بالطراز المطلوب فعلًا. رسومات طراز آخر مرجع للاسترشاد وليست مواصفة. وفي المباني القائمة تأكد مبكرًا من قدرة الإنشاءات والخدمات على استيعاب الأجهزة الجديدة.</p>
+<h2>4. أنهِ مراجعات السلامة مبكرًا</h2>
+<p>هذه البنود تحتاج متخصصين في مرحلة التصميم، لا يوم التوريد:</p>
+<ul>
+<li><strong>الإشعاع المؤين.</strong> يجب أن يحدد الحماية الإشعاعية متخصص مؤهل في الفيزياء الإشعاعية وفق اللوائح المحلية. وتنصح إرشادات NHS بطلب مشورة الحماية من الإشعاع مبكرًا في التصميم.</li>
+<li><strong>الرنين المغناطيسي MRI.</strong> تضع إرشادات MHRA البريطانية خبير سلامة رنين (MR Safety Expert) ضمن فريق المشروع، وتشترط منطقة دخول محكوم. خطط مع الشركة المصنعة لمسار تنفيس الـ quench إلى خارج المبنى وللعزل الراديوي (RF screening).</li>
+<li><strong>الغازات الطبية.</strong> تضع إرشادات NHS (HTM 02-01) شبكات الأنابيب الجديدة أو المعدلة تحت إشراف Medical Gas Safety Group. وتحتاج الشبكات إلى اختبار وتحقق واعتماد قبل الاستخدام.</li>
+</ul>
+<p>القانون المحلي ومتطلبات الجهة الصحية المختصة تتقدم على أي إرشاد مذكور هنا.</p>
+<h2>5. خطط للاستلام قبل وصول الجهاز</h2>
+<p>التركيب ليس خط النهاية. اتفقوا مسبقًا على:</p>
+<ul>
+<li>اختبارات الاستلام والتشغيل المطلوبة، ومن ينفذها ومن يشهدها. وفي الرنين المغناطيسي تنصح إرشادات MHRA بشدة باختبار استلام مستقل قبل الاستخدام السريري.</li>
+<li>الوثائق المطلوب تسليمها: الشهادات والضمانات وكتيبات التشغيل والصيانة.</li>
+<li>تدريب المستخدمين والفنيين.</li>
+<li>طريقة تسجيل العيوب والأعمال المتبقية وإغلاقها.</li>
+</ul>
+<h2>قاعدة بسيطة لمراجعة الجاهزية</h2>
+<p>اعقد المراجعة مبكرًا بما يكفي لتعديل المبنى، وكررها قبل الإذن بالتوريد. صنّف كل بند: <strong>جاهز</strong>، أو <strong>غير جاهز</strong> مع مسؤول وتاريخ، أو <strong>لا ينطبق</strong> مع ذكر السبب. واطلب دليلًا مثل رسم أو سجل اختبار أو تأكيد موقع، بدل «نعم» شفهية.</p>
+<p>احفظ القائمة مع وثائق بيانات الغرفة ومخططها، حتى يؤدي أي تغيير متأخر في الجهاز إلى فحص جديد للمسار والإنشاءات والخدمات.</p>
+<h2>الخلاصة</h2>
+<p>تكون الغرفة جاهزة حين يستطيع الجهاز أن يصل إليها، ويستقر فيها، ويتصل بخدماتها، ويعمل فيها بأمان، ويُستلم فيها. تحقق من الخمسة قبل تثبيت موعد التوريد.</p>
+<h2>المصادر</h2>
+<ul>
+<li><a href="https://www.healthfacilityguidelines.com/ViewPDF/ViewIndexPDF/iHFG_part_q_complete" target="_blank" rel="noopener">International Health Facility Guidelines, Part Q: Equipment Planning Guidelines</a></li>
+<li><a href="https://www.gehealthcare.com/content/dam/gehc/global/support/site-planning/generic/interventional-imaging/discovery-igs-7x0/gehc-sp-igs7x0-4-108f.pdf" target="_blank" rel="noopener">GE HealthCare: example interventional system site-planning drawings</a></li>
+<li><a href="https://cdn.prod.website-files.com/67976287fdb6d0292d02d3be/67d1913e595f8ca4f2e44be6_CT13_14_Site%20Planning%20Guide.pdf" target="_blank" rel="noopener">AGITO Medical: example site planning guide for a relocatable CT</a></li>
+<li><a href="https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/958486/MRI_guidance_2021-4-03c.pdf" target="_blank" rel="noopener">MHRA: Safety guidelines for magnetic resonance imaging equipment in clinical use, fifth edition (2026)</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6744761/" target="_blank" rel="noopener">Surgical Neurology International (2019): design and implementation of an interventional MRI suite</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13109526/" target="_blank" rel="noopener">Insights into Imaging (2026): Swedish national recommendations for MR safety</a></li>
+<li><a href="https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_6_V1_DSSA.pdf" target="_blank" rel="noopener">NHS Estates: HBN 6, Facilities for diagnostic imaging and interventional radiology (2001)</a></li>
+<li><a href="https://www.england.nhs.uk/wp-content/uploads/2016/05/health-technical-memorandum-02-01-medical-gas-pipeline-systems-part-a-design-installation-validation-verification-aug-2026.pdf" target="_blank" rel="noopener">NHS England: HTM 02-01 Part A, Medical gas pipeline systems (2026 edition)</a></li>
+<li><a href="https://www.vhba.vic.gov.au/sites/default/files/2020-06/VHHSBA-Engineering-Guidelines-for-Healthcare-Facilities-Vol-6-Specialist-healthcare-provisions-20200530.pdf" target="_blank" rel="noopener">Victorian Health Building Authority: Engineering guidelines for healthcare facilities, Volume 6 (2020)</a></li>
+<li><a href="https://www.moh.gov.sa/Documents/HOSPITAL-COMMISSIONING-CHECKLISTS.pdf" target="_blank" rel="noopener">Saudi Ministry of Health: Hospital commissioning checklists (2020)</a></li>
+</ul>]]></content:encoded></item><item><title>ISO 19650 لمخططي المعدات: من يطلب ماذا، وأين تُحفظ المعلومات</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/iso-19650-basics-for-equipment-planners/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/iso-19650-basics-for-equipment-planners/</guid><pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate><description>ينظّم ISO 19650 معلومات BIM عبر المتطلبات والخطط وبيئة البيانات المشتركة. نوضح ما يحتاج مخططو المعدات معرفته عن كل منها.</description><category>ISO 19650</category><category>BIM</category><category>إدارة المعلومات</category><category>تخطيط المعدات الطبية</category><content:encoded><![CDATA[<p>بيانات المعدات لا تفيد إلا إذا طلبها الشخص المناسب في الوقت المناسب وبصيغة يستطيع الآخرون الوصول إليها. وISO 19650 هو الإطار الذي ينظّم ذلك تمامًا. لا يلزمك إتقان المعيار لتعمل جيدًا داخله، لكن يلزمك أن تعرف مصطلحاته.</p>
 <p>يعتمد هذا المقال على الإرشادات البريطانية المنشورة لدعم BS EN ISO 19650 (الجزء 1: المفاهيم، 2019، والجزء 2: عمليات تسليم المشروع، الطبعة الثالثة، 2020). وهو مدخل تعريفي وليس بديلًا عن المعيار أو وثائق المشروع. تحقق من الأجزاء والطبعات التي يستند إليها مشروعك فعلًا.</p>
 <h2>من هو من</h2>
 <p>تعرّف الإرشادات <strong>appointing party</strong> بأنها الجهة التي تقود المشروع أو إدارة الأصول. أما <strong>lead appointed party</strong> فهي المسؤولة عن تنسيق تبادل المعلومات بين فرق المهام، أو بين فريق التسليم والـ appointing party. وعمليًا يعمل مخطط المعدات عادة ضمن فريق مهام، وتمر المعلومات عبر الـ lead appointed party.</p>

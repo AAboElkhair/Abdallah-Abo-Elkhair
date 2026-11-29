@@ -1,5 +1,156 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/</link><description>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</description><language>en</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/feed.xml" rel="self" type="application/rss+xml"/><item><title>ISO 19650 for Equipment Planners: Who Asks for What, and Where It Lives</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/iso-19650-basics-for-equipment-planners/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/iso-19650-basics-for-equipment-planners/</guid><pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate><description>ISO 19650 organises BIM information through requirements, plans and a common data environment. Here is what equipment planners need to know about each.</description><category>ISO 19650</category><category>BIM</category><category>Information management</category><category>Medical equipment planning</category><content:encoded><![CDATA[<p>Equipment data is only useful if the right person asks for it, at the right time, in a form others can find. ISO 19650 is the framework that organises exactly that. You do not need to master the standard to work well inside it, but you do need to know its vocabulary.</p>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/</link><description>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</description><language>en</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/feed.xml" rel="self" type="application/rss+xml"/><item><title>ISO 19650 Revision: What Equipment Planners Should Watch</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/iso-19650-revision-equipment-planners/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/iso-19650-revision-equipment-planners/</guid><pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate><description>Draft revisions of ISO 19650 propose one whole-life process and new names for familiar documents. What is proposed, what still applies and what to do.</description><category>ISO 19650</category><category>BIM</category><category>Information management</category><category>Medical equipment planning</category><content:encoded><![CDATA[<p>BIM execution plan. EIR. TIDP. Three familiar terms could soon have new names. The revision of ISO 19650 is still a draft, so nothing changes in your appointment today, but it is worth knowing where the text is heading.</p>
+<h2>Where the revision stands</h2>
+<p>ISO lists new editions of Parts 1, 2 and 3 as <strong>Draft International Standards</strong>. Comment on the Part 1 and Part 2 drafts opened on 10 March 2026, and the Part 3 draft followed.</p>
+<p>The published editions remain current. ISO records that ISO 19650-1:2018 was reviewed and confirmed in 2024, and the BSI and nima briefing on the drafts said the 2018 editions remain in place.</p>
+<p>Timing is open. Two industry summaries report that ISO has since moved the drafts to the stage "decision for new DIS ballot", which points to another round of draft voting. Earlier expectations ranged from late 2026 into 2027. Treat any date as provisional and check the ISO pages for the live status.</p>
+<h2>Five proposals to watch</h2>
+<p><img loading="lazy" alt="Infographic: proposed ISO 19650 changes, comparing the published structure and terms with the draft proposals" src="images/iso-19650-revision-equipment-planners-changes.webp" /></p>
+<p><strong>1. One process for the whole asset life.</strong> Today, Part 2 covers the delivery phase and Part 3 the operational phase. The draft Part 2 is set to replace both with a single information management process.</p>
+<p><strong>2. Part 3 becomes guidance.</strong> The draft Part 3 gives guidelines for implementing the process required by Part 2.</p>
+<p><strong>3. Familiar documents get new names.</strong> These are the draft proposals:</p>
+<ul>
+<li><strong>BIM execution plan (BEP):</strong> proposed to become the <em>information production plan</em>.</li>
+<li><strong>Exchange information requirements (EIR):</strong> proposed to become <em>information production requirements</em>.</li>
+<li><strong>Task and master information delivery plans (TIDP, MIDP):</strong> proposed to become the <em>information production schedule</em>.</li>
+</ul>
+<p><strong>4. Party names stay, a new team appears.</strong> The working group has said it is not proposing to rename the parties, such as the appointing party and appointed parties. It does propose an <strong>information management team</strong> at organisation and project level.</p>
+<p><strong>5. Clearer links to related standards.</strong> Part 1 is set to reference ISO 7817-1 on <strong>level of information need</strong> and ISO 29481-1 on the <strong>information delivery manual</strong>.</p>
+<h2>What it could mean for equipment planning</h2>
+<p>Equipment information lives long after handover. A room equipment list starts as a planning document, feeds procurement and installation, and ends up in the records of the team that maintains the asset. A single whole-life process puts that chain in one frame. For planners, that is a reason to ask early which equipment data the operator will need, not only what the design stage must show.</p>
+<p>The reference to level of information need points the same way. Define the purpose of each exchange, then ask for the geometry, properties and documents that purpose requires. A procurement review and an asset register rarely need the same fields.</p>
+<p>These are practical readings of draft proposals, not requirements of any published standard.</p>
+<h2>Questions for the next project meeting</h2>
+<ul>
+<li>Which parts and editions of ISO 19650 does the appointment cite?</li>
+<li>If a new edition is published mid-project, does the contract adopt it automatically, or only by agreed change?</li>
+<li>Which equipment deliverables would be affected by a change of terms?</li>
+<li>Does the operator's information need appear in current requirements, or only the design team's?</li>
+</ul>
+<h2>What to do now</h2>
+<ul>
+<li><strong>Work to the edition named in your appointment.</strong> A draft does not replace it.</li>
+<li><strong>Hold off on renaming templates.</strong> Terms can still change between a draft and the final text.</li>
+<li><strong>Build a term map.</strong> List where BEP, EIR, TIDP and MIDP appear in your contracts, templates, model parameters and file naming.</li>
+<li><strong>Trace equipment data to handover.</strong> Note who requests it, who produces it, when it is checked and where it ends up.</li>
+<li><strong>Assign someone to follow the status.</strong> One named person checking the ISO and national standards pages beats a team relying on social media summaries.</li>
+</ul>
+<h2>Takeaway</h2>
+<p>The direction in the drafts is clear: information management across the whole asset life, in plainer process terms. The wording and dates are not final. Keep delivering to the current editions, and use the waiting time to learn where your equipment information flows.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.iso.org/standard/89703.html" target="_blank" rel="noopener">ISO: ISO/DIS 19650-1</a>, <a href="https://www.iso.org/standard/89704.html" target="_blank" rel="noopener">ISO/DIS 19650-2</a> and <a href="https://www.iso.org/standard/90358.html" target="_blank" rel="noopener">ISO/DIS 19650-3</a></li>
+<li><a href="https://www.iso.org/standard/68078.html" target="_blank" rel="noopener">ISO: ISO 19650-1:2018</a></li>
+<li><a href="https://standards.iteh.ai/catalog/standards/cen/13c07545-2026-44c2-835a-c11c0e19fc5c/pren-iso-19650-1" target="_blank" rel="noopener">iTeh Standards: prEN ISO 19650-1 catalogue entry</a></li>
+<li><a href="https://pages.bsigroup.com/ISO-19650-Revision-Webinar" target="_blank" rel="noopener">BSI: Understanding the ISO 19650 revision (webinar page)</a></li>
+<li><a href="https://wearenima.im/proposed-changes-to-iso-19650-outlined-in-bsi-nima-webinar/" target="_blank" rel="noopener">nima: Proposed changes to ISO 19650 outlined in BSI/nima webinar</a></li>
+<li><a href="https://digitalconstructionplus.com/the-future-of-19650-is-in-your-hands/" target="_blank" rel="noopener">Digital Construction Plus: The future of 19650 is in your hands</a></li>
+<li><a href="https://help.plannerly.com/en/article/137-understanding-the-proposed-iso-19650-revisions" target="_blank" rel="noopener">Plannerly: Understanding the proposed ISO 19650 revisions</a></li>
+<li><a href="https://jcvirtualpm.co.uk/2026/10/12/iso-19650-revision-2026-what-is-changing-and-when/" target="_blank" rel="noopener">JC Virtual PMs: The ISO 19650 revision, what is changing</a></li>
+</ul>]]></content:encoded></item><item><title>LOD in Healthcare BIM: What 300, 350, 400 and 500 Mean</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/lod-in-healthcare-bim-explained/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/lod-in-healthcare-bim-explained/</guid><pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate><description>LOD 500 is not a step above LOD 400. What each Level of Development means, what it leaves out, and how to write a clear requirement for equipment.</description><category>LOD</category><category>Healthcare BIM</category><category>Medical equipment planning</category><category>BIM standards</category><content:encoded><![CDATA[<p>"Deliver the model at LOD 500" sounds like asking for the best model possible. The specification says otherwise: LOD 500 does not indicate a higher level than LOD 400. If a project team misreads that one line, equipment modelling effort can go to the wrong place.</p>
+<h2>What LOD measures</h2>
+<p>In AIA documents and in the BIMForum LOD Specification, LOD means <strong>Level of Development</strong>, not Level of Detail. The 2025 edition draws the line clearly. Level of Detail is how much detail is included in a model element. Level of Development is the degree to which its geometry has been thought through, and so how far others can rely on it.</p>
+<p>Three rules follow:</p>
+<ul>
+<li>LOD applies to <strong>model elements</strong>. A model that meets a project milestone normally holds a mix of LODs.</li>
+<li>There is no strict match between LODs and design phases. The project team decides what each phase needs.</li>
+<li>LOD requirements are minimums.</li>
+</ul>
+<h2>The levels, using one example</h2>
+<p>The definitions below are summarised from the specification. Each example, a ceiling-mounted surgical light, is an illustration and not text from the specification.</p>
+<ul>
+<li><strong>LOD 100:</strong> a symbol or generic representation; anything derived from it is approximate. <em>Example:</em> a marker showing the room needs a light.</li>
+<li><strong>LOD 200:</strong> a recognisable generic placeholder with approximate size, shape, location and orientation. <em>Example:</em> a generic light near its position.</li>
+<li><strong>LOD 300:</strong> as designed; quantity, size, shape, location and orientation can be measured. <em>Example:</em> the designed position and size.</li>
+<li><strong>LOD 350:</strong> adds measurable interfaces with adjacent or dependent elements. <em>Example:</em> ceiling support and service connections ready to coordinate.</li>
+<li><strong>LOD 400:</strong> detail sufficient for fabrication, assembly and installation. <em>Example:</em> support and fixing details at shop-drawing level.</li>
+</ul>
+<p><img loading="lazy" alt="Infographic: LOD 100 to 400 shown as rising steps of geometric development, with LOD 500 set apart as a record of as-built or existing conditions" src="images/lod-in-healthcare-bim-explained-ladder.webp" /></p>
+<p>Two points deserve attention. The 2025 edition notes that LOD 300 content is not necessarily clash-free. BIMForum added LOD 350 because teams needed elements developed enough for detailed coordination between disciplines. For ceiling zones crowded with booms, lights, ducts and steel, that difference matters.</p>
+<p>LOD 400 is a fabrication level. The 2025 edition observes that most models contain few, if any, LOD 400 elements, so ask for it only where someone will use it.</p>
+<h2>LOD 500 is a different question</h2>
+<p>LOD 500 is a representation of an <strong>existing or as-constructed</strong> condition, developed through observation, field verification or interpolation. It says where the information came from, not that the geometry is richer.</p>
+<p>It also does not say how accurate that record is. The specification states that the level of accuracy shall be noted or attached to the model element, and BIMForum points to the Level of Accuracy (LOA) specification from the U.S. Institute of Building Documentation (USIBD) for that. "As-built LOD 500" without a stated accuracy leaves the most useful question open.</p>
+<h2>Geometry is not asset data</h2>
+<p>An accurate shape can still be an empty one. The LOD schema does not address alphanumeric information, such as manufacturer, model number or warranty. The 2024 edition recommends pairing it with tools such as COBie or buildingSMART's Information Delivery Specification (IDS). AIA guidance likewise states that non-graphic information is optional, regardless of the LOD in the model element table, so agree on it explicitly.</p>
+<p>The 2024 edition also describes ISO 7817-1, the standard on <strong>level of information need</strong>, as complementary to LOD rather than interchangeable with it.</p>
+<h2>How to write the requirement</h2>
+<p>Replace one line for the whole model with a short matrix. For each equipment group, agree:</p>
+<ol>
+<li><strong>Element:</strong> which equipment, supports and service connections are included.</li>
+<li><strong>Milestone:</strong> when each item must reach its level.</li>
+<li><strong>Purpose:</strong> space check, clash coordination, fabrication or handover.</li>
+<li><strong>Geometry:</strong> the LOD needed for that purpose.</li>
+<li><strong>Data:</strong> the properties required, listed separately.</li>
+<li><strong>Author:</strong> who is responsible for each element.</li>
+<li><strong>Accuracy:</strong> for LOD 500, the tolerance and how it will be verified.</li>
+</ol>
+<p>A large fixed imaging system and a mobile trolley rarely need the same answer. Spend the detail where an interface, a support or a handover record depends on it.</p>
+<h2>Takeaway</h2>
+<p>LOD is a promise about how much an element can be relied on. State it per element and per purpose, ask for data separately, and treat LOD 500 as a verified record with a declared accuracy, not as a premium grade.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://bimforum.org/wp-content/uploads/2026/01/LOD-Spec-2025-Part-I-Official.pdf" target="_blank" rel="noopener">BIMForum: Level of Development Specification, 2025 edition, Part I</a></li>
+<li><a href="https://bimforum.org/wp-content/uploads/2024/11/LOD-Spec-2024-Part-I-official-English.pdf" target="_blank" rel="noopener">BIMForum: Level of Development Specification, 2024 edition, Part I</a></li>
+<li><a href="https://bimforum.org/wp-content/uploads/2023/01/Supplement-to-LOD-Spec-2021-2022-12-29.pdf" target="_blank" rel="noopener">BIMForum: LOD Specification 2021 Supplement, December 2022</a></li>
+<li><a href="https://assets.aiacontracts.com/ctrzdweb02/zdpdfs/digital-practice-docs_guide.pdf" target="_blank" rel="noopener">AIA Contract Documents: Digital Documents Guide</a></li>
+</ul>]]></content:encoded></item><item><title>Is the Room Ready? A Medical Equipment Pre-Installation Checklist</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/pre-installation-checklist-medical-equipment-rooms/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/pre-installation-checklist-medical-equipment-rooms/</guid><pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate><description>A practical pre-installation checklist for medical equipment rooms: ownership, delivery route, structure, services, safety reviews and handover.</description><category>Medical equipment planning</category><category>Installation</category><category>Commissioning</category><category>Hospital planning</category><content:encoded><![CDATA[<p>The equipment can be ordered, built and shipped on time and still have nowhere to go. A narrow door, a missing power connection or an unreviewed safety requirement can surface on delivery day, when fixing it is hardest. A pre-installation check moves those questions forward.</p>
+<p><img loading="lazy" alt="Infographic: six readiness gates before delivery: ownership, route, structure, services, safety reviews and handover" src="images/pre-installation-checklist-medical-equipment-rooms-gates.webp" /></p>
+<h2>1. Name the owner of every item</h2>
+<p>Site preparation is shared work, and gaps appear between trades. The International Health Facility Guidelines (iHFG) equipment planning part calls for a responsibility matrix, with services such as medical gases, earthing, electrical, plumbing and mechanical systems listed against the parties. Manufacturer site-planning drawings can place preparation of the site on the customer. Read the drawings and the contract for each major item, then write down who designs, who builds and who signs off.</p>
+<h2>2. Prove the delivery route</h2>
+<p>Check the whole path, from the unloading point to the final position:</p>
+<ul>
+<li>Clear widths and heights of doors, corridors and ceilings, including turns.</li>
+<li>Lift car size and capacity where equipment changes floor.</li>
+<li>The weight of the load plus its trolleys and rigging, against what floors along the route can carry.</li>
+<li>Unloading space, and obstacles to remove before the vehicle arrives.</li>
+</ul>
+<p>Use the supplier's shipping dimensions, which can differ from the installed footprint. Then plan for the next delivery too: an older NHS building note on imaging facilities (2001) advises planning rooms for equipment replacement, and current UK MRI guidance lists replacement among the reasons for a large door.</p>
+<h2>3. Check structure and services against the model-specific data</h2>
+<ul>
+<li><strong>Floor:</strong> load capacity, levelness and finish. Confirm concrete strength before anchors are fixed.</li>
+<li><strong>Ceiling and walls:</strong> supports for rails, booms and lights, checked by a structural engineer.</li>
+<li><strong>Power:</strong> voltage, tolerance, rating, connection type, earthing and any backup supply.</li>
+<li><strong>Data:</strong> the number and location of network points, and any remote support access.</li>
+<li><strong>Environment:</strong> temperature, humidity and heat rejection limits from the supplier.</li>
+<li><strong>Water and drainage:</strong> where the equipment needs them, with the required quality.</li>
+</ul>
+<p>Use the site-planning documents for the exact model ordered. Another model's drawing is a reference, not a specification. In existing buildings, check early that structure and services can accommodate the new equipment.</p>
+<h2>4. Clear the safety reviews early</h2>
+<p>These need specialists at design stage, not at delivery:</p>
+<ul>
+<li><strong>Ionising radiation.</strong> Shielding has to be determined by a qualified radiation or radiological physics specialist under local regulations. NHS guidance advises seeking radiation protection advice early in design.</li>
+<li><strong>MRI.</strong> UK guidance from the MHRA puts an MR Safety Expert on the project team and requires a controlled access area. Plan the quench vent route to outside the building, and RF screening, with the manufacturer.</li>
+<li><strong>Medical gases.</strong> NHS guidance (HTM 02-01) places new or modified pipeline systems under the oversight of a Medical Gas Safety Group. Pipelines need testing, validation and verification before use.</li>
+</ul>
+<p>Local law and your health authority's requirements take priority over any guidance cited here.</p>
+<h2>5. Plan acceptance before the equipment arrives</h2>
+<p>Installation is not the finish line. Agree in advance:</p>
+<ul>
+<li>Which acceptance and commissioning tests are needed, who runs them and who witnesses them. For MRI, MHRA guidance strongly advises independent acceptance testing before clinical use.</li>
+<li>The documents to hand over: certificates, warranties, and operation and maintenance manuals.</li>
+<li>Training for users and technical staff.</li>
+<li>How defects and outstanding work are recorded and closed.</li>
+</ul>
+<h2>A simple rule for the readiness review</h2>
+<p>Hold the review early enough to change the building, and repeat it before delivery is released. Mark each item <strong>ready</strong>, <strong>not ready</strong> with an owner and date, or <strong>not applicable</strong> with a reason. Ask for evidence, such as a drawing, a test record or a signed confirmation, instead of a verbal yes.</p>
+<p>Keep the sheet with the room's data and layout documents, so a late equipment change triggers a new check of route, structure and services.</p>
+<h2>Takeaway</h2>
+<p>A room is ready when the equipment can reach it, rest on it, connect to it, operate safely in it and be accepted there. Check all five before the delivery date is fixed.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.healthfacilityguidelines.com/ViewPDF/ViewIndexPDF/iHFG_part_q_complete" target="_blank" rel="noopener">International Health Facility Guidelines, Part Q: Equipment Planning Guidelines</a></li>
+<li><a href="https://www.gehealthcare.com/content/dam/gehc/global/support/site-planning/generic/interventional-imaging/discovery-igs-7x0/gehc-sp-igs7x0-4-108f.pdf" target="_blank" rel="noopener">GE HealthCare: example interventional system site-planning drawings</a></li>
+<li><a href="https://cdn.prod.website-files.com/67976287fdb6d0292d02d3be/67d1913e595f8ca4f2e44be6_CT13_14_Site%20Planning%20Guide.pdf" target="_blank" rel="noopener">AGITO Medical: example site planning guide for a relocatable CT</a></li>
+<li><a href="https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/958486/MRI_guidance_2021-4-03c.pdf" target="_blank" rel="noopener">MHRA: Safety guidelines for magnetic resonance imaging equipment in clinical use, fifth edition (2026)</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6744761/" target="_blank" rel="noopener">Surgical Neurology International (2019): design and implementation of an interventional MRI suite</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13109526/" target="_blank" rel="noopener">Insights into Imaging (2026): Swedish national recommendations for MR safety</a></li>
+<li><a href="https://www.england.nhs.uk/wp-content/uploads/2021/05/HBN_6_V1_DSSA.pdf" target="_blank" rel="noopener">NHS Estates: HBN 6, Facilities for diagnostic imaging and interventional radiology (2001)</a></li>
+<li><a href="https://www.england.nhs.uk/wp-content/uploads/2016/05/health-technical-memorandum-02-01-medical-gas-pipeline-systems-part-a-design-installation-validation-verification-aug-2026.pdf" target="_blank" rel="noopener">NHS England: HTM 02-01 Part A, Medical gas pipeline systems (2026 edition)</a></li>
+<li><a href="https://www.vhba.vic.gov.au/sites/default/files/2020-06/VHHSBA-Engineering-Guidelines-for-Healthcare-Facilities-Vol-6-Specialist-healthcare-provisions-20200530.pdf" target="_blank" rel="noopener">Victorian Health Building Authority: Engineering guidelines for healthcare facilities, Volume 6 (2020)</a></li>
+<li><a href="https://www.moh.gov.sa/Documents/HOSPITAL-COMMISSIONING-CHECKLISTS.pdf" target="_blank" rel="noopener">Saudi Ministry of Health: Hospital commissioning checklists (2020)</a></li>
+</ul>]]></content:encoded></item><item><title>ISO 19650 for Equipment Planners: Who Asks for What, and Where It Lives</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/iso-19650-basics-for-equipment-planners/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/iso-19650-basics-for-equipment-planners/</guid><pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate><description>ISO 19650 organises BIM information through requirements, plans and a common data environment. Here is what equipment planners need to know about each.</description><category>ISO 19650</category><category>BIM</category><category>Information management</category><category>Medical equipment planning</category><content:encoded><![CDATA[<p>Equipment data is only useful if the right person asks for it, at the right time, in a form others can find. ISO 19650 is the framework that organises exactly that. You do not need to master the standard to work well inside it, but you do need to know its vocabulary.</p>
 <p>This article follows the UK guidance published to support BS EN ISO 19650 (Part 1: Concepts, 2019, and Part 2: Processes for Project Delivery, third edition, 2020). It is an orientation, not a substitute for the standard or the project documents. Check which parts and editions your project actually cites.</p>
 <h2>Who is who</h2>
 <p>The guidance defines the <strong>appointing party</strong> as the organisation leading the project or asset management. The <strong>lead appointed party</strong> is responsible for coordinating information exchange between task teams, or between a delivery team and the appointing party. In practice, an equipment planner usually sits in a task team, and information flows through the lead appointed party.</p>
