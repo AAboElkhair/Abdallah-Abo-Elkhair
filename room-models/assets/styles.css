@@ -119,3 +119,6 @@ body,h1,h2,h3,input,button,svg text{font-variant-numeric:lining-nums}
 #babs .chip i{font-style:normal;font-weight:700;color:var(--goldt);margin-inline-end:7px}
 #babs .chip[aria-pressed=true] i{color:inherit;opacity:.75}
 .row.d2 .chip{font-size:13px;padding-block:6px}
+
+.kick a{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent);text-underline-offset:3px}.kick a:hover{text-decoration-color:currentColor}
+a.tbtn{display:inline-flex;align-items:center;text-decoration:none}

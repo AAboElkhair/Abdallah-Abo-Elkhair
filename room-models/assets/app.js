@@ -2,6 +2,7 @@
 const $=s=>document.querySelector(s);
 const root=document.documentElement;
 let LG=root.lang==='ar'?'ar':'en';
+const CODE='https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/code-2026/';
 const T={
  title:['نماذج غرف المنشآت <span>الصحية</span>','Healthcare <span>room models</span>'],
  lede:['مساقط تفاعلية واشتراطات كل غرفة من «المعايير التصميمية للمستشفيات والمنشآت الصحية – الجزء الأول: المستشفيات العامة»، التحديث الثالث، إصدار 2026.','Interactive plans and requirements for each room, from the Egyptian Design Criteria for Hospitals and Healthcare Facilities, Part 1: General Hospitals, 3rd update, 2026 edition.'],
@@ -10,7 +11,7 @@ const T={
  all:['الكل','All'],none:['لا توجد غرفة تطابق البحث.','No room matches your search.'],
  lyr:{zones:['المسافات الخالية','Clearances'],people:['الأشخاص','People'],equip:['الأجهزة','Equipment'],dims:['الأبعاد','Dimensions']},
  min:['الحد الأدنى للمساحة','Minimum area'],drawn:['أبعاد المسقط (م)','Plan size (m)'],perbed:['لكل سرير','per bed'],mindim:['أقل بعد مسموح','Minimum dimension'],bedw:['عرض فراغ السرير','Bed space width'],ht:['الارتفاع الصافي','Clear height'],plan:['مساحة المسقط','Plan area'],
- reqs:['اشتراطات الكود','Code requirements'],clause:['بند','Clause'],page:['ص','p.'],
+ reqs:['اشتراطات الكود','Code requirements'],clause:['بند','Clause'],codeBtn:['نص الكود','Full code text'],fulltext:['افتح نص البند في الكود الكامل','Open this clause in the full code text'],page:['ص','p.'],
  chk:['اختبر أبعاد غرفتك','Check your room size'],w:['العرض (م)','Width (m)'],d:['العمق (م)','Depth (m)'],reset:['رجوع للنموذج','Back to model'],
  area:['المساحة','Area'],dimc:['أقل بعد','Smallest side'],
  ok:['يحقق','Pass'],no:['لا يحقق','Fail'],
@@ -45,7 +46,7 @@ function hl(s){const e=esc(s);if(!q)return e;const ns=norm(s),nq=norm(q);const i
 function list(){const nq=norm(q);return ROOMS.filter(r=>(!bab||DEPTS[r.d][2]===bab)&&(dept==='all'||r.d===dept)&&(!nq||hay(r).includes(nq)))}
 function statics(){
  root.lang=LG;root.dir=LG==='ar'?'rtl':'ltr';
- $('#h1').innerHTML=t('title');$('#lede').textContent=t('lede');$('#q').placeholder=t('q');$('#lang').textContent=t('langBtn');
+ $('#h1').innerHTML=t('title');$('#lede').textContent=t('lede');$('#q').placeholder=t('q');$('#lang').textContent=t('langBtn');$('#codeLink').textContent=t('codeBtn');
  const nreq=ROOMS.reduce((a,r)=>a+r.rq.length,0);
  $('#stats').innerHTML=`<span><b>${nf(ROOMS.length)}</b>${t('rooms')}</span><span><b>${nf(new Set(ROOMS.map(r=>r.d)).size)}</b>${t('depts')}</span><span><b>${nf(nreq)}</b>${t('clauses')}</span>`;
  $('#cmpH').textContent=t('cmpH');$('#cmpP').textContent=t('cmpP');
@@ -61,7 +62,7 @@ function nav(){
 }
 function info(){
  const r=cur,a=r.W*r.H;
- $('#info').innerHTML=`<p class="kick">${tx(DEPTS[r.d])} · ${t('clause')} ${esc(tx(r.ref))} · ${t('page')}${nf(r.p)}</p><h2>${esc(tx(r.n))}</h2><p class="alt">${esc(LG==='ar'?r.n[1]:r.n[0])}</p>
+ $('#info').innerHTML=`<p class="kick">${tx(DEPTS[r.d])} · ${typeof r.ref==='string'?`<a href="${CODE}#s${r.ref.split('/').reverse().join('.')}" target="_blank" rel="noopener" title="${esc(t('fulltext'))}">${t('clause')} ${esc(r.ref)} ↗</a>`:`${t('clause')} ${esc(tx(r.ref))}`} · <a href="${CODE}#p${r.p}" target="_blank" rel="noopener">${t('page')}${nf(r.p)}</a></p><h2>${esc(tx(r.n))}</h2><p class="alt">${esc(LG==='ar'?r.n[1]:r.n[0])}</p>
  <div class="figs"><div><b>${r.min?nf(r.min)+' '+t('m2'):'—'}</b><small>${t('min')}${r.per?` · ${nf(r.per)} ${t('m2')} ${t('perbed')}`:''}</small></div>
  <div><b>${r.dim?f2(r.dim)+' '+t('m'):'—'}</b><small>${r.dimL?t('bedw'):t('mindim')}</small></div>
  <div><b>${f2(r.ht||(r.svc?2.3:2.7))} ${t('m')}</b><small>${t('ht')}</small></div>
