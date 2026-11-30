@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s);
 const root=document.documentElement;
 let LG=root.lang==='ar'?'ar':'en';
-const CODE='https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/code-2026/';
+const CODE='https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ehfg/code/';
 const T={
  title:['نماذج غرف المنشآت <span>الصحية</span>','Healthcare <span>room models</span>'],
  lede:['مساقط تفاعلية واشتراطات كل غرفة من «المعايير التصميمية للمستشفيات والمنشآت الصحية – الجزء الأول: المستشفيات العامة»، التحديث الثالث، إصدار 2026.','Interactive plans and requirements for each room, from the Egyptian Design Criteria for Hospitals and Healthcare Facilities, Part 1: General Hospitals, 3rd update, 2026 edition.'],
