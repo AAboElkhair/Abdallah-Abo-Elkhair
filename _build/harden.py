@@ -11,7 +11,7 @@ Each page gets, right after <meta charset>:
 
 Run it after any build that changes a page's inline <script> (build_articles.py and build_mq.py call it at the end).
 If a page's inline script changes and this is not re-run, that script is blocked: the --check mode finds such pages.
-Pages synced from the Egyptian-Healthcare-Code repo (room-models/, code-2026/) are covered too once this is run after the sync.
+Pages synced from the Egyptian-Healthcare-Code repo (ehfg/ and ehfg/code/) are covered too once this is run after the sync.
 """
 import base64
 import hashlib
