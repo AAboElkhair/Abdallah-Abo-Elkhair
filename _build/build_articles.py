@@ -239,6 +239,7 @@ def main():
             if lg in v: build_article(root, lg, slug, v[lg], items, ch)
         build_listing(root, lg, items, legacy); build_feed(root, lg, items)
     update_sitemap(root, items)
+    import harden; harden.main([])   # security rules (CSP) on every page, after the pages changed
     print(f"built {sum(len(v) for v in items.values())} article page(s), {len(items)} article(s)")
 
 if __name__ == "__main__": main()

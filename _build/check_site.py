@@ -24,4 +24,6 @@ for a,b in (('aplus-mq/index.html','aplus-mq/ar/index.html'),):
     for f in (a,b):
         s=open(os.path.join(R,f),encoding='utf-8').read()
         print(f,'hreflang',sorted(re.findall(r'hreflang="([^"]+)" href',s)))
+sys.path.insert(0,os.path.dirname(__file__)); import harden
+if harden.main(['--check']): print('CSP out of date: run python3 _build/harden.py'); bad+=1
 print('files',len(files),'problems',bad)
