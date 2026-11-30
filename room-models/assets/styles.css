@@ -1,6 +1,6 @@
 /* Palette and type follow Abdallah Abo-Elkhair's site: navy #0B1626, gold #C9A24D, Cormorant Garamond + Manrope, Cairo for Arabic. */
-:root{--bg:#F4F5F8;--bg2:#E9ECF2;--card:#fff;--ink:#0B1626;--muted:#56657A;--line:#DCE1EA;--gold:#C9A24D;--goldt:#7D6220;--navy:#0B1626;--navy2:#13243B;--zone:rgba(201,162,77,.34);--zoneS:rgba(125,98,32,.55);--item:#E3E7EE;--grid:#E6E9F0;--ok:#17865a;--bad:#c2413a;--skin:#E7B98F;--teal:#3E9C93;--scrub:#4F86A8;--blanket:#9DB8D9;color-scheme:light;--fd:"Cormorant Garamond",Georgia,serif;--fb:"Manrope",system-ui,sans-serif}
-:root[lang=ar]{--fd:"Cairo",Tahoma,sans-serif;--fb:"Cairo",Tahoma,sans-serif}
+:root{--bg:#F4F5F8;--bg2:#E9ECF2;--card:#fff;--ink:#0B1626;--muted:#56657A;--line:#DCE1EA;--gold:#C9A24D;--goldt:#7D6220;--navy:#0B1626;--navy2:#13243B;--zone:rgba(201,162,77,.34);--zoneS:rgba(125,98,32,.55);--item:#E3E7EE;--grid:#E6E9F0;--ok:#17865a;--bad:#c2413a;--skin:#E7B98F;--teal:#3E9C93;--scrub:#4F86A8;--blanket:#9DB8D9;color-scheme:light;--fd:"Cormorant Garamond",Georgia,serif;--fb:"Manrope",system-ui,sans-serif;--fn:"Playfair Display",Georgia,serif}
+:root[lang=ar]{--fd:"Cairo",Tahoma,sans-serif;--fb:"Cairo",Tahoma,sans-serif;--fn:"Cairo",Tahoma,sans-serif}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#060E19;--bg2:#0A1626;--card:#0E1B2D;--ink:#EEEADF;--muted:#99A8BA;--line:#1D2E44;--gold:#D8B56B;--goldt:#D8B56B;--zone:rgba(216,181,107,.22);--zoneS:rgba(216,181,107,.5);--item:#1B2B42;--grid:#14243A;--ok:#3fc48a;--bad:#ef6b62;--blanket:#5D7EA8;color-scheme:dark}}
 :root[data-theme=dark]{--bg:#060E19;--bg2:#0A1626;--card:#0E1B2D;--ink:#EEEADF;--muted:#99A8BA;--line:#1D2E44;--gold:#D8B56B;--goldt:#D8B56B;--zone:rgba(216,181,107,.22);--zoneS:rgba(216,181,107,.5);--item:#1B2B42;--grid:#14243A;--ok:#3fc48a;--bad:#ef6b62;--blanket:#5D7EA8;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -30,7 +30,7 @@ h1 span{color:var(--gold)}
 .search svg{position:absolute;top:50%;transform:translateY(-50%);right:14px;width:20px;height:20px;color:#9FAABB}
 :root[dir=rtl] .search svg{right:auto;left:14px}
 .stats{display:flex;gap:28px;margin-top:14px;color:#B9C3D2;font-size:14px;flex-wrap:wrap}
-.stats b{display:block;font:600 26px/1.1 var(--fd);color:var(--gold)}
+.stats b{display:block;font:600 26px/1.1 var(--fn);color:var(--gold)}
 nav.picker{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-block:10px}
 .row{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-block:2px}
 .row::-webkit-scrollbar{display:none}
@@ -66,7 +66,7 @@ h2{font:600 clamp(28px,3vw,38px)/1.1 var(--fd);margin:4px 0 2px}
 .alt{color:var(--muted);font-size:14px;margin:0}
 .figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
 .figs div{background:var(--bg);border-radius:12px;padding:12px 14px}
-.figs b{display:block;font:600 28px/1.15 var(--fd);white-space:nowrap}
+.figs b{display:block;font:600 26px/1.15 var(--fn);white-space:nowrap}
 .figs small{font-size:13px;color:var(--muted)}
 h3{font:700 15px var(--fb);margin:20px 0 8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .reqs{list-style:none;margin:0;padding:0;counter-reset:r}
@@ -112,3 +112,6 @@ footer a{color:var(--goldt)}
 @media (max-width:980px){.grid{grid-template-columns:minmax(0,1fr)}.plan{position:relative;top:0}.lower{grid-template-columns:minmax(0,1fr)}.bars{grid-template-columns:minmax(0,1fr)}.hgrid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){.fig{height:380px}.bb{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3.8em}.info{padding:16px}.figs b{font-size:24px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Lining figures everywhere, so 1 never reads as a small-caps I (as on the main site). */
+body,h1,h2,h3,input,button,svg text{font-variant-numeric:lining-nums}
