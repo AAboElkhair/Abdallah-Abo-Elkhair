@@ -115,3 +115,7 @@ footer a{color:var(--goldt)}
 
 /* Lining figures everywhere, so 1 never reads as a small-caps I (as on the main site). */
 body,h1,h2,h3,input,button,svg text{font-variant-numeric:lining-nums}
+.row[hidden]{display:none}
+#babs .chip i{font-style:normal;font-weight:700;color:var(--goldt);margin-inline-end:7px}
+#babs .chip[aria-pressed=true] i{color:inherit;opacity:.75}
+.row.d2 .chip{font-size:13px;padding-block:6px}
