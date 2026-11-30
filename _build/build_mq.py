@@ -295,6 +295,7 @@ def main():
         p = os.path.join(ROOT, path); os.makedirs(os.path.dirname(p), exist_ok=True)
         open(p, 'w', encoding='utf-8').write(page(k))
     print('built aplus-mq EN + AR')
+    import harden; harden.main([])   # security rules (CSP) on every page, after the pages changed
 
 if __name__ == '__main__':
     main()
