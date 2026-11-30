@@ -130,3 +130,10 @@ a.tbtn{display:inline-flex;align-items:center;text-decoration:none}
 .tabs .tab.on{color:#EEEADF;border-bottom-color:var(--gold)}
 .tabs .tab:focus-visible,.tabs .mk:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 @media (max-width:420px){.tabs{gap:2px 14px}.tabs .tab{font-size:14px;gap:6px}}
+.tabs .lang{margin-inline-start:auto;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--gold);border-radius:999px;background:transparent;color:#EEEADF;font:700 14px/1 inherit;padding:7px 14px;cursor:pointer;min-height:34px}
+.tabs .lang svg{width:16px;height:16px;flex:none}
+.tabs .lang:hover{background:var(--gold);color:var(--navy)}
+.tabs .lang:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.tabs .lang .ls{display:none}
+@media (max-width:520px){.tabs .lang svg,.tabs .lang .ll{display:none}.tabs .lang .ls{display:inline}.tabs .lang{padding:6px 11px}}
+@media (max-width:420px){.tabs{gap:2px 12px}.tabs .tab svg{display:none}.tabs .mk{letter-spacing:.1em}}

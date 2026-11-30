@@ -24,7 +24,7 @@ const T={
  eq:['التجهيزات','Equipment'],eqN:['العناصر الرمادية غير مذكورة في الكود ومقترحة للمراجعة.','Grey items are not in the code and are suggested for review.'],code:['الكود','Code'],
  cmpH:['مقارنة المساحات الدنيا للغرف المعروضة','Minimum areas of the rooms shown'],
  cmpP:['الحد الأدنى للمساحة الصافية لكل غرفة (م²). اضغط على أي غرفة لفتحها.','Minimum net area per room (m²). Click any room to open it.'],
- m:['م','m'],m2:['م²','m²'],langBtn:['English','عربي'],
+ m:['م','m'],m2:['م²','m²'],langBtn:['English','العربية'],langS:['EN','عربي'],
  foot:['المصدر: المعايير التصميمية للمستشفيات والمنشآت الصحية، الجزء الأول (١/٦٠٣)، المركز القومي لبحوث الإسكان والبناء، 2026. المساقط مرسومة بأبعاد تحقق الحد الأدنى وليست تصميمات نهائية. الرسومات التوضيحية للأشخاص والأجهزة للتوضيح فقط.','Source: Design Criteria for Hospitals and Healthcare Facilities, Part 1 (1/603), Housing and Building National Research Center, Egypt, 2026. Plans are drawn at minimum sizes and are not final designs. People and equipment are illustrative.'],
  by:['إعداد','Prepared by'],
  sink:['حوض غسيل أيدي','Handwash basin'],bed:['سرير مريض','Patient bed'],couch:['منضدة كشف','Examination couch'],table:['منضدة العمليات','Operating table'],dchairD:['كرسي الأسنان','Dental chair'],lamp:['كشاف','Overhead light'],curtain:['ستارة','Curtain'],window:['نافذة مراقبة','Observation window'],zone:['مسافة خالية','Clearance'],door:['باب','Door'],recl:['مقعد علاج','Treatment chair'],tub:['بانيو','Bath'],gauss:['خط 5 جاوس','5-gauss line'],conc:['خرسانة تدريع','Shielding concrete'],slide:['باب منزلق مدرع','Shielded sliding door'],turn:['دائرة دوران 1.50 م','1.50 m turning circle']
@@ -46,7 +46,7 @@ function hl(s){const e=esc(s);if(!q)return e;const ns=norm(s),nq=norm(q);const i
 function list(){const nq=norm(q);return ROOMS.filter(r=>(!bab||DEPTS[r.d][2]===bab)&&(dept==='all'||r.d===dept)&&(!nq||hay(r).includes(nq)))}
 function statics(){
  root.lang=LG;root.dir=LG==='ar'?'rtl':'ltr';
- $('#h1').innerHTML=t('title');$('#lede').textContent=t('lede');$('#q').placeholder=t('q');$('#lang').textContent=t('langBtn');$('#tabCode').textContent=t('tabCode');$('#tabRooms').textContent=t('tabRooms');
+ $('#h1').innerHTML=t('title');$('#lede').textContent=t('lede');$('#q').placeholder=t('q');$('#langL').textContent=t('langBtn');$('#langS').textContent=t('langS');$('#tabCode').textContent=t('tabCode');$('#tabRooms').textContent=t('tabRooms');
  const nreq=ROOMS.reduce((a,r)=>a+r.rq.length,0);
  $('#stats').innerHTML=`<span><b>${nf(ROOMS.length)}</b>${t('rooms')}</span><span><b>${nf(new Set(ROOMS.map(r=>r.d)).size)}</b>${t('depts')}</span><span><b>${nf(nreq)}</b>${t('clauses')}</span>`;
  $('#cmpH').textContent=t('cmpH');$('#cmpP').textContent=t('cmpP');
