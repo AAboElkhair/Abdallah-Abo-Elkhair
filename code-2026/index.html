@@ -39,8 +39,11 @@ h1{font:800 clamp(22px,2.6vw,32px)/1.25 "Cairo",sans-serif;margin:0;letter-spaci
 .sbox svg{position:absolute;right:15px;top:50%;transform:translateY(-50%);color:#56657A}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .chip{border:1px solid #ffffff40;background:transparent;color:#EEEADF;border-radius:99px;padding:3px 12px;font-size:13px}
-.chip.rm{border-color:#C9A24D;color:#C9A24D;text-decoration:none}
 .chip:hover,.chip.on{background:#EEEADF;color:#0B1626}
+.chip.rm{display:inline-flex;align-items:center;gap:8px;border:0;background:linear-gradient(135deg,#E3C47A,#C9A24D 55%,#B08A3A);color:#0B1626;font-weight:800;font-size:14px;padding:8px 18px;text-decoration:none;box-shadow:0 6px 18px rgba(201,162,77,.35),inset 0 1px 0 rgba(255,255,255,.45);transition:transform .15s,box-shadow .15s}
+.chip.rm svg{width:18px;height:18px;flex:none}
+.chip.rm:hover{background:linear-gradient(135deg,#EDD18E,#D4AE5B 55%,#B8913F);color:#0B1626;transform:translateY(-1px);box-shadow:0 10px 24px rgba(201,162,77,.45),inset 0 1px 0 rgba(255,255,255,.5)}
+.chip.rm:focus-visible{outline:2px solid #EEEADF;outline-offset:3px}
 .main{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:300px minmax(0,1fr);gap:40px;padding-top:28px;padding-bottom:80px}
 nav.toc{position:sticky;top:12px;align-self:start;max-height:calc(100vh - 24px);overflow:auto;font-size:14.5px;line-height:1.55;padding-left:6px}
 .toc .bab{font:700 13px "Cairo";color:var(--mute);margin:18px 0 6px}
@@ -157,7 +160,7 @@ nav.toc.open{display:block}
         <input id="q" type="search" placeholder="ابحث في الكود: غرفة عزل، محطة التمريض، 12 م²، 1/3/1 ..." autocomplete="off" aria-label="بحث">
         <div class="res" id="res" hidden></div>
       </div>
-      <div class="chips"><span id="chips" style="display:contents"></span><a class="chip rm" href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/room-models/ar/" target="_blank" rel="noopener">نماذج الغرف التفاعلية ↗</a></div>
+      <div class="chips"><span id="chips" style="display:contents"></span><a class="chip rm" href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/room-models/ar/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16M9 21v-4h6v4M9 7h2M13 7h2M9 11h2M13 11h2"/></svg>استكشف نماذج الغرف التفاعلية ←</a></div>
     </div>
   </div>
 </header>
