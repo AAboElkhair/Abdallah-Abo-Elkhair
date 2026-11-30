@@ -946,3 +946,273 @@ RM({id:'signs',d:'sign',n:['اللافتات والعلامات الإرشادي
  eq:{c:[['لافتات الغرف','Room signs'],['لافتات مخرج مضيئة','Illuminated exit signs']],g:[['طفاية حريق','Fire extinguisher']]}})
 ];
 ROOMS.push(...ROOMS5);
+
+/* ===== Part 2, Chapter 4: electrical, nurse call, ventilation and filters =====
+   Hand-transcribed from scanned pages 165 to 189 of «المعايير التصميمية للمستشفيات والمنشآت الصحية – الجزء الثاني»,
+   الباب الرابع: متطلبات نظم البناء والشبكات الخدمية. Clause numbers are written as printed in the book. */
+/* Table 4-1 outlets in patient-care areas (guidance), p.168: [item, place, text] */
+const P2O={
+ o1:[1,['غرف المرضى','Patient rooms'],['مآخذ مزدوجة (Duplex) بطرف أرضي: مأخذ واحد لكل سرير على الأقل، ومأخذ لجهاز التليفزيون، ومأخذ على كل حائط بالغرفة، ومأخذ إضافي لكل سرير مزود بمحرك.','Duplex earthed outlets: at least one per bed, one for the TV, one on each wall of the room, and one more for each motorised bed.']],
+ o2:[2,['العناية بالحالات الحرجة والعناية المركزة وحديثي الولادة','Critical care, ICU, paediatric critical care and newborn'],['6 مآخذ مزدوجة على جانبي رأس كل سرير أو مهد، 50% منها على الأقل على تغذية الطوارئ وبلون مميز.','6 duplex outlets on both sides of each bed or cot head; at least 50% on the emergency supply, in a distinct colour.']],
+ o3:[3,['غرفة الرعاية المتوسطة','Intermediate care room'],['4 مآخذ مزدوجة لكل سرير، اثنان على كل جانب من جوانب السرير.','4 duplex outlets per bed, two on each side of the bed.']],
+ o4:[4,['الحضانات','Nurseries'],['مأخذ مزدوج واحد (2) بتوصيلة أرضي لكل مهد لنوم الطفل.','Duplex earthed outlets (2) for each cot.']],
+ o5:[5,['غرف المخاض والولادة والنقاهة (LDRP)','Labour, delivery, recovery, postpartum'],['نفس عدد المآخذ كما في غرف المرضى (البند 1).','The same outlets as patient rooms (item 1).']],
+ o6:[6,['غرف علاج الإصابات والإنعاش','Trauma and resuscitation'],['8 مآخذ مزدوجة على جانبي رأس كل سرير.','8 duplex outlets on both sides of each bed head.']],
+ o7:[7,['قسم الطوارئ: غرف الفحص والعلاج','Emergency: examination and treatment rooms'],['6 مآخذ مزدوجة على جانبي رأس كل سرير، 50% منها على تغذية الطوارئ، مميزة ببطاقة أو بلون خاص.','6 duplex outlets on both sides of each bed head; 50% on the emergency supply, marked by a label or a special colour.']],
+ o8:[8,['طاولة العلاج أو الفحص','Treatment or examination table'],['2 مأخذ مزدوج.','2 duplex outlets.']],
+ o9:[9,['غرف العمليات والتوليد','Operating and delivery'],['6 مآخذ في وضع مناسب لرأس طاولة العمليات، و16 مأخذ مفرد أو 8 مزدوجة إذا استُخدمت أشعة نقالة أو ليزر، مع مآخذ إضافية مخصصة لهذه الأجهزة.','6 outlets placed to suit the head of the table; 16 single or 8 duplex where mobile X-ray or laser is used, plus extra outlets dedicated to that equipment.']],
+ o10:[10,['وحدات الغسيل الكلوي','Renal dialysis units'],['2 مأخذ مزدوج على جانبي رأس كل سرير أو كرسي، 50% منها على تغذية الطوارئ وبلون خاص.','2 duplex outlets on both sides of each bed or recliner head; 50% on the emergency supply, in a special colour.']]};
+/* Table 4-2 lighting (guidance), pp.170-173: [group, row, horizontal lux, vertical lux, page] */
+const LG2={ae:['مباني الرعاية الصحية','Healthcare buildings'],aut:['التشريح والمشرحة','Autopsy and mortuary'],cssd:['تجهيزات التعقيم المركزي','Central sterile supply'],cor:['الطرقات','Corridors'],cc:['مناطق الرعاية الحرجة','Critical care areas'],dent:['أماكن علاج الأسنان','Dental treatment'],cl:['حجرة النقاهة (العيادات)','Clinic rooms'],frac:['قسم الكسور','Fracture department'],lab:['المعامل','Laboratories'],lin:['غرف البياضات','Linen rooms'],nur:['قسم التمريض','Nursing department'],ns:['محطات التمريض','Nurse stations'],ob:['جناح التوليد','Obstetrics suite'],psy:['أقسام العلاج النفسي','Psychiatric departments'],wd:['غرف المرضى','Patient rooms'],pt:['قسم العلاج الطبيعي','Physiotherapy'],rec:['الإفاقة من التخدير','Recovery from anaesthesia'],rt:['جناح العلاج الإشعاعي','Radiotherapy suite'],or:['العمليات','Operating suite'],wt:['مناطق الانتظار','Waiting areas']};
+const LUX={
+ 'ae.r':['ae',['استقبال الحوادث','Accident and emergency reception'],'500','100',170],'ae.a':['ae',['التخدير','Anaesthesia'],'500','100',170],
+ 'aut.g':['aut',['غرفة التشريح (عام)','Autopsy room, general'],'500','100',170],'aut.t':['aut',['طاولة التشريح','Autopsy table'],'3000–10000','500',170],'aut.m':['aut',['المشرحة','Mortuary'],'300','50',170],
+ 'cssd.i':['cssd',['الفحص (عام)','Inspection, general'],'500','100',170],'cssd.p':['cssd',['مكان الفحص','Inspection point'],'1000','300',170],'cssd.w':['cssd',['مكان العمل (عام)','Work area, general'],'300','50',170],'cssd.s':['cssd',['عملية التخزين','Storage'],'300','50',170],
+ 'cor.d':['cor',['مناطق التمريض، نهاراً','Nursing areas, day'],'100','30',170],'cor.n':['cor',['مناطق التمريض، ليلاً','Nursing areas, night'],'50','30',170],'cor.o':['cor',['مناطق العمليات والاستشفاء والمعامل','Operating, inpatient and laboratory areas'],'500','30',170],
+ 'cc.g':['cc',['عام','General'],'50','30',170],'cc.x':['cc',['الفحص','Examination'],'500','100',170],'cc.h':['cc',['غسيل الأيدي','Handwashing'],'1000','—',170],'cc.c':['cc',['حجرة منظار المثانة','Cystoscopy room'],'500','100',170],
+ 'dent.g':['dent',['عام','General'],'300','50',171],'dent.x':['dent',['جهاز الفحص','Examination unit'],'500','100',171],'dent.o':['dent',['جهاز تجويف الفم','Oral cavity'],'3000–10000','500',171],
+ 'cl.g':['cl',['عام','General'],'100','30',171],'cl.d':['cl',['وحدة الغسيل الكلوي','Renal dialysis unit'],'1000','300',171],'cl.e':['cl',['رسم القلب وحجرة العينات (عام)','ECG and specimen room, general'],'30','30',171],'cl.er':['cl',['عيادة الطوارئ الخارجية (عام)','Emergency outpatient clinic, general'],'500','100',171],'cl.en':['cl',['حجرة المنظار (عام)','Endoscopy room, general'],'500','100',171],'cl.v':['cl',['الفحص المهبلي','Vaginal examination'],'300','30',171],'cl.ey':['cl',['جراحة العيون','Eye surgery'],'3000–10000','500',171],
+ 'frac.g':['frac',['عام','General'],'500','100',171],'frac.t':['frac',['منطقة علاج الكسور','Fracture treatment area'],'1000','300',171],'frac.i':['frac',['منطقة العلاج بالاستنشاق','Inhalation therapy area'],'300','50',171],
+ 'lab.c':['lab',['معمل وظائف القلب','Cardiac function lab'],'500','100',171],'lab.s':['lab',['معمل جمع العينات','Specimen collection lab'],'500','100',171],
+ 'lin.s':['lin',['تنظيف البياضات المتسخة','Soiled linen'],'300','30',171],'lin.c':['lin',['غرفة البياضات النظيفة المركزية','Central clean linen'],'300','30',171],'lin.l':['lin',['غرف دواليب الملابس','Locker rooms'],'50','30',171],'lin.p':['lin',['حجرة العروض الطبية','Medical photography room'],'1000','300',171],'lin.r':['lin',['السجلات الطبية','Medical records'],'500','100',171],
+ 'nur.g':['nur',['عام','General'],'50','30',171],'nur.o':['nur',['الملاحظة والعلاج','Observation and treatment'],'500','100',171],
+ 'ns.g':['ns',['عام','General'],'300','50',172],'ns.d':['ns',['منصة الاستعلام','Enquiry desk'],'500','100',172],'ns.cd':['ns',['الطرقات، نهاراً','Corridors, day'],'50','30',172],'ns.cn':['ns',['الطرقات، ليلاً','Corridors, night'],'30','30',172],'ns.m':['ns',['غرف الأدوية','Medication rooms'],'500','100',172],
+ 'ob.g':['ob',['عام','General'],'100','30',172],'ob.i':['ob',['الغرف الداخلية','Inner rooms'],'500','100',172],'ob.c':['ob',['كشك الولادة','Delivery cubicle'],'1000','300',172],'ob.a':['ob',['استقبال حالات الولادة (عام)','Delivery reception, general'],'3000–10000','—',172],'ob.s':['ob',['منطقة غسيل وتعقيم الأيدي (عام)','Scrub area, general'],'1000','300',172],'ob.t':['ob',['طاولة الولادة','Delivery table'],'3000–10000','500',172],'ob.r':['ob',['الإفاقة','Resuscitation'],'3000–10000','500',172],'ob.p':['ob',['منطقة بعد الولادة','Postnatal area'],'500','100',172],
+ 'psy.g':['psy',['مناطق العلاج (عام)','Treatment areas, general'],'300','50',172],'psy.t':['psy',['طاولات ومنصات العلاج','Treatment tables and desks'],'500','100',172],
+ 'wd.g':['wd',['عام','General'],'50','30',172],'wd.o':['wd',['الملاحظة','Observation'],'30','30',172],'wd.x':['wd',['الفحص الدقيق','Close examination'],'500','100',172],'wd.r':['wd',['القراءة','Reading'],'300','50',172],'wd.w':['wd',['دورات المياه','Toilets'],'300','30',172],
+ 'pt.g':['pt',['الجمنازيوم','Gymnasium'],'300','50',172],'pt.h':['pt',['غرف العلاج بالمياه','Hydrotherapy rooms'],'300','50',172],'pt.c':['pt',['أكشاك العلاج','Treatment cubicles'],'300','50',172],
+ 'rec.g':['rec',['عام','General'],'500','100',172],'rec.i':['rec',['داخلي','Local'],'3000–10000','500',172],'rec.l':['rec',['معمل وظائف الرئتين','Lung function lab'],'500','100',172],
+ 'rt.g':['rt',['عام','General'],'30','30',173],'rt.i':['rt',['التصوير بالأشعة','Imaging'],'30','30',173],'rt.t':['rt',['قسم العلاج الإشعاعي','Radiotherapy'],'50','30',173],
+ 'or.g':['or',['غرف العمليات (عام)','Operating rooms, general'],'3000–10000','500',173],'or.t':['or',['منضدة العمليات','Operating table'],'3000–10000','500',173],'or.s':['or',['غرفة تنظيف الأيدي والتعقيم','Scrub room'],'1000','300',173],'or.st':['or',['غرفة الأدوات المعقمة','Sterile instruments room'],'300','50',173],'or.c':['or',['غرفة تنظيف الأدوات','Instrument cleaning room'],'500','100',173],'or.a':['or',['غرفة تخزين المخدر','Anaesthetic store'],'100','30',173],'or.p':['or',['حجرة التجهيز للجراحة','Surgical preparation room'],'500','100',173],'or.w':['or',['منطقة انتظار المريض لإجراء الجراحة','Patient waiting before surgery'],'500','100',173],'or.wc':['or',['دورات المياه','Toilets'],'100','30',173],'or.sv':['or',['غرفة الخدمات','Services room'],'300','100',173],
+ 'wt.g':['wt',['عام','General'],'100','30',173],'wt.r':['wt',['مكان للقراءة (موضعية)','Reading place (local)'],'300','50',173]};
+/* Table 4-5 ventilation, pp.181-183: [row, pressure (طرد = air flows out, تغذية = air flows in), outdoor ACH, total ACH, all exhausted outdoors, recirculated by room units, RH %, design °C, page] */
+const VEN={
+ pr:[['غرفة مريض','Patient room'],'','2','6','','','','21–24',181],wc:[['غرفة دورة المياه','Toilet room'],'i','','10','y','','','',181],
+ nur:[['جناح حضانة لحديثي الولادة','Newborn nursery suite'],'','2','6','','n','30–60','22–26',181],
+ pe:[['غرفة عزل عن الوسط المحيط','Protective isolation room'],'i','2','12','','n','','24',181],aii:[['غرفة عزل لمنع العدوى بانتقال بالهواء','Airborne infection isolation room'],'i','2','12','y','n','','24',181],
+ ante:[['غرفة عزل بالبهو (Ante-room)','Isolation ante-room'],'io','','10','','n','','',181],cor:[['ممر أو طرقة مرضى','Patient corridor'],'','','2','','','','',181],
+ del:[['غرفة ولادة','Delivery room'],'o','3','15','','n','','20–23',181],ldr:[['غرفة مخاض / ولادة / إنعاش','Labour / delivery / recovery'],'','2','6','','','30–60','21–24',181],lpp:[['غرفة مخاض / نقاهة / نفاس بعد الولادة','Labour / recovery / postpartum'],'','2','6','','','','21–24',181],
+ or:[['غرف عمليات جراحية','Operating rooms'],'o','3','15','','n','30–60','21–24',181],rec:[['غرفة نقاهة','Recovery room'],'','2','6','','n','30–60','21–24',181],
+ icu:[['عناية حرجة أو مركزة','Critical or intensive care'],'','2','6','','n','30–60','21–24',181],imc:[['عناية متوسطة','Intermediate care'],'','2','6','','n','','21–24',181],
+ nicu:[['عناية مركزة لحديثي الولادة','Neonatal intensive care'],'','2','6','','','30–60','21–24',181],trt:[['غرفة علاج','Treatment room'],'','','6','','n','30–60','21–24',181],
+ tra:[['غرف علاج الإصابات (Trauma)','Trauma rooms'],'o','3','15','','n','30–60','21–24',181],bro:[['غرفة فحص الرئة بالأشعة','Chest / lung examination room'],'i','2','12','','n','30–60','21–24',181],
+ tri:[['غرفة فرز (Triage)','Triage room'],'i','2','12','y','','30–60','21–24',181],ewt:[['غرفة انتظار','Waiting room'],'i','2','12','y','','','21–24',181],
+ proc:[['غرفة إجراءات (Procedure room)','Procedure room'],'o','3','15','','n','30–60','21–24',181],las:[['غرفة علاج العيون بالليزر','Laser eye room'],'o','3','15','','n','30–60','21–24',181],
+ xs:[['أشعة سينية (جراحة / عناية مركزة / قسطرة)','X-ray (surgery / critical care / catheterisation)'],'o','','8','','n','30–60','21–24',181],
+ meds:[['غرفة علاج بالأدوية','Medication room'],'o','','4','','','','',181],
+ cw:[['غرفة عمل نظيفة – غرفة حجز في مكان نظيف','Clean workroom or clean holding'],'o','','4','','','','',182],soil:[['غرفة تشغيل نفايات أو الاحتفاظ بفضلات','Soiled workroom or soiled holding'],'i','','10','y','','','',182],
+ ex:[['غرفة فحص','Examination room'],'','','6','','','','24',182],tr2:[['غرفة علاج','Treatment room'],'','','6','','','','24',182],pt:[['علاج طبيعي وعلاج بالمياه','Physical therapy and hydrotherapy'],'i','','6','','','','24',182],
+ endo:[['غرفة مناظير جهاز هضمي','GI endoscopy room'],'','2','6','','n','30–60','20–23',182],ecl:[['غرفة تجهيز أجهزة المناظير','Endoscope cleaning room'],'i','','10','y','n','','',182],
+ img:[['تصوير أشعة سينية تشخيصية وعلاجية','Diagnostic and treatment X-ray'],'','','6','','','','24',182],dark:[['غرفة مظلمة','Darkroom'],'i','','10','y','n','','',182],iwt:[['غرفة انتظار للتصوير','Imaging waiting room'],'','2','12','y','','','21–24',182],
+ lab:[['معامل: عمومية','Laboratory, general'],'','','6','','','','24',182],bch:[['كيمياء حيوية','Biochemistry'],'i','','6','y','n','','24',182],cyt:[['علم الخلايا','Cytology'],'i','','6','y','n','','24',182],gls:[['غسيل زجاج','Glass washing'],'i','','10','y','','','24',182],
+ his:[['علم الأنسجة','Histology'],'i','','6','y','n','','24',182],mic:[['علم الجراثيم','Microbiology'],'i','','6','y','n','','24',182],nuc:[['طب نووي','Nuclear medicine'],'i','','10','y','','','24',182],
+ pat:[['علم الأمراض','Pathology'],'i','','12','y','n','','24',182],ser:[['علم الأمصال','Serology'],'i','','10','y','n','','21',182],ster:[['تعقيم','Sterilising'],'i','','','y','','','21',182],
+ aut:[['غرفة تشريح','Autopsy room'],'i','','','y','n','','21',182],body:[['غرفة الاحتفاظ بجثث غير مجمدة','Non-refrigerated body holding'],'i','','','y','n','','21',182],
+ ph:[['صيدلية','Pharmacy'],'o','','4','','','','',182],food:[['مركز إعداد أطعمة','Food preparation'],'','','10','','n','','',182],ware:[['غسيل بالماء','Warewashing'],'i','','10','y','n','','',182],
+ dst:[['تخزين معتمد على تاريخ صلاحية','Dietary storage'],'i','','2','','','','',182],lau:[['مغسلة / عام','Laundry, general'],'','','10','y','','','',182],sl:[['ملايات متسخة (تصنيف وتخزين)','Soiled linen sorting and storage'],'i','','10','y','n','','',182],
+ cl:[['تخزين ملايات نظيفة','Clean linen storage'],'o','','2','','','','',182],chu:[['ملاءات متسخة وغرفة مهملات','Soiled linen and trash room'],'i','','10','y','n','','',182],bp:[['غرفة تخزين أواني أسرة','Bedpan room'],'i','','10','y','n','','24',182],
+ bath:[['غرفة حمام','Bathroom'],'i','','10','y','n','','',183],jan:[['غرفة تدبير مؤن','Janitor’s closet'],'i','','10','y','','','',183],
+ eto:[['غرفة تعقيم بغاز أكسيد الإيثيلين','Ethylene oxide sterilizer room'],'i','','10','y','n','30–60','24',183],steq:[['غرفة معدات التعقيم','Sterilizer equipment room'],'i','','10','y','','','',183],
+ dec:[['غرفة المهمات المتسخة أو لإزالة التلوث','Soiled or decontamination room'],'i','','6','y','n','','20–23',183],cwk:[['غرفة عمل نظيفة (التعقيم المركزي)','Clean workroom (central supply)'],'o','','4','','n','30–60','24',183],sst:[['مخزن تعقيم','Sterile storage'],'o','','4','','','70 max','',183]};
+/* Table 4-4 nurse call, p.178: device columns, 2 = required, 1 = optional */
+const NCD=[['موقع المريض','Patient station'],['موقع الحمام','Bath station'],['طاقم الطوارئ','Staff emergency'],['موقع النداء','Code call'],['التمريض الرئيسي','Nurse master station'],['موقع الخدمة','Duty station']];
+const NCT={
+ bed:[['سرير مريض مقيم','Inpatient bed'],'221000'],wc:[['حمام وتواليت المريض','Patient bath and toilet'],'020000'],ns:[['محطة التمريض','Nurse station'],'000020'],
+ cln:[['غرفة تنظيف','Clean room'],'000002'],sup:[['غرفة إمدادات','Supply room'],'000001'],sw:[['ورشة صيانة المعدات الملوثة','Soiled workroom'],'000002'],sh:[['غرفة تجميع المعدات الملوثة','Soiled holding'],'000001'],
+ prep:[['غرفة معالجة تحضيرية','Medication preparation room'],'000002'],ex:[['غرفة فحص وعلاج','Examination and treatment room'],'102002'],lng:[['استراحة الطاقم المعالج','Staff lounge'],'000002'],
+ lin:[['مخزن البياضات النظيفة','Clean linen store'],'000001'],nou:[['غرفة التغذية','Nourishment room'],'000001'],eqs:[['مخزن معدات','Equipment store'],'000001'],mp:[['غرفة متعددة الأغراض','Multipurpose room'],'000001'],
+ or:[['العمليات (خروج من العمليات)','Operating suite'],'002100'],prr:[['غرف تجهيز','Preparation rooms'],'002100'],del:[['وحدة ولادة','Delivery unit'],'202200'],
+ pacu:[['الإنعاش بعد التخدير','Post-anaesthesia recovery'],'102210'],ph2:[['الإنعاش – مرحلة ثانية','Phase II recovery'],'202110'],er:[['غرف طوارئ وحجر صحي','Emergency and isolation rooms'],'202210'],
+ pp:[['منطقة تجهيز المرضى','Patient preparation area'],'202110'],icu:[['أسرة الرعاية المركزة','Intensive care beds'],'202210'],nb:[['رعاية حديثي الولادة','Newborn care'],'002010'],
+ ang:[['تصوير الأوعية بالأشعة','Angiography'],'102210'],mri:[['أشعة الرنين المغناطيسي','MRI'],'102200'],opx:[['فحص العيادات الخارجية','Outpatient examination'],'100100'],
+ opw:[['انتظار العيادات الخارجية','Outpatient waiting'],'100000'],sec:[['أماكن اختلاء مرضى نفسانيين','Psychiatric seclusion'],'002000'],opwc:[['حمامات العيادات الخارجية','Outpatient toilets'],'010000'],psy:[['غرف مرضى نفسانيين','Psychiatric patient rooms'],'100000']};
+/* Table 4-6 filters, p.189: [row, banks, bank 1, bank 2] */
+const FLT={
+ a:[['مناطق العناية بالمرضى والعلاج والتشخيص، والمناطق التي توفر خدمات مباشرة أو إمدادات نظيفة مثل التعقيم أو العمليات النظيفة','Patient care, treatment and diagnosis, and areas giving direct service or clean supplies such as sterilising or clean procedures'],2,'MERV 8 (30%)','MERV 14 (90%)'],
+ b:[['غرفة عزل المرضى','Protective isolation room'],2,'MERV 8 (30%)','MERV 17 (99.9%)'],
+ c:[['المعامل','Laboratories'],1,'MERV 13 (80%)',''],
+ d:[['الإدارة والمخازن الرئيسية ومناطق الاحتفاظ بالنفايات ومناطق إعداد الأطعمة والمغاسل','Administration, main stores, waste holding, food preparation and laundries'],1,'MERV 8 (30%)','']};
+/* Table 4-3 medical location groups, p.174 */
+const MGR={0:['لا توجد به أجزاء مستخدمة (Applied parts) مع المريض.','No applied parts are used on the patient.'],1:['أجزاء مستخدمة مع المريض خارجياً، أو جراحياً في أي جزء من الجسم عدا ما في المجموعة 2.','Applied parts used externally, or invasively anywhere on the body except as in group 2.'],2:['أجزاء مستخدمة في تطبيقات مثل إجراءات داخل القلب وغرف العمليات والمعالجات الحيوية التي قد يعرّض انقطاع التغذية فيها حياة المريض للخطر.','Applied parts used for intracardiac procedures, operating theatres and vital treatments where loss of supply could endanger the patient’s life.']};
+/* Power (clauses 4/2/3/1 to 3/3/2/4, pp.165-166): u = on UPS (and the generator), g = equipment on the emergency generator, l = emergency lighting only */
+const PWR={u:[['يتغذى من مصدر غير قابل للفصل UPS بالإضافة لمولد الطوارئ','On an uninterruptible supply (UPS) as well as the emergency generator'],'3/3/2/4',166],g:[['أجهزة الغرفة على مولد الطوارئ (يعمل خلال 15 إلى 60 ثانية عبر مفتاح ATS)','Room equipment on the emergency generator (on within 15 to 60 s via an ATS)'],'1/3/2/4',165],l:[['إنارة طوارئ جزئية فقط','Partial emergency lighting only'],'2/3/2/4',165]};
+/* Room → Part 2 data. Fields: outlets | lighting rows | ventilation rows | nurse call row | filter | medical location group | power */
+const MEPMAP=`single|o1|wd.g,wd.r,wd.x,wd.o|pr,wc|bed|a|1|l
+shared|o1|wd.g,wd.r,wd.x,wd.o|pr,wc|bed|a|1|l
+iso|o1|wd.g,wd.x|aii,ante|er|a|1|l
+icu|o2|cc.g,cc.x,cc.h|icu|icu|a|2|u
+exam|o8|nur.o|ex|opx|a|1|
+exam-surg|o8|nur.o|ex|opx|a|1|g
+exam-gyn|o8|nur.o,cl.v|ex|opx|a|1|
+minor|o8|cc.x,or.p|proc|ex|a|1|g
+dental|o8|dent.g,dent.x,dent.o|ex|opx|a|1|g
+triage|o7|ae.r|tri|er|a|1|g
+resus|o6|ae.r,cc.x|tra|er|a|2|g
+obs|o7|wd.g,wd.x|pr|er|a|1|g
+plaster|o8|frac.g,frac.t|tr2|ex|a|1|g
+or|o9|or.g,or.t|or|or|a|2|u
+or-major|o9|or.g,or.t|or|or|a|2|u
+or-hybrid|o9|or.g,or.t|or,xs|or|a|2|u
+anes||ae.a||prr|a|2|u
+pacu||rec.g,rec.i|rec|pacu|a|1|g
+cs|o9|or.g,or.t,ob.r|or|del|a|2|u
+labor|o5|ob.g,ob.i|ldr|del|a|1|g
+delivery|o9|ob.t,ob.r,ob.s|del|del|a|1|g
+ldr|o5|ob.i,ob.t,ob.r|ldr|del|a|1|g
+ldrp|o5|ob.i,ob.t,ob.p|lpp|del|a|1|g
+xray||rt.i|img||a|1|g
+fluoro||rt.i|img||a|1|g
+ct||rt.i|img||a|1|u
+mri||rt.i|img|mri|a|1|u
+mammo||rt.i|img||a|1|g
+us|o8|wd.x|ex|opx|a|1|
+dexa||rt.i|img||a|1|g
+pano||rt.i|img||a|1|g
+cbct||rt.i|img||a|1|g
+ir|o9|cc.x|xs|ang|a|2|u
+angio|o9|cc.x|xs|ang|a|2|u
+gcam||rt.i|img||a|1|g
+pet||rt.i|img||a|1|g
+hot||lab.s|nuc||c|0|g
+inj|o8|wd.x|img||a|1|
+oncw|o1|wd.g,wd.r,wd.x,wd.o|pr,wc|bed|a|1|l
+obath||wd.w|bath|wc|a|0|
+chemo|o10|nur.o|trt|ex|a|1|g
+chemos|o10|nur.o|trt|bed|a|1|g
+linac||rt.t|img||a|1|g
+hdr||rt.t|img||a|1|g
+gk||rt.t|img||a|1|g
+cyber||rt.t|img||a|1|g
+ns||ns.g,ns.d,ns.cd,ns.cn|||a|0|l
+cleanu||||cln|a|0|
+dirtyu|||soil|sw|d|0|
+jan|||jan||d|0|
+med||ns.m|meds|prep|a|0|g
+staff||||lng|d|0|
+oncall||wd.g,wd.r||||0|
+wcr||wd.w|wc|wc||0|
+bathr||wd.w|bath|wc||0|
+accbath||wd.w|bath|wc||0|
+accwc||wd.w|wc|wc||0|
+peds|o1|wd.g,wd.r,wd.x,wd.o|pr,wc|bed|a|1|l
+pedd|o1|wd.g,wd.r,wd.x,wd.o|pr,wc|bed|a|1|l
+milk||||nou|a|0|
+spneeds|o1|wd.g,wd.x|pr|bed|a|1|l
+nursery|o4|wd.g,wd.x|nur|nb|a|1|g
+obroom|o5|ob.p,wd.r|lpp,wc|bed|a|1|l
+burnbath||wd.w|bath|wc|a|1|
+burndress|o8|nur.o|trt|ex|a|1|g
+family||wt.g,wt.r||||0|
+seclusion||psy.g|pr|sec|a|0|
+dayroom||psy.g,wt.r||mp|a|0|
+pulmproc|o8|rec.l|bro|ex|a|1|g
+neuro|o1|wd.g,wd.r,wd.x,wd.o|pr,wc|bed|a|1|l
+geri|o1|wd.g,wd.r,wd.x,wd.o|pr,wc|bed|a|1|l
+dcs|o1|wd.g,wd.r,wd.x|pr,wc|bed|a|1|l
+picu|o2|cc.g,cc.x,cc.h|icu|icu|a|2|u
+nicus|o2|cc.g,cc.x,cc.h|nicu|nb|a|2|u
+nicuo|o2|cc.g,cc.x,cc.h|nicu|nb|a|2|u
+imcu|o3|cc.g,cc.x|imc|icu|a|1|g
+bmt|o1|wd.g,wd.x|pe,ante|bed|b|1|g
+bmharv|o8|or.p|proc|ex|a|1|g
+bmproc||lab.s|lab||c|0|g
+cryo|||lab||c|0|g
+isowait||wt.g|ewt|opw|a|0|
+vitals|o8|wd.x|ex|opx|a|1|
+physmed|o8|nur.o|ex|opx|a|1|
+bloodsamp|o8|lab.s|ex|opx|a|1|
+sampprep||lab.s|lab||c|0|g
+erlab||lab.s|bch||c|0|g
+preop||or.p,or.w|rec|pp|a|1|u
+anesw||or.c|cw||a|0|
+frozen||lab.s|pat||c|0|g
+orctrl||ns.g,ns.d||ns|a|0|l
+prf|o8|cc.x|proc|ex|a|1|g
+pacs||ns.g||||0|g
+report||ns.g||||0|
+uptake||wt.g|iwt||a|0|
+nmwaste|||soil||d|0|
+rtplan||ns.g||||0|
+mould||psy.g|ex||a|0|
+mouldprep|||||d|0|
+dosim||lab.s|lab||c|0|g
+ldrb|o1|rt.t,wd.g|pr|bed|a|1|l
+physoff||ns.g||||0|
+rteng||ns.g||||0|g
+calstore|||||d|0|
+duty||lab.s|bch||c|0|g
+samprec||lab.s|lab||c|0|
+biochem||lab.s|bch||c|0|g
+micro||lab.s|mic||c|0|g
+tb||lab.s|mic||c|0|g
+viro||lab.s|mic||c|0|g
+pcr||lab.s|mic||c|0|g
+immuno||lab.s|ser||c|0|g
+genet||lab.s|lab||c|0|g
+donor|o8|lab.s|ex|opx|a|1|g
+xmatch||lab.s|ser||c|0|g
+bbstore|||lab||c|0|g
+histo||lab.s|his||c|0|g
+cyto||lab.s|cyt||c|0|g
+fna|o8|lab.s|ex|opx|a|1|
+mhead||lab.s|lab||c|0|
+pteval|o8|pt.c|ex|opx|a|1|
+ptcub|o8|pt.c|pt||a|1|
+gym||pt.g|pt||a|0|
+hydro||pt.h|pt||a|1|
+adl||pt.c|pt||a|0|
+speech||psy.g|ex||a|0|
+ot||pt.c|pt||a|0|
+dialst|o10|cl.d|trt||a|1|u
+pd|o10|cl.d|trt||a|1|u
+dialiso|o10|cl.d|aii,ante|er|a|1|u
+endor|o8|cl.en|endo|ex|a|1|g
+endoprep|o8|rec.g|rec|pp|a|1|g
+endowash|||ecl||a|0|
+cubicle||wt.g||||0|
+cathlab|o9|cc.x|xs||a|2|u
+cathctrl||ns.g|||a|0|u
+chemomed||ns.m|ph|prep|a|0|g
+ivflab||lab.s|cwk||a|0|g
+andro||lab.s|lab||c|0|g
+eggst|||lab||c|0|g
+sperm||wd.w|||a|0|
+ivfprep|o8|rec.g|rec|pp|a|1|g
+cssdrec||cssd.w|dec||a|0|
+trolw||cssd.w|dec||a|0|
+pack||cssd.i,cssd.p|cwk,steq||a|0|g
+sterst||cssd.s|sst||a|0|
+recmgr||lin.r||||0|
+recsort||lin.r||||0|
+recstore||lin.r|||d|0|
+reccomp||lin.r||||0|g
+phrec||ns.g|ph||d|0|
+phdry||cssd.s|ph||d|0|
+phcent||ns.m|ph||a|0|g
+retail||ns.d|ph||a|0|
+compound||ns.m|ph||a|0|g
+dispense||ns.m|ph||a|0|
+phsup||ns.g|||d|0|
+mdrawers||aut.m|body||d|0|g
+mprep||aut.g,aut.t|aut||d|0|
+mfam||wt.g,wt.r||||0|
+kitrec|||dst||d|0|
+kitwaste|||soil||d|0|g
+linen||lin.c|cl||d|0|
+cstore|||||d|0|
+biomed||cssd.p||||0|
+spare|||||d|0|
+engmgr||ns.g|||d|0|
+itroom|||||d|0|g
+exec||ns.g|||d|0|
+off2||ns.g|||d|0|
+openoff||ns.g|||d|0|
+meet||ns.g|||d|0|
+adstore|||||d|0|
+recep||ns.d,wt.g|||d|0|l
+cash||ns.d|||d|0|
+corr||cor.d,cor.n,cor.o|cor||||l
+lift||||||0|g
+stair||||||0|l
+ramp||cor.d,cor.n|||||l`;
+const MEP={};MEPMAP.split('\n').forEach(l=>{const[id,o,lx,v,n,f,gr,pw]=l.split('|');MEP[id]={o,l:lx?lx.split(','):[],v:v?v.split(','):[],n,f,g:gr===''?null:+gr,pw}});

@@ -18,6 +18,14 @@ const T={
  meets:['المسقط يحقق الحد الأدنى للمساحة','The plan meets the minimum area'],
  fin:['التشطيبات','Finishes'],cls:['تصنيف الجدول','Table category'],floor:['الأرضيات','Floors'],wall:['الحوائط','Walls'],ceil:['الأسقف','Ceilings'],nos:['لا اشتراط خاص','No special criterion'],
  finN:['بند 4/5 والجداول 4/5/2 (أ، ب، ج) ص93 إلى 95.','Clause 4/5 and tables 4/5/2 (a, b, c), pp. 93 to 95.'],
+ mep:['الكهرباء والتيار الخفيف والتهوية','Electrical, nurse call and ventilation'],p2:['الجزء الثاني','Part 2'],
+ pwr:['تغذية الطوارئ','Emergency power'],mgrp:['مجموعة الموقع الطبي','Medical location group'],grp:['المجموعة','Group'],outl:['المآخذ (البرايز)','Socket outlets'],
+ lux:['شدة الإضاءة (لكس)','Illuminance (lux)'],luxH:['الأفقية','Horizontal'],luxV:['الرأسية','Vertical'],ncall:['نداء التمريض','Nurse call'],req:['مطلوب','Required'],opt:['اختياري','Optional'],
+ vent:['التهوية','Ventilation'],press:['علاقة الهواء بالمناطق المجاورة','Air relative to adjacent areas'],pO:['طرد: الهواء يخرج من الغرفة (ضغط موجب)','Out: air flows out of the room (positive)'],pI:['تغذية: الهواء يدخل الغرفة (ضغط سالب)','In: air flows into the room (negative)'],pIO:['تغذية / طرد','In / out'],
+ oach:['أقل تغيير هواء خارجي','Min outdoor air changes'],tach:['أقل تغيير هواء إجمالي','Min total air changes'],ach:['مرة/ساعة','ACH'],exh:['الهواء كله يُطرد للخارج','All air exhausted outdoors'],rcu:['تدوير الهواء بوحدات داخل الغرفة','Recirculated by room units'],
+ rh:['الرطوبة النسبية','Relative humidity'],temp:['درجة الحرارة التصميمية','Design temperature'],yes:['نعم','Yes'],noR:['لا','No'],filt:['مرشحات الهواء','Air filters'],bank:['قطاع ترشيح','Filter bank'],
+ tbl:['جدول','Table'],item:['بند','item'],mgN:['التصنيف مستنتج من تعريفات جدول 4-3؛ صفحات أمثلة الغرف غير مرفوعة.','Group assigned from the Table 4-3 definitions; the pages listing example rooms were not uploaded.'],
+ mepN:['منقولة يدويًا من الجزء الثاني، الباب الرابع (ص165 إلى 189). الجدولان 4-1 و4-2 استرشاديان في الكود. راجع الأصل قبل التصميم.','Hand-transcribed from Part 2, Chapter 4 (pp. 165 to 189). Tables 4-1 and 4-2 are marked as guidance in the code. Check the original before design.'],
  gas:['الغازات الطبية','Medical gases'],guide:['استرشادي','Guidance'],
  gasG:['الجزء الأول لا يحدد مخارج الغازات لهذه الغرفة؛ الأعداد من الممارسة الدولية الشائعة وتحتاج مراجعة.','Part 1 does not set gas outlets for this room; counts follow common international practice and need review.'],
  gasC:['من نص الكود، بدون عدد مخارج محدد.','From the code text, without a set number of outlets.'],per:['العدد لكل سرير.','Counts are per bed.'],
@@ -75,9 +83,28 @@ function info(){
  const gn=r.gcode?t('gasC'):(r.gper?t('per')+' ':'')+t('gasG');
  $('#lower').innerHTML=`<section class="card"><h3>${t('fin')}</h3><p class="note" style="margin:0 0 8px">${t('cls')}: ${tx(c.n)}</p>${row('floor',c.f)}${row('wall',c.w)}${row('ceil',c.c)}<p class="note">${t('finN')}</p></section>
  <section class="card"><h3>${t('gas')} ${r.gcode?'':`<span class="tag">${t('guide')}</span>`}</h3><div class="gas">${gs}</div><p class="note">${gn}${r.gx?' '+tx(r.gx):''}${r.gnote?' '+tx(r.gnote):''}</p></section>
- <section class="card"><h3>${t('eq')}</h3><ul class="eq">${r.eq.c.map(x=>`<li><span>${hl(tx(x))}</span><span class="tag">${t('code')}</span></li>`).join('')}${r.eq.g.map(x=>`<li class="g"><span>${hl(tx(x))}</span><span class="dash">${t('guide')}</span></li>`).join('')}</ul><p class="note">${t('eqN')}</p></section>`;
+ <section class="card"><h3>${t('eq')}</h3><ul class="eq">${r.eq.c.map(x=>`<li><span>${hl(tx(x))}</span><span class="tag">${t('code')}</span></li>`).join('')}${r.eq.g.map(x=>`<li class="g"><span>${hl(tx(x))}</span><span class="dash">${t('guide')}</span></li>`).join('')}</ul><p class="note">${t('eqN')}</p></section>${mep(r)}`;
  $('#capL').textContent=`${f2(r.W)} × ${f2(r.H)} ${t('m')} = ${f2(a)} ${t('m2')}`;
  $('#capR').textContent=r.min&&a+1e-6>=r.min?t('meets'):'';
+}
+function mep(r){
+ const m=MEP[r.id];if(!m)return '';
+ const dg=v=>LG==='ar'?String(v).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]).replace('max','حد أقصى'):String(v);
+ const src=(tb,pg,x)=>`<small class="src">${tb?t('tbl')+' '+dg(tb)+' · ':''}${x||''}${t('page')}${dg(pg)}</small>`;
+ const blk=(h,body,s,tag)=>`<div class="mb"><h4>${h}${tag?` <span class="tag">${t('guide')}</span>`:''}</h4>${body}${s}</div>`;
+ let out='';
+ if(m.pw){const p=PWR[m.pw];out+=blk(t('pwr'),`<p>${tx(p[0])}</p>`,src('',p[2],`${t('clause')} ${p[1]} · `))}
+ if(m.g!==null){out+=blk(t('mgrp'),`<p><b>${t('grp')} ${dg(m.g)}</b> · ${tx(MGR[m.g])}</p>`,src('4-3',174,'')+`<small class="src">${t('mgN')}</small>`)}
+ if(m.o){const o=P2O[m.o];out+=blk(t('outl'),`<p><b>${tx(o[1])}:</b> ${tx(o[2])}</p>`,src('4-1',168,`${t('item')} ${dg(o[0])} · `),1)}
+ if(m.l.length){const pg=[...new Set(m.l.map(k=>LUX[k][4]))];
+  out+=blk(t('lux'),`<table class="mt"><thead><tr><th></th><th>${t('luxH')}</th><th>${t('luxV')}</th></tr></thead><tbody>${m.l.map(k=>{const L=LUX[k];return `<tr><td>${tx(L[1])}<small>${tx(LG2[L[0]])}</small></td><td>${dg(L[2])}</td><td>${dg(L[3])}</td></tr>`}).join('')}</tbody></table>`,src('4-2',pg.join('، '),''),1)}
+ if(m.n){const n=NCT[m.n];const ds=NCD.map((d,i)=>[d,n[1][i]]).filter(x=>x[1]!=='0');
+  out+=blk(t('ncall'),`<p class="ncr">${tx(n[0])}</p><div class="pills nc">${ds.map(([d,v])=>`<span class="${v==='2'?'rq':'op'}">${tx(d)} · ${v==='2'?t('req'):t('opt')}</span>`).join('')}</div>`,src('4-4',178,''))}
+ if(m.v.length){out+=m.v.map(k=>{const v=VEN[k];const pr=v[1]==='o'?t('pO'):v[1]==='i'?t('pI'):v[1]==='io'?t('pIO'):'';
+  const it=[[t('press'),pr],[t('oach'),v[2]&&dg(v[2])+' '+t('ach')],[t('tach'),v[3]&&dg(v[3])+' '+t('ach')],[t('exh'),v[4]==='y'?t('yes'):''],[t('rcu'),v[5]==='n'?t('noR'):''],[t('rh'),v[6]&&dg(v[6])+' %'],[t('temp'),v[7]&&dg(v[7])+(LG==='ar'?' °م':' °C')]].filter(x=>x[1]);
+  return blk(`${t('vent')}: ${tx(v[0])}`,`<dl class="vg">${it.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>`,src('4-5',v[8],''))}).join('')}
+ if(m.f){const f=FLT[m.f];out+=blk(t('filt'),`<p class="ncr">${tx(f[0])}</p><dl class="vg">${[f[2],f[3]].filter(Boolean).map((x,i)=>`<div><dt>${t('bank')} ${dg(i+1)}</dt><dd>${x}</dd></div>`).join('')}</dl>`,src('4-6',189,''))}
+ return `<section class="card mep"><h3>${t('mep')} <span class="tag">${t('p2')}</span></h3><div class="mcols">${out}</div><p class="note">${t('mepN')}</p></section>`;
 }
 function result(){
  const r=cur,w=CW??r.W,h=CH??r.H,a=w*h;const ok1=a+1e-6>=r.min;
