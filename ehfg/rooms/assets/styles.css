@@ -137,3 +137,24 @@ a.tbtn{display:inline-flex;align-items:center;text-decoration:none}
 .tabs .lang .ls{display:none}
 @media (max-width:520px){.tabs .lang svg,.tabs .lang .ll{display:none}.tabs .lang .ls{display:inline}.tabs .lang{padding:6px 11px}}
 @media (max-width:420px){.tabs{gap:2px 12px}.tabs .tab svg{display:none}.tabs .mk{letter-spacing:.1em}}
+.pf{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:12px;position:relative;z-index:1}
+.pf .brand{display:inline-flex;align-items:center;gap:10px;font-size:14px;min-width:0}
+.pf .mono{flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;font:700 11px/1 var(--fb);letter-spacing:.04em;color:var(--gold)}
+.pf .pfl{display:inline-flex;align-items:center;gap:5px;color:#B9C3D2;font-weight:600;font-size:13px;border-inline-start:1px solid #ffffff33;padding-inline-start:10px}
+.pf .pfl svg{width:14px;height:14px;flex:none}
+[dir=rtl] .pf .pfl svg{transform:scaleX(-1)}
+.pf .brand:hover .pfl{color:var(--gold)}
+.pf .brand:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+@media (max-width:420px){.pf .nm{display:none}}
+.rw{position:relative}
+.rw+.rw{margin-top:8px}
+.rw.fl .row{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 56px);mask-image:linear-gradient(to right,transparent 0,#000 56px)}
+.rw.fr .row{-webkit-mask-image:linear-gradient(to left,transparent 0,#000 56px);mask-image:linear-gradient(to left,transparent 0,#000 56px)}
+.rw.fl.fr .row{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 56px,#000 calc(100% - 56px),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 56px,#000 calc(100% - 56px),transparent 100%)}
+.rw .sa{position:absolute;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:none;place-items:center;padding:0;cursor:pointer;z-index:2;box-shadow:0 4px 12px rgba(11,22,38,.18)}
+.rw .sa svg{width:16px;height:16px}
+.rw .sa:hover{border-color:var(--gold);color:var(--goldt)}
+.rw .sa.l{left:0}.rw .sa.r{right:0}
+.rw.fl .sa.l,.rw.fr .sa.r{display:grid}
+@media (hover:none){.rw .sa{width:28px;height:28px;opacity:.92}}
+.rw:has(> .row[hidden]){display:none}
