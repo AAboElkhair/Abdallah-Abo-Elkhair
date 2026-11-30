@@ -122,3 +122,11 @@ body,h1,h2,h3,input,button,svg text{font-variant-numeric:lining-nums}
 
 .kick a{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent);text-underline-offset:3px}.kick a:hover{text-decoration-color:currentColor}
 a.tbtn{display:inline-flex;align-items:center;text-decoration:none}
+.tabs{display:flex;align-items:center;gap:4px 22px;flex-wrap:wrap;border-bottom:1px solid #ffffff22;margin-bottom:16px;position:relative;z-index:1}
+.tabs .mk{font:800 15px/1 Manrope,"Cairo",sans-serif;letter-spacing:.16em;color:var(--gold);text-decoration:none;padding:10px 0;margin-inline-end:4px}
+.tabs .tab{display:inline-flex;align-items:center;gap:8px;color:#B9C3D2;text-decoration:none;font-weight:700;font-size:15px;padding:9px 2px 11px;border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs .tab svg{width:17px;height:17px;flex:none}
+.tabs .tab:hover{color:#EEEADF}
+.tabs .tab.on{color:#EEEADF;border-bottom-color:var(--gold)}
+.tabs .tab:focus-visible,.tabs .mk:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media (max-width:420px){.tabs{gap:2px 14px}.tabs .tab{font-size:14px;gap:6px}}
