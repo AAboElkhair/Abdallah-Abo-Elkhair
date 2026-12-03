@@ -1,68 +1,68 @@
 {
   "v": 1,
-  "version": "0.45.0",
+  "version": "0.46.0",
   "file": "a-plus-mq-trial.bin",
-  "name": "A\u002B MQ Setup 0.45.0.exe",
-  "size": 11863824,
-  "sha256": "8d3ad5cda6081c6a17c1f1da8dc0537deaacc82fa0d1f6478f58ebe9bf2daf3f",
+  "name": "A\u002B MQ Setup 0.46.0.exe",
+  "size": 11866896,
+  "sha256": "886b4225e9c9206c52ce623f3ecfd28c1cda81bc2c709aebc910bd3365a20d01",
   "iter": 310000,
-  "notes": "Equipment Datasheet: choose the country (Egypt, Saudi Arabia, Australia) and the project stage, from Concept to IFC | Neutral specifications, MasterFormat and OmniClass on every item, example manufacturers at tender stage | Redesigned appendix at the end of the report and a public design-basis page per country | Library: physiotherapy tilt table added; no empty heat card",
-  "released": "2026-11-29",
+  "notes": "Equipment Datasheet: Saudi Arabia mains supply 230 / 400 V, 60 Hz, with its sources | Example manufacturers for more equipment types (348 of 514) at tender stage",
+  "released": "2026-12-03",
   "keys": {
     "53990bc65ab09f3a": {
-      "s": "h5BQhcWizFxWRP7P3VVxLg==",
-      "i": "bF/N2vqn2F6aIMJj",
-      "k": "hqlHzP9ID7xcjaueibTf4SEEDK2OhxmOLH0Y/G1Qf3aJLwEzQxpJbZcADWLyMMMb"
+      "s": "pU0gcwj\u002B\u002BKnUS6oDXPvQNQ==",
+      "i": "azJknna6RUsHl8cX",
+      "k": "8u2mUHrejVdaVtjwqM\u002Bw4FKlkqPAjl9gicEH0gekRBU9rhsasi7KiMA6Pof4B2H9"
     },
     "0cc52f50927d1be8": {
-      "s": "ayH1Ewd6ZGNZucpvcVOVrQ==",
-      "i": "Okr3tpvRId4AjcEN",
-      "k": "LW8K3Nt4zrV2UZu/dbpfhLxBOm24R9/8D\u002BKM2j6UHAUS4FC5RoIBHbv97U2nrypM"
+      "s": "5lRRLksszLxNmLPaK0MEkg==",
+      "i": "bWRL/Jh899L66F6w",
+      "k": "qIaDgcEGE2Qo6NLBbiohgYPtv5twBYnL\u002B9FCDETvYCAsKKKzt6bd3YUJFHO3LYZf"
     },
     "b84268165bab93c8": {
-      "s": "mJ6qAL5i6rG8AHBFA373pQ==",
-      "i": "Xn74Glf7vzX1jriV",
-      "k": "4TZHCwVTLtd\u002B81j8BCpOpfVL/2xmjAm3MGrLwZNjunsphsU77utesMSldegp4NOa"
+      "s": "Im/9JMMJqNXN47wJWzVDFQ==",
+      "i": "kQMYDP2eCHtFLUbU",
+      "k": "uh0T6aOfpnurOFxEVqpomNLGgU//hQ/umUBQM98AT6h\u002Bcjplu3RhaVCjlpey4Xeq"
     },
     "5ec5889c60798bfc": {
-      "s": "lAdetenp0nMAyhE405ZPJA==",
-      "i": "l/aVKCAR0zQ4aeBz",
-      "k": "Ae4qyjvXWnXi/9hn62PIANniFu8Y7VO2FaACULrAuoZufqB/y2Pz4gnKqqH4Zmvn"
+      "s": "k6oDE968D7vJ1yOT3rpTfA==",
+      "i": "4yY/fsLD43RYnugp",
+      "k": "jBkMD\u002BWqCQzMmKYU2UJ1oscXaUUcB7OrRVn2xC9htoLmNgKEgIzafeMblEGKHK4X"
     },
     "a2534d1b777eb83c": {
-      "s": "G4taE3E9jTSEGF5EO73ikQ==",
-      "i": "v4N0dqfaeMvngzKn",
-      "k": "BS0FjCsQ0rU22EZn1Rgana9kw\u002BDZmcqfsOA8\u002BBkhM4ZZBDTISRx8o4S6uYikPgit"
+      "s": "IZF6qkUxWcJ/xQF1L50VYg==",
+      "i": "iR4JPdzesuaNHx1m",
+      "k": "vfpa3h8khTH6hv4mtdPOOiGgEsDhqbd7HEnF98mjK1X6N9LrYXhU\u002Bn1EfinDWWey"
     },
     "dc967148cf11b372": {
-      "s": "p42OAVMExD5uHChaW30pVg==",
-      "i": "cB8ph7F4me\u002BV6ogp",
-      "k": "wgNE5xhZHnS\u002BkOUJQTNToA0SRvqhT\u002B/iPDQqatG/37ptMgvaqZ3i9WV0isWwTnbP"
+      "s": "lXbr1bTmJz/7CZe67futCw==",
+      "i": "ulCShn0ICPwou9O2",
+      "k": "BCJsEGSqYaup/ydijY2mgCzIeuWA0J3N0JsPhSARwQa\u002B7KPgAQcA4cLC8tLzCBqb"
     },
     "2c2dc244b4eab701": {
-      "s": "eoQ10V4oG65vFYnUO4pshg==",
-      "i": "6Qx4YglGEFACk80h",
-      "k": "mMhpu4EXKLevAVP95oMWR7/ysBfE6EFtuKwrHTHXjxeb4Eo8ZkTAFYbRVqYhzPE6"
+      "s": "jBwWskFnE6P5LGdUZmbDlQ==",
+      "i": "QgbUu/H4LKl8rWgU",
+      "k": "MpSmRXQAPaRZtU/OKGOnyTyAqtaIh9UKTv9\u002BrinxJl00LH\u002B51cPWSHVU0RF6NZqp"
     },
     "5b7ed24d15ec48c5": {
-      "s": "irz5fOE9blfIcSv8sCi3vg==",
-      "i": "8jKvisPZKW3bgiJ7",
-      "k": "T7nbNsC2Z9yX\u002BIO32Du06zLhhEuguxgOws5Xf8O1ohByjlJuPVnTcfd7CF4bu0pc"
+      "s": "h9uhb54cI/Dhw\u002BpCoz94/w==",
+      "i": "08w784q6u3sL\u002B3\u002B9",
+      "k": "jGnd2cSQPlOQ6EZ7Ctj3adXBdeNhClEAIyseEoqmNBoXx0e/zQZXn7RE1rFRn7Mp"
     },
     "93dbcb9833dcba57": {
-      "s": "mFu5O5IAy\u002B\u002BLkPqEkBShng==",
-      "i": "Rp5bt6xJinYgY3c/",
-      "k": "dvIQfr2CD38jceyyZA8xLVzxJhJgv3HdkDI6pgJBlOmuxb54CwsYzuYgDD/SfOMr"
+      "s": "M1E79nZy4rsssBr8qxnPng==",
+      "i": "1S7y2xLbn1yGTFux",
+      "k": "K3v3G64M94QacoXv/W3pQ2h1\u002BpacLRxcBpO4rY4gF\u002BEhlSCDxrwpV7Vixb156RhV"
     },
     "cd1dd2f98c06c3e5": {
-      "s": "A6OSKr3EfnaIeHbWrRfaFQ==",
-      "i": "YtaDjnbrLpUfYWkg",
-      "k": "EWuYnmqJhaV51\u002BBXxbo7hh7jy9UIlfJjOif4CElq0F20E3nitNBzBX7lV15nN6Ba"
+      "s": "jnYt\u002BSfVUL2DoxjMT6pXoQ==",
+      "i": "UAA5dOi\u002BlolkrBmX",
+      "k": "9OJoN7/p1\u002BuyF1p6Z2/ZhXWZnlcDNakNdV20dQ8o7OFKBuBTuUjJiEmae36nE\u002B3A"
     },
     "b4a0b6037ae5aebf": {
-      "s": "yF\u002BMOP6PwrYtajGDkqWOPQ==",
-      "i": "HeRz\u002Bz2TTO5r5iis",
-      "k": "DU3D\u002Bw/PhkSC2\u002BfLARUpQ7yHyz4I1rq9vLUp39veFZLHOXtOJU0JTpKH6YbmdnQJ"
+      "s": "ihUEa690wMuNKGRnVazFNQ==",
+      "i": "Ov\u002BBWN6XGcVNyjKT",
+      "k": "JQvW8P7j8jSO4sv8shmY7etHQ4/YPwy1JvxOdbDMMQrs9Jt9PUfZCl8\u002BL72Wtb4r"
     }
   }
 }
