@@ -1,5 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/</link><description>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</description><language>en</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/feed.xml" rel="self" type="application/rss+xml"/><item><title>ISO 19650 Revision: What Equipment Planners Should Watch</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/iso-19650-revision-equipment-planners/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/iso-19650-revision-equipment-planners/</guid><pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate><description>Draft revisions of ISO 19650 propose one whole-life process and new names for familiar documents. What is proposed, what still applies and what to do.</description><category>ISO 19650</category><category>BIM</category><category>Information management</category><category>Medical equipment planning</category><content:encoded><![CDATA[<p>BIM execution plan. EIR. TIDP. Three familiar terms could soon have new names. The revision of ISO 19650 is still a draft, so nothing changes in your appointment today, but it is worth knowing where the text is heading.</p>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/</link><description>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</description><language>en</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/feed.xml" rel="self" type="application/rss+xml"/><item><title>MasterFormat, UniFormat and OmniClass: Coding a Medical Equipment List</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/masterformat-omniclass-medical-equipment-lists/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/masterformat-omniclass-medical-equipment-lists/</guid><pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate><description>A plain guide to CSI MasterFormat, UniFormat and OmniClass, and how to choose and apply a classification so a medical equipment list stays consistent in BIM.</description><category>Classification</category><category>OmniClass</category><category>MasterFormat</category><category>BIM</category><category>Medical equipment planning</category><content:encoded><![CDATA[<p>Ask three project members what to call the same item and you may get three names. A classification code gives the item one agreed place in a shared structure. For medical equipment lists and BIM models, that is the difference between data you can sort and data you can only read.</p>
+<h2>Three systems, three questions</h2>
+<p>Autodesk's guide to classification in Revit describes the three systems you will meet most often:</p>
+<ul>
+<li><strong>UniFormat</strong> groups a building by functional element, such as substructure, superstructure or envelope. In Revit it sits in the Assembly Code field.</li>
+<li><strong>MasterFormat</strong> from the Construction Specifications Institute (CSI) organises work and products into 50 divisions, with codes such as 09 65 13. In Revit it is handled through Keynotes.</li>
+<li><strong>OmniClass</strong> is a multi-table system. Revit adds the fields OmniClass Number and OmniClass Title by default.</li>
+</ul>
+<p><img loading="lazy" alt="Infographic: UniFormat classifies elements, MasterFormat classifies products and work, OmniClass combines 15 tables, with the Revit field for each" src="images/masterformat-omniclass-medical-equipment-lists-compare.webp" /></p>
+<h2>Where medical equipment sits in MasterFormat</h2>
+<p>MasterFormat places equipment in Division 11. Healthcare Equipment is listed as 11 70 00 by the Sweets and ARCAT product directories, and ARCAT shows Medical Sterilizing Equipment at 11 71 00. The US Department of Defense Unified Facilities Guide Specifications (UFGS) use the same neighbourhood: 11 71 00 for sterilizers and associated equipment, 11 72 13 for miscellaneous medical equipment and 11 74 00 for dental equipment.</p>
+<p>The same UFGS section also points to items that live elsewhere: hydrotherapy equipment at 13 17 43 and prefabricated audiometric rooms at 13 21 48. One lesson follows. Equipment is not always in Division 11, so check each item rather than assuming the whole list sits in one place.</p>
+<h2>What OmniClass adds</h2>
+<p>According to CSI, OmniClass (OCCS) has 15 hierarchical tables that can be used alone or combined, and it draws on MasterFormat for work results, UniFormat for elements and EPIC for products. Tables that matter to equipment planners:</p>
+<ul>
+<li><strong>Table 23, Products:</strong> components, or assemblies of components, meant for permanent incorporation into a building.</li>
+<li><strong>Table 21, Elements:</strong> the major parts of a building that perform a main function.</li>
+<li><strong>Table 13, Spaces by Function:</strong> a way to classify rooms.</li>
+<li><strong>Table 36, Information:</strong> a way to classify documents and data.</li>
+</ul>
+<p>Whenever MasterFormat appears in a specification or BIM requirement, OmniClass often sits beside it, because the two answer related questions in different structures.</p>
+<h2>How to apply it to an equipment list</h2>
+<ol>
+<li><strong>Choose the system in the brief.</strong> Name the system and its table in the BIM execution plan or information requirements. A list coded with a mixture of systems is hard to use.</li>
+<li><strong>Code at the right level.</strong> Product or equipment families take a product-level code, such as an OmniClass Table 23 number or a MasterFormat section. Rooms take a space code.</li>
+<li><strong>Copy codes from the published tables.</strong> Never invent a number to make a list look finished. In Revit, a family template may arrive with a code already filled in, while a generic template needs manual entry, so review both.</li>
+<li><strong>Treat the sample files with care.</strong> The default Keynotes file that ships with Revit is only an example, not a complete MasterFormat implementation.</li>
+<li><strong>Fill the same field everywhere.</strong> Use one parameter for the code across all families and the equipment schedule, so a schedule can be sorted and checked.</li>
+<li><strong>Check the exceptions.</strong> Look for items such as built-in rooms or hydrotherapy that fall outside Division 11.</li>
+</ol>
+<h2>Where classification stops</h2>
+<p>A code says what kind of thing an item is. It does not say which model, which supplier or which room. Keep those facts in separate fields, and link them to the room data sheet and the equipment list. A good code makes the list searchable; it does not replace the data behind it.</p>
+<h2>Takeaway</h2>
+<p>Pick one system, state it in the brief, copy codes from the published source and keep one parameter for them. Then every schedule, quantity take-off and handover list can speak the same language.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://forums.autodesk.com/t5/community-blog-aec-english/the-abcs-of-classification-systems-in-revit-uniformat-omniclass/ba-p/13729413" target="_blank" rel="noopener">Autodesk Community: The ABCs of classification systems in Revit, UniFormat, OmniClass and MasterFormat</a></li>
+<li><a href="https://www.csiresources.org/standards/standards-omniclass-about" target="_blank" rel="noopener">CSI: About OmniClass</a></li>
+<li><a href="https://www.autodesk.com/blogs/construction/?p=20322" target="_blank" rel="noopener">Autodesk: What is MasterFormat</a></li>
+<li><a href="https://sweets.construction.com/masterformat/equipment-11-00-00/healthcare-equipment-11-70-00" target="_blank" rel="noopener">Sweets: 11 70 00 Healthcare Equipment</a></li>
+<li><a href="https://www.arcat.com/content-type/product/equipment-11/medical-sterilizing-equipment-117100" target="_blank" rel="noopener">ARCAT: Medical Sterilizing Equipment 11 71 00</a></li>
+<li><a href="https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2011%2070%2000.pdf" target="_blank" rel="noopener">Unified Facilities Guide Specifications: Section 11 70 00, General requirements for medical and dental equipment</a></li>
+</ul>]]></content:encoded></item><item><title>MRI Room Planning: What the Fifth-Edition MHRA Guidance Means for Planners</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/mhra-mri-guidance-fifth-edition-room-planning/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/mhra-mri-guidance-fifth-edition-room-planning/</guid><pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate><description>The UK MHRA fifth-edition MRI safety guidance was published in 2026. Here are the design, installation and acceptance points that matter to equipment planners.</description><category>MRI</category><category>Medical equipment planning</category><category>Hospital planning</category><category>Standards</category><content:encoded><![CDATA[<p>An MRI scanner is never just a piece of equipment. Its magnetic field reaches beyond the room, its cryogens need a route to the outside air, and its door decides who can walk into a very strong field. In July 2026 the UK regulator published a rewritten guide to managing all of this. Planners outside the UK can still learn from it.</p>
+<h2>What was published</h2>
+<p>The Medicines and Healthcare products Regulatory Agency (MHRA) released the fifth edition of its <em>Safety Guidelines for Magnetic Resonance Imaging Equipment in Clinical Use</em> on 30 July 2026. The GOV.UK page lists later updates in August and September 2026, so always download the current PDF. According to GOV.UK and the Society of Radiographers, the rewrite drew on professional bodies including IPEM, the Royal College of Radiologists, the Society of Radiographers, the British Institute of Radiology and BAMRR, plus international MR safety experts.</p>
+<p>The guidance is UK best practice, not a design code for other countries. Local law and your health authority come first. Even so, its planning logic travels well.</p>
+<p><img loading="lazy" alt="Infographic: five planning points from the MHRA MRI guidance: controlled access, one door, quench pipe, field plots, independent acceptance" src="images/mhra-mri-guidance-fifth-edition-room-planning-points.webp" /></p>
+<h2>1. Put the safety expert on the team early</h2>
+<p>Section 6.1.1 says an MR Safety Expert should be included in the project team. Section 4.1.3 describes this person as a source of scientific advice on all aspects of MR safety, typically an MR clinical scientist who is certified by a scheme that assesses both knowledge and experience. Section 4.1.2 separates this from the MR Responsible Person, who manages MR safety day to day and should not also act as the expert.</p>
+<p>For planners, the lesson is simple: invite the expert before the room layout is frozen, not after.</p>
+<h2>2. Design the controlled access area, not just the scan room</h2>
+<p>The guidance expects each unit to define an MR controlled access area that contains the MR environment. It works as a buffer and an extra layer of access control, and should be limited to the spaces the examination needs. Points to carry into the brief:</p>
+<ul>
+<li><strong>One main door.</strong> Section 6.2.1 says there should normally be a single door large enough for a patient on a trolley, wheelchair or bed. The opening direction should be agreed with the vendor and the MR Safety Expert.</li>
+<li><strong>Access control that people cannot share.</strong> Section 4.2.1 gives RFID badges as an example and discourages combination locks, because codes spread beyond the people meant to have them.</li>
+<li><strong>Doors kept closed.</strong> The same section says doors to the controlled area should stay closed except during access.</li>
+<li><strong>Interlocks left alone.</strong> Section 6.3.5 says interlocks that stop scanning when the RF door opens should not be bypassed.</li>
+</ul>
+<h2>3. Plan the quench pipe and the field plots</h2>
+<p>Section 6.2.3 says cold vapours must be ducted outside the building, and dewars and ducting must be non-ferromagnetic. Section 6.2.4 asks for the vent outlet to sit a safe distance from openable windows, walkways and escape routes, given as 3 m or the manufacturer's exclusion zone, and for the pipe to be sized to the manufacturer's recommendations and design calculations.</p>
+<p>Field plots matter just as much. Section 6.3.1 says full details, floor plans, magnetic field plots and diagrams should come from the manufacturer or supplier. Section 2.2.1 warns that each installation may differ because of surrounding structures such as lifts and support beams. Check the plots against the real building, including the floors above, below and next door.</p>
+<h2>4. Decide where resuscitation happens</h2>
+<p>Section 4.4.2 says resuscitation should take place or continue in a previously identified area outside the MR environment, and that the patient should be removed from the environment as quickly as possible. It also calls for a non-ferromagnetic trolley where the couch cannot be undocked. Mark this area and the route to it on the layout, then confirm it with the clinical team.</p>
+<h2>5. Plan acceptance, upgrade and replacement</h2>
+<p>Section 6.4.1 calls for acceptance testing of engineering services, including shielding, with the MR supplier before installation. Section 6.4.2 strongly advises independent acceptance testing by an MR clinical scientist, which may include RF cabin testing and independent confirmation of the fringe field.</p>
+<p>Later life matters too. Section 6.7.1 says RF cabin quality and quench pipes must meet current requirements when a system is upgraded. A door, route and vent designed with replacement in mind make that future job easier.</p>
+<h2>A short brief for the design team</h2>
+<ol>
+<li>Name the MR Safety Expert and the MR Responsible Person.</li>
+<li>Draw the controlled access area, its single main door and its access control method.</li>
+<li>Obtain the manufacturer's field plots and check them against neighbouring spaces.</li>
+<li>Route and size the quench pipe with the vendor, with a safe outlet.</li>
+<li>Mark the resuscitation area outside the MR environment.</li>
+<li>Book independent acceptance testing in the programme.</li>
+</ol>
+<h2>Takeaway</h2>
+<p>The new edition does not change what planners need to ask. It sharpens it: who advises, who gets in, where the gas goes, how far the field reaches and who checks the result. Put those five answers on the drawings before the scanner is ordered.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.gov.uk/government/publications/safety-guidelines-for-magnetic-resonance-imaging-equipment-in-clinical-use" target="_blank" rel="noopener">GOV.UK: Magnetic resonance imaging equipment in clinical use, safety guidelines</a></li>
+<li><a href="https://assets.publishing.service.gov.uk/media/6abcc48b386b60b8c599ea05/MHRA_MRI_Guidance_v5-0-04.pdf" target="_blank" rel="noopener">MHRA: Safety guidelines for magnetic resonance imaging equipment in clinical use, fifth edition (PDF)</a></li>
+<li><a href="https://www.sor.org/news/mri/mri-safety-guidelines-update-a-‘fantastic-example" target="_blank" rel="noopener">Society of Radiographers: MRI safety guidelines update</a></li>
+</ul>]]></content:encoded></item><item><title>ISO 19650 Revision: What Equipment Planners Should Watch</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/iso-19650-revision-equipment-planners/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/iso-19650-revision-equipment-planners/</guid><pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate><description>Draft revisions of ISO 19650 propose one whole-life process and new names for familiar documents. What is proposed, what still applies and what to do.</description><category>ISO 19650</category><category>BIM</category><category>Information management</category><category>Medical equipment planning</category><content:encoded><![CDATA[<p>BIM execution plan. EIR. TIDP. Three familiar terms could soon have new names. The revision of ISO 19650 is still a draft, so nothing changes in your appointment today, but it is worth knowing where the text is heading.</p>
 <h2>Where the revision stands</h2>
 <p>ISO lists new editions of Parts 1, 2 and 3 as <strong>Draft International Standards</strong>. Comment on the Part 1 and Part 2 drafts opened on 10 March 2026, and the Part 3 draft followed.</p>
 <p>The published editions remain current. ISO records that ISO 19650-1:2018 was reviewed and confirmed in 2024, and the BSI and nima briefing on the drafts said the 2018 editions remain in place.</p>

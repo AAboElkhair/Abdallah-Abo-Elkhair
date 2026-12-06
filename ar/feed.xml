@@ -1,5 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/</link><description>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</description><language>ar</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/feed.xml" rel="self" type="application/rss+xml"/><item><title>مراجعة ISO 19650: ما الذي يتابعه مخططو المعدات</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/iso-19650-revision-equipment-planners/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/iso-19650-revision-equipment-planners/</guid><pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate><description>تقترح مسودات ISO 19650 الجديدة عملية واحدة لعمر الأصل كله وأسماء جديدة لوثائق مألوفة. ما المقترح، وما الساري حاليًا، وما الذي تفعله الآن.</description><category>ISO 19650</category><category>BIM</category><category>إدارة المعلومات</category><category>تخطيط المعدات الطبية</category><content:encoded><![CDATA[<p>ثلاثة مصطلحات مألوفة قد تحمل قريبًا أسماء جديدة: BIM execution plan وEIR وTIDP. مراجعة ISO 19650 ما زالت مسودة، فلا شيء يتغير في تعاقدك اليوم، لكن يفيدك أن تعرف إلى أين يتجه النص.</p>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/</link><description>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</description><language>ar</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/feed.xml" rel="self" type="application/rss+xml"/><item><title>MasterFormat وUniFormat وOmniClass: كيف ترمّز قائمة المعدات الطبية</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/masterformat-omniclass-medical-equipment-lists/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/masterformat-omniclass-medical-equipment-lists/</guid><pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate><description>دليل مبسط لأنظمة CSI MasterFormat وUniFormat وOmniClass، وكيفية اختيار نظام التصنيف وتطبيقه لتبقى قائمة المعدات الطبية متسقة داخل BIM.</description><category>التصنيف</category><category>OmniClass</category><category>MasterFormat</category><category>BIM</category><category>تخطيط المعدات الطبية</category><content:encoded><![CDATA[<p>اسأل ثلاثة من أعضاء المشروع عن اسم البند نفسه، وقد تحصل على ثلاثة أسماء. كود التصنيف يعطي البند مكانًا متفقًا عليه في هيكل مشترك. وفي قوائم المعدات الطبية ونماذج BIM، هذا هو الفرق بين بيانات يمكن فرزها وبيانات لا تصلح إلا للقراءة.</p>
+<h2>ثلاثة أنظمة وثلاثة أسئلة</h2>
+<p>يصف دليل Autodesk للتصنيف في Revit ثلاثة أنظمة تقابلها كثيرًا:</p>
+<ul>
+<li><strong>UniFormat</strong> يقسّم المبنى حسب العناصر الوظيفية، مثل الأساسات والهيكل والغلاف. وفي Revit يوضع في حقل Assembly Code.</li>
+<li><strong>MasterFormat</strong> من معهد مواصفات الإنشاء Construction Specifications Institute (CSI) ينظم الأعمال والمنتجات في 50 قسمًا (divisions)، بأكواد مثل 09 65 13. وفي Revit يُتعامل معه عبر Keynotes.</li>
+<li><strong>OmniClass</strong> نظام متعدد الجداول. ويضيف Revit افتراضيًا حقلي OmniClass Number وOmniClass Title.</li>
+</ul>
+<p><img loading="lazy" alt="إنفوجرافيك: UniFormat يصنف العناصر، وMasterFormat يصنف المنتجات والأعمال، وOmniClass يجمع 15 جدولًا، مع حقل Revit لكل نظام" src="images/masterformat-omniclass-medical-equipment-lists-compare-ar.webp" /></p>
+<h2>أين تقع المعدات الطبية في MasterFormat</h2>
+<p>يضع MasterFormat المعدات في Division 11. وتدرج دلائل المنتجات Sweets وARCAT بند Healthcare Equipment برقم 11 70 00، وتعرض ARCAT بند Medical Sterilizing Equipment برقم 11 71 00. وتستخدم مواصفات وزارة الدفاع الأمريكية الموحدة (UFGS) الجوار نفسه: 11 71 00 للمعقمات والمعدات المرتبطة، و11 72 13 للمعدات الطبية المتنوعة، و11 74 00 لمعدات الأسنان.</p>
+<p>ويشير قسم UFGS نفسه إلى بنود تقع في مكان آخر: معدات العلاج المائي برقم 13 17 43، وغرف قياس السمع الجاهزة برقم 13 21 48. والدرس هنا أن المعدات ليست كلها في Division 11، فافحص كل بند ولا تفترض أن القائمة كلها في مكان واحد.</p>
+<h2>ماذا يضيف OmniClass</h2>
+<p>وفق CSI، يتكون OmniClass (OCCS) من 15 جدولًا هرميًا يمكن استخدامها منفردة أو مجتمعة، ويستند إلى MasterFormat لنتائج الأعمال، وUniFormat للعناصر، وEPIC للمنتجات. والجداول التي تهم مخطط المعدات:</p>
+<ul>
+<li><strong>Table 23, Products:</strong> مكونات أو تجميعات مكونات مخصصة للدمج الدائم في المبنى.</li>
+<li><strong>Table 21, Elements:</strong> الأجزاء الرئيسية في المبنى التي تؤدي وظيفة أساسية.</li>
+<li><strong>Table 13, Spaces by Function:</strong> طريقة لتصنيف الغرف.</li>
+<li><strong>Table 36, Information:</strong> طريقة لتصنيف الوثائق والبيانات.</li>
+</ul>
+<p>وكلما ظهر MasterFormat في مواصفة أو متطلب BIM، يظهر OmniClass بجانبه غالبًا، فالنظامان يجيبان عن أسئلة متقاربة بهيكلين مختلفين.</p>
+<h2>كيف تطبقه على قائمة المعدات</h2>
+<ol>
+<li><strong>اختر النظام في الـ brief.</strong> اذكر النظام وجدوله في BIM execution plan أو متطلبات المعلومات. القائمة المرمّزة بخليط من الأنظمة يصعب استخدامها.</li>
+<li><strong>رمّز على المستوى المناسب.</strong> عائلات المنتجات والمعدات تأخذ كود مستوى المنتج، مثل رقم من OmniClass Table 23 أو قسم من MasterFormat. والغرف تأخذ كود فراغ.</li>
+<li><strong>انسخ الأكواد من الجداول المنشورة.</strong> لا تخترع رقمًا ليبدو للقائمة اكتمال. في Revit قد يأتي قالب العائلة بكود مدخل مسبقًا، بينما يحتاج القالب العام إلى إدخال يدوي، فراجع الحالتين.</li>
+<li><strong>تعامل بحذر مع الملفات النموذجية.</strong> ملف Keynotes الافتراضي المرفق مع Revit مجرد مثال، وليس تطبيقًا كاملًا لـ MasterFormat.</li>
+<li><strong>املأ الحقل نفسه في كل مكان.</strong> استخدم parameter واحدًا للكود في كل العائلات وجدول المعدات، ليمكن فرز الجدول ومراجعته.</li>
+<li><strong>افحص الاستثناءات.</strong> ابحث عن بنود مثل الغرف الجاهزة أو العلاج المائي التي تقع خارج Division 11.</li>
+</ol>
+<h2>أين يقف التصنيف</h2>
+<p>الكود يقول أي نوع من الأشياء هذا البند. ولا يقول أي طراز أو أي مورد أو أي غرفة. احتفظ بهذه الحقائق في حقول منفصلة، واربطها بـ room data sheet وقائمة المعدات. الكود الجيد يجعل القائمة قابلة للبحث، لكنه لا يحل محل البيانات خلفه.</p>
+<h2>الخلاصة</h2>
+<p>اختر نظامًا واحدًا، واذكره في الـ brief، وانسخ الأكواد من المصدر المنشور، واحتفظ بـ parameter واحد لها. عندها تتحدث كل الجداول وحصر الكميات وقوائم التسليم لغة واحدة.</p>
+<h2>المصادر</h2>
+<ul>
+<li><a href="https://forums.autodesk.com/t5/community-blog-aec-english/the-abcs-of-classification-systems-in-revit-uniformat-omniclass/ba-p/13729413" target="_blank" rel="noopener">Autodesk Community: The ABCs of classification systems in Revit, UniFormat, OmniClass and MasterFormat</a></li>
+<li><a href="https://www.csiresources.org/standards/standards-omniclass-about" target="_blank" rel="noopener">CSI: About OmniClass</a></li>
+<li><a href="https://www.autodesk.com/blogs/construction/?p=20322" target="_blank" rel="noopener">Autodesk: What is MasterFormat</a></li>
+<li><a href="https://sweets.construction.com/masterformat/equipment-11-00-00/healthcare-equipment-11-70-00" target="_blank" rel="noopener">Sweets: 11 70 00 Healthcare Equipment</a></li>
+<li><a href="https://www.arcat.com/content-type/product/equipment-11/medical-sterilizing-equipment-117100" target="_blank" rel="noopener">ARCAT: Medical Sterilizing Equipment 11 71 00</a></li>
+<li><a href="https://legacy.wbdg.org/FFC/DOD/UFGS/UFGS%2011%2070%2000.pdf" target="_blank" rel="noopener">Unified Facilities Guide Specifications: Section 11 70 00, General requirements for medical and dental equipment</a></li>
+</ul>]]></content:encoded></item><item><title>تخطيط غرفة الرنين المغناطيسي: ماذا تعني الطبعة الخامسة من إرشادات MHRA للمخططين</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/mhra-mri-guidance-fifth-edition-room-planning/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/mhra-mri-guidance-fifth-edition-room-planning/</guid><pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate><description>صدرت الطبعة الخامسة من إرشادات MHRA البريطانية لسلامة الرنين المغناطيسي في 2026. إليك نقاط التصميم والتركيب والقبول المهمة لمخططي المعدات.</description><category>الرنين المغناطيسي</category><category>تخطيط المعدات الطبية</category><category>تخطيط المستشفيات</category><category>المعايير</category><content:encoded><![CDATA[<p>جهاز الرنين المغناطيسي ليس مجرد معدة. فمجاله المغناطيسي يمتد خارج الغرفة، وغازاته المبردة تحتاج مسارًا إلى الهواء الخارجي، وبابه يحدد من يستطيع دخول مجال شديد القوة. وفي يوليو 2026 نشرت الهيئة التنظيمية البريطانية دليلًا أعيدت كتابته لإدارة هذه الأمور كلها. ويمكن لمخططين خارج بريطانيا أن يستفيدوا منه أيضًا.</p>
+<h2>ما الذي صدر</h2>
+<p>أصدرت هيئة MHRA (Medicines and Healthcare products Regulatory Agency) الطبعة الخامسة من <em>Safety Guidelines for Magnetic Resonance Imaging Equipment in Clinical Use</em> في 30 يوليو 2026. وتذكر صفحة GOV.UK تحديثات لاحقة في أغسطس وسبتمبر 2026، فحمّل دائمًا أحدث ملف PDF. ووفق GOV.UK والجمعية البريطانية لأخصائيي الأشعة (Society of Radiographers)، شارك في إعادة الكتابة هيئات مهنية منها IPEM وRoyal College of Radiologists وSociety of Radiographers وBritish Institute of Radiology وBAMRR، إضافة إلى خبراء دوليين في سلامة الرنين.</p>
+<p>الإرشادات هي أفضل ممارسة في بريطانيا، وليست كودًا تصميميًا لدول أخرى. والقانون المحلي وجهة الصحة المختصة لهما الأولوية. ومع ذلك فمنطق التخطيط فيها يصلح لأي مكان.</p>
+<p><img loading="lazy" alt="إنفوجرافيك: خمس نقاط تخطيط من إرشادات MHRA للرنين المغناطيسي: منطقة دخول محكومة، وباب واحد، وأنبوب quench، ومخططات المجال، وقبول مستقل" src="images/mhra-mri-guidance-fifth-edition-room-planning-points-ar.webp" /></p>
+<h2>1. أشرك خبير السلامة مبكرًا</h2>
+<p>ينص القسم 6.1.1 على ضم MR Safety Expert إلى فريق المشروع. ويصف القسم 4.1.3 هذا الشخص بأنه مصدر النصيحة العلمية في كل جوانب سلامة الرنين، وهو عادة MR clinical scientist حاصل على شهادة من نظام يقيّم المعرفة والخبرة. ويفصل القسم 4.1.2 بينه وبين MR Responsible Person الذي يدير سلامة الرنين يوميًا ولا ينبغي أن يقوم بدور الخبير.</p>
+<p>الدرس للمخطط بسيط: ادعُ الخبير قبل تثبيت مخطط الغرفة، لا بعده.</p>
+<h2>2. صمم منطقة الدخول المحكومة، لا غرفة الفحص وحدها</h2>
+<p>تتوقع الإرشادات أن تحدد كل وحدة MR controlled access area تحتوي بيئة الرنين. وهي تعمل كمنطقة عازلة وطبقة إضافية للتحكم في الدخول، وينبغي أن تقتصر على الفراغات التي يحتاجها الفحص. ومن النقاط التي تُضاف إلى الـ brief:</p>
+<ul>
+<li><strong>باب رئيسي واحد.</strong> ينص القسم 6.2.1 على أنه ينبغي عادة وجود باب واحد يتسع لمريض على سرير نقال أو كرسي متحرك أو سرير. ويُتفق مع المورد وخبير السلامة على اتجاه فتح الباب.</li>
+<li><strong>تحكم في الدخول لا يمكن مشاركته.</strong> يذكر القسم 4.2.1 بطاقات RFID مثالًا، ويستبعد الأقفال ذات الأرقام السرية لأن الرموز تنتشر بين من لا يُقصد بهم.</li>
+<li><strong>أبواب مغلقة.</strong> يذكر القسم نفسه أن أبواب المنطقة المحكومة تبقى مغلقة إلا وقت الدخول.</li>
+<li><strong>عدم تعطيل الـ interlocks.</strong> ينص القسم 6.3.5 على عدم تجاوز الـ interlocks التي توقف الفحص عند فتح باب RF.</li>
+</ul>
+<h2>3. خطط لأنبوب quench ولمخططات المجال</h2>
+<p>ينص القسم 6.2.3 على أن الأبخرة الباردة تُوجَّه عبر مجرى إلى خارج المبنى، وأن الـ dewars والمجاري يجب أن تكون غير حديدية مغناطيسية. ويطلب القسم 6.2.4 أن يقع مخرج التنفيس على مسافة آمنة من النوافذ القابلة للفتح والممرات ومسارات الهروب، وذُكرت مسافة 3 م أو منطقة الاستبعاد التي تحددها الشركة المصنعة، وأن يُحدَّد قطر الأنبوب وفق توصيات الشركة المصنعة وحساباتها التصميمية.</p>
+<p>ومخططات المجال لا تقل أهمية. ينص القسم 6.3.1 على أن تُتاح من الشركة المصنعة أو المورد التفاصيل الكاملة والمساقط ومخططات المجال المغناطيسي. ويحذر القسم 2.2.1 من أن كل تركيب قد يختلف بسبب المنشآت المحيطة مثل المصاعد والكمرات. قارن المخططات بالمبنى الفعلي، بما في ذلك الأدوار أعلى الغرفة وأسفلها والفراغات المجاورة.</p>
+<h2>4. حدد أين يتم الإنعاش</h2>
+<p>ينص القسم 4.4.2 على أن الإنعاش يتم أو يستمر في منطقة محددة مسبقًا خارج بيئة الرنين، وأن يُخرج المريض منها بأسرع ما يمكن. ويطلب كذلك توفير عربة غير حديدية مغناطيسية إذا تعذر فصل سرير الفحص. حدد هذه المنطقة ومسارها على المخطط، ثم أكدها مع الفريق السريري.</p>
+<h2>5. خطط للقبول والترقية والاستبدال</h2>
+<p>يطلب القسم 6.4.1 إجراء اختبارات قبول لخدمات الهندسة، ومنها الحجب، مع مورد جهاز الرنين قبل التركيب. وينصح القسم 6.4.2 بشدة باختبار قبول مستقل يجريه MR clinical scientist، وقد يشمل اختبار كابينة RF وتأكيدًا مستقلًا لمجال fringe field.</p>
+<p>وللعمر اللاحق أهمية أيضًا. ينص القسم 6.7.1 على أن جودة كابينة RF وأنابيب quench يجب أن تستوفي المتطلبات الحالية عند ترقية الجهاز. والباب والمسار والمخرج المصممة مع وضع الاستبدال في الحسبان تسهّل ذلك العمل مستقبلًا.</p>
+<h2>brief مختصر لفريق التصميم</h2>
+<ol>
+<li>سمِّ MR Safety Expert وMR Responsible Person.</li>
+<li>ارسم منطقة الدخول المحكومة وبابها الرئيسي الواحد وطريقة التحكم في الدخول.</li>
+<li>احصل على مخططات المجال من الشركة المصنعة وقارنها بالفراغات المجاورة.</li>
+<li>حدد مسار أنبوب quench وقطره مع المورد، مع مخرج آمن.</li>
+<li>علّم منطقة الإنعاش خارج بيئة الرنين.</li>
+<li>ضع اختبار القبول المستقل في البرنامج الزمني.</li>
+</ol>
+<h2>الخلاصة</h2>
+<p>الطبعة الجديدة لا تغيّر ما يسأله المخططون، لكنها تزيده وضوحًا: من يستشير، ومن يدخل، وأين يذهب الغاز، وإلى أي مدى يمتد المجال، ومن يتحقق من النتيجة. ضع هذه الإجابات الخمس على المخططات قبل طلب الجهاز.</p>
+<h2>المصادر</h2>
+<ul>
+<li><a href="https://www.gov.uk/government/publications/safety-guidelines-for-magnetic-resonance-imaging-equipment-in-clinical-use" target="_blank" rel="noopener">GOV.UK: Magnetic resonance imaging equipment in clinical use, safety guidelines</a></li>
+<li><a href="https://assets.publishing.service.gov.uk/media/6abcc48b386b60b8c599ea05/MHRA_MRI_Guidance_v5-0-04.pdf" target="_blank" rel="noopener">MHRA: Safety guidelines for magnetic resonance imaging equipment in clinical use, fifth edition (PDF)</a></li>
+<li><a href="https://www.sor.org/news/mri/mri-safety-guidelines-update-a-‘fantastic-example" target="_blank" rel="noopener">Society of Radiographers: MRI safety guidelines update</a></li>
+</ul>]]></content:encoded></item><item><title>مراجعة ISO 19650: ما الذي يتابعه مخططو المعدات</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/iso-19650-revision-equipment-planners/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/iso-19650-revision-equipment-planners/</guid><pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate><description>تقترح مسودات ISO 19650 الجديدة عملية واحدة لعمر الأصل كله وأسماء جديدة لوثائق مألوفة. ما المقترح، وما الساري حاليًا، وما الذي تفعله الآن.</description><category>ISO 19650</category><category>BIM</category><category>إدارة المعلومات</category><category>تخطيط المعدات الطبية</category><content:encoded><![CDATA[<p>ثلاثة مصطلحات مألوفة قد تحمل قريبًا أسماء جديدة: BIM execution plan وEIR وTIDP. مراجعة ISO 19650 ما زالت مسودة، فلا شيء يتغير في تعاقدك اليوم، لكن يفيدك أن تعرف إلى أين يتجه النص.</p>
 <h2>أين وصلت المراجعة</h2>
 <p>تدرج ISO إصدارات جديدة من الأجزاء 1 و2 و3 بصفة <strong>Draft International Standards</strong>. فُتح باب التعليق على مسودتي الجزأين 1 و2 في 10 مارس 2026، ثم تبعتهما مسودة الجزء 3.</p>
 <p>الإصدارات المنشورة ما زالت سارية. تسجل ISO أن ISO 19650-1:2018 روجع وأُكد في 2024، وذكرت إحاطة BSI وnima عن المسودات أن إصدارات 2018 باقية كما هي.</p>
