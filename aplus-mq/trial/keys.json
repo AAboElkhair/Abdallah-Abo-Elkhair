@@ -1,68 +1,68 @@
 {
   "v": 1,
-  "version": "0.55.9",
+  "version": "0.55.10",
   "file": "a-plus-mq-trial.bin",
-  "name": "A\u002B MQ Setup 0.55.9.exe",
-  "size": 14241552,
-  "sha256": "d23f7ffe4e884c16105156e3d09bd93823c5ff8660a66fe0e1307cc99e24a96a",
+  "name": "A\u002B MQ Setup 0.55.10.exe",
+  "size": 14265720,
+  "sha256": "8d0bacc47753ed3f1ab42ab366f74ca0d2288f6f3768a72811416a3be34a161f",
   "iter": 310000,
-  "notes": "Room Layout Sheet: item colours right in any project, 4 to 1 elevations, outlet schedules side by side, no overlapping text | Room data: specialty clinics with their own name, Arabic name and function | Clearance Check: safety margin on every side of the clearance zones",
+  "notes": "Setup: no certificate is added to Windows unless you ask for it | Updates and uninstall no longer use hidden command windows that antivirus programs block | Signatures carry a timestamp",
   "released": "2026-12-14",
   "keys": {
     "53990bc65ab09f3a": {
-      "s": "b8eFlVxtqYi/YULabngsHg==",
-      "i": "YtjtEPsG6NGO\u002BrkT",
-      "k": "dHoQPtzZPL2sspVrFe3BPt/\u002Bsm0RNNe41uXisCeCeXDpW3otvz4x7\u002BFiNS3y/SS9"
+      "s": "uwjEJyt160skfqhoPgBQLw==",
+      "i": "Fnl5MhQdWGeZAR3r",
+      "k": "KirdIoXQrLAtk0E5V8Dl6Q2nc/RJoaHJZJabS0XOcGspKo8ggJxdDcMDm9daYtF1"
     },
     "0cc52f50927d1be8": {
-      "s": "5YYZZUEpDMDSXQE\u002BVZ4oVA==",
-      "i": "mNbDvEYy\u002BNKfQ\u002BnP",
-      "k": "8JnsYG5E/eRqV1hLlP8UyFLE/I\u002BPwlN8yBnpDxiIik7\u002BxsMCp9fGNXtGXzBavYIA"
+      "s": "wPXlPELWzUETDXqk4yWBRQ==",
+      "i": "qh6Rcb\u002Bpl/lni5CO",
+      "k": "\u002BGhyPIFgUCQ1Z5SOhrALn3\u002B31b4SLHTeU5MzqlwOnUIYL2atLzL/ZKJgqWuLghUQ"
     },
     "b84268165bab93c8": {
-      "s": "BwbV\u002BcITOsKJEQtgZLys8g==",
-      "i": "K2Q63YHEoC\u002BjczTq",
-      "k": "2efAO8LS4SUsPPppVHv8ht9hiN\u002BSboc7\u002B1Kys7jeTSsqQHVMB8w2uU\u002B/whI5gc6o"
+      "s": "wlJwIGdxfbhfPaSuIYLggQ==",
+      "i": "Stec1VJ3oQx6Q9Lf",
+      "k": "DvwRXerxCoNERXOPew7EH7WkKuPKyTWk0plapJAyME3eegIGfEnnHEwRIokMPQmy"
     },
     "5ec5889c60798bfc": {
-      "s": "qatIRAk70kSg97IxuybW6g==",
-      "i": "mN9qc0tHcle\u002BjmGb",
-      "k": "dhHyUrZGmF/VQP0ZAgvrHOnerDs5qjxWfSROPj8AUZMh\u002BiTQrUs4KIpe5C5gPVq9"
+      "s": "5eLjjRPI0nQBNiviVaNQOQ==",
+      "i": "XzEWtnln\u002BHDY4t7n",
+      "k": "oqXX1aA9uubrxeugojLbzMV7CVXwjNVUVLNXoKtZn/LO8FxdFl6JH9b\u002BYZVm2mXB"
     },
     "a2534d1b777eb83c": {
-      "s": "ZF99kKfXvwdWGMR0AtKRfw==",
-      "i": "c0/x5zGN1ktEhkWR",
-      "k": "csatoZNiwNJ90wOVFdYbCvW4Cf28Dscf0QyZtLPGniE7PndmYWKPVqhPpgNYz9q/"
+      "s": "rXgh9koMgY7zyKUMHNvdhw==",
+      "i": "FfEPi9fWBYQgPDxz",
+      "k": "AZd3heiucY4GphGrEmx0z8gCndrvY2YXizdXb2xdxdGpONPKCFT3/Ka\u002BHqvGcjex"
     },
     "dc967148cf11b372": {
-      "s": "ipt6mgj617IVm6ZsxMvE5A==",
-      "i": "93sDUpBH8ix7QMhm",
-      "k": "sfbiwVyh8140HbkygcQm6ayUUZdfQI1w6KCSoUil8XGEie4vL4GXt0lR6y5lxF1r"
+      "s": "tWGehszIikBMw0jD7skAoA==",
+      "i": "uOKUcSw0xEH14YCS",
+      "k": "BZ7vT8aPv1zMlfCve1O8V3pMwUkQ46S\u002BuxPJxyyNhluhyItSjAqbHLUJkd625\u002BdB"
     },
     "2c2dc244b4eab701": {
-      "s": "Mhstj8zekhQrvwTabxgmYw==",
-      "i": "hAEp\u002BJR073yxDLHo",
-      "k": "Ae3G5ow34hmzJEq3bBHxAxRs4i9Hscmc8h3UaS/MBP94ja1FNGJJ2suXzM4xvTIc"
+      "s": "YnPoswx9d8JZ3YOemF02Nw==",
+      "i": "xNrULhFc\u002BNBjq3GK",
+      "k": "mXCrotApWEpN9llktd9s7kV/nKAr\u002BzHdnRLEZKA3SgoxtGxfMKYTQkaoAfDc5yCp"
     },
     "5b7ed24d15ec48c5": {
-      "s": "PX5LhYvI8UxK2u1dBR6sGw==",
-      "i": "jBIM7j/A\u002Bqas0FJv",
-      "k": "jIAuk/\u002Bc6GHKanoRr3RVc4SIR1JAo5hJUMaQpZfFtB9zU/QQh9bX24ADBpVIo8C0"
+      "s": "Ga0r0hdRm1M\u002BTq56gRX6GQ==",
+      "i": "/4V6OXhoUSru2yw4",
+      "k": "TUvVWh7fTW0XGFz7iH3fh9JhySlS/Qu32dYjDEb0OrkgqtcC\u002BBRJ3YV2z2MgcV5g"
     },
     "93dbcb9833dcba57": {
-      "s": "56/nH2hqcpZ7DN\u002BVVR7YWA==",
-      "i": "v88O/kdWrw4cVlLe",
-      "k": "Ji6\u002BSLCWM9yb0asAYL\u002BS2J93JRwcVR6Ljzl/P9Z0SWzkGAvJ2EgmGa/1GNMU7fau"
+      "s": "JFOdY0t1SLGFBE6Kv7l3PQ==",
+      "i": "g\u002BlrdHPj14wwWhfN",
+      "k": "sMMjH0mU8XKdoTfb8oI65qpijJmGoFv66gl88hRNuINbw1WmiI76SmRs7U/Vd3Uo"
     },
     "cd1dd2f98c06c3e5": {
-      "s": "FkMURxeJp3IYmojs1b4A7g==",
-      "i": "acnn6Md0gKJFWbyC",
-      "k": "XUt2KhVjgk3sqVc3XSONiyoPgjbirfXcFZOHVs2io8Jmrk3rrC/vU0Z7Qelfbknq"
+      "s": "63vsPA7O9AUaWLvprG6Lnw==",
+      "i": "7TSQYjZFFa424aGd",
+      "k": "mhnPSStRIeAoKSM9SiW30YdyK3XtDIvVzRHArjTg8uaRvY/6RC8Fl3t8fhqOIktJ"
     },
     "b4a0b6037ae5aebf": {
-      "s": "\u002Br2sSX8\u002Bu9kqlVzPBSU/\u002Bg==",
-      "i": "jSbkOuOkiFkaeHzz",
-      "k": "ZbhmfxpWEmb6XebcsJY1bQX26PH3n19SHZFz/Npijv91S3Snin9Q0dFejf2mDtqi"
+      "s": "nNLEhXCm5kkznM\u002BcD0on/g==",
+      "i": "xQbfukTmKprVC8SR",
+      "k": "j61XP\u002BDFRRrHKGFlkiTg95of1k1SBDXELggPZ9aNoT0TVyL47mphb6gmkscynbQ9"
     }
   }
 }
