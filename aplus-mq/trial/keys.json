@@ -1,68 +1,68 @@
 {
   "v": 1,
-  "version": "0.55.10",
+  "version": "0.61.0",
   "file": "a-plus-mq-trial.bin",
-  "name": "A\u002B MQ Setup 0.55.10.exe",
-  "size": 14265720,
-  "sha256": "8d0bacc47753ed3f1ab42ab366f74ca0d2288f6f3768a72811416a3be34a161f",
+  "name": "A\u002B MQ Setup 0.61.0.exe",
+  "size": 15080312,
+  "sha256": "89daab14cb4c0d68b1bf8c0bfa665d0629a542eba2900130d3d93d55a6ac7def",
   "iter": 310000,
-  "notes": "Setup: no certificate is added to Windows unless you ask for it | Updates and uninstall no longer use hidden command windows that antivirus programs block | Signatures carry a timestamp",
-  "released": "2026-12-14",
+  "notes": "New tool: Room Data Sheet. A data sheet per room without plans, as a PDF or as an Excel file of the MEP requirements by code | New tool: Drawing List. Rooms, spaces or views and their sheets with a status, to Excel, a schedule or PDF | New: MCP Bridge. Claude Code can read your open Revit model and, if you allow it, change it. Also a plugin for AutoCAD 2027 | Room Auto-Layout: wall items hang on the wall face, and the Janitor room is laid out | BOQ finds the unit costs of project codes | Room Layout Sheet reads Spaces through a linked model | Every A\u002B MQ window can be resized and maximized",
+  "released": "2026-12-18",
   "keys": {
     "53990bc65ab09f3a": {
-      "s": "uwjEJyt160skfqhoPgBQLw==",
-      "i": "Fnl5MhQdWGeZAR3r",
-      "k": "KirdIoXQrLAtk0E5V8Dl6Q2nc/RJoaHJZJabS0XOcGspKo8ggJxdDcMDm9daYtF1"
+      "s": "pBbfqAiwWT21Gse1baAehQ==",
+      "i": "3KQQgU6GYNn6v7kT",
+      "k": "7ra8dI\u002BOYuVFod5WhhLNtYC1RbGI/JWekrncDsz7PZ0pug0uNuPrjtvt6EgREPJ4"
     },
     "0cc52f50927d1be8": {
-      "s": "wPXlPELWzUETDXqk4yWBRQ==",
-      "i": "qh6Rcb\u002Bpl/lni5CO",
-      "k": "\u002BGhyPIFgUCQ1Z5SOhrALn3\u002B31b4SLHTeU5MzqlwOnUIYL2atLzL/ZKJgqWuLghUQ"
+      "s": "qQ2AU7eeOXdUJTcvX9Zclg==",
+      "i": "JruM4tiMWZqe0zP5",
+      "k": "P0ODweleC8WXSD7rAf53NOBnazQHncdShLSgyLrhOQim\u002B\u002BIajY1\u002B3Gd6VggHm9im"
     },
     "b84268165bab93c8": {
-      "s": "wlJwIGdxfbhfPaSuIYLggQ==",
-      "i": "Stec1VJ3oQx6Q9Lf",
-      "k": "DvwRXerxCoNERXOPew7EH7WkKuPKyTWk0plapJAyME3eegIGfEnnHEwRIokMPQmy"
+      "s": "58lybbgHBjumgsap/cnJDA==",
+      "i": "jRrf3DAGpFY6I7ru",
+      "k": "GRxoQx327u43HyGllEPSCJpwB\u002BxzXNZ2DlfqZ9DqABaTzXQOv/tks6qTiTV7VTzB"
     },
     "5ec5889c60798bfc": {
-      "s": "5eLjjRPI0nQBNiviVaNQOQ==",
-      "i": "XzEWtnln\u002BHDY4t7n",
-      "k": "oqXX1aA9uubrxeugojLbzMV7CVXwjNVUVLNXoKtZn/LO8FxdFl6JH9b\u002BYZVm2mXB"
+      "s": "cUkTEgBrQmFFNJpBNcxRuw==",
+      "i": "3jLHKOez9\u002BhMr1BB",
+      "k": "tKt2f4altGjCW3rFQbGfIUumQiPZux8MjDau/8pjDlT/KYfvpuNAbago1KYTnjX2"
     },
     "a2534d1b777eb83c": {
-      "s": "rXgh9koMgY7zyKUMHNvdhw==",
-      "i": "FfEPi9fWBYQgPDxz",
-      "k": "AZd3heiucY4GphGrEmx0z8gCndrvY2YXizdXb2xdxdGpONPKCFT3/Ka\u002BHqvGcjex"
+      "s": "fkZhZ5ST2jV73YcFMWpKHQ==",
+      "i": "/l4O\u002B/vJq124G6ca",
+      "k": "a2ZhzRv/wrRe/vg9D\u002BYLBTQaM\u002B9SuI1JNp9qaCDlFjGraylUf0Lnh1bGYXNGsoQV"
     },
     "dc967148cf11b372": {
-      "s": "tWGehszIikBMw0jD7skAoA==",
-      "i": "uOKUcSw0xEH14YCS",
-      "k": "BZ7vT8aPv1zMlfCve1O8V3pMwUkQ46S\u002BuxPJxyyNhluhyItSjAqbHLUJkd625\u002BdB"
+      "s": "YLJjnIHcBtweay/\u002BPiqLEQ==",
+      "i": "gZe\u002B\u002ByGKGghHFgP5",
+      "k": "0N\u002BzLJUWrlp//bV8jkfYr3ypwooBorV5XyOtCNJ2xJMUrAGYjFXYX1wC5/JaZDDI"
     },
     "2c2dc244b4eab701": {
-      "s": "YnPoswx9d8JZ3YOemF02Nw==",
-      "i": "xNrULhFc\u002BNBjq3GK",
-      "k": "mXCrotApWEpN9llktd9s7kV/nKAr\u002BzHdnRLEZKA3SgoxtGxfMKYTQkaoAfDc5yCp"
+      "s": "RF\u002BekFv5gDKa72oFxJ1xvg==",
+      "i": "i0OV6tZzqN8Qjd\u002Bt",
+      "k": "0K3Hc3or4q1cDHff9VF4GwXIqzlYcA7U1IWUdlnxWQi8HmWJyqOZCqmnMM4J/YtR"
     },
     "5b7ed24d15ec48c5": {
-      "s": "Ga0r0hdRm1M\u002BTq56gRX6GQ==",
-      "i": "/4V6OXhoUSru2yw4",
-      "k": "TUvVWh7fTW0XGFz7iH3fh9JhySlS/Qu32dYjDEb0OrkgqtcC\u002BBRJ3YV2z2MgcV5g"
+      "s": "2RzDDorkj6YvnYwhv2EpHQ==",
+      "i": "4zVqgQ2QKblJGA5i",
+      "k": "\u002B1a5oWe5nnWHm8Xt1m6BD\u002BgOWrMGYQYphYh21BhKKqtgqt5F9U\u002B/swUuX0ookuiQ"
     },
     "93dbcb9833dcba57": {
-      "s": "JFOdY0t1SLGFBE6Kv7l3PQ==",
-      "i": "g\u002BlrdHPj14wwWhfN",
-      "k": "sMMjH0mU8XKdoTfb8oI65qpijJmGoFv66gl88hRNuINbw1WmiI76SmRs7U/Vd3Uo"
+      "s": "/Ii4a\u002B3cyOK07NV0REqDXQ==",
+      "i": "fQAv8W3PTesIG/Bx",
+      "k": "RnJleE8V6/PO99P5\u002B9cibnbkSW82\u002BwoohGhs9k/pZfhmHs7W\u002Bnlv6uTDt1hXGLUd"
     },
     "cd1dd2f98c06c3e5": {
-      "s": "63vsPA7O9AUaWLvprG6Lnw==",
-      "i": "7TSQYjZFFa424aGd",
-      "k": "mhnPSStRIeAoKSM9SiW30YdyK3XtDIvVzRHArjTg8uaRvY/6RC8Fl3t8fhqOIktJ"
+      "s": "DA9iptQ\u002BJyXCWxRTo5Jchg==",
+      "i": "qmZSJ6x7B/wYcMnJ",
+      "k": "wlTUuV4OZeo5PsAqOqZhQVkcmyMXu9LS1kawyEc0viRZi8C2OnNDdoh5SzdbWzf7"
     },
     "b4a0b6037ae5aebf": {
-      "s": "nNLEhXCm5kkznM\u002BcD0on/g==",
-      "i": "xQbfukTmKprVC8SR",
-      "k": "j61XP\u002BDFRRrHKGFlkiTg95of1k1SBDXELggPZ9aNoT0TVyL47mphb6gmkscynbQ9"
+      "s": "\u002BfuJcB59jVHveKlE4XS5UQ==",
+      "i": "uigXZQ883jqVn4Mk",
+      "k": "ox50kRf\u002BDU6NBKH0DTuFcUjk6AqbaZH12k2IgRAXfVSlkeXpKMTQQ4dvyTUZl\u002BXl"
     }
   }
 }
