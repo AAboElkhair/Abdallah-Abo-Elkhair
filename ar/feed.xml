@@ -1,5 +1,156 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/</link><description>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</description><language>ar</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/feed.xml" rel="self" type="application/rss+xml"/><item><title>GMDN وUMDNS وMasterFormat: نوعان من الرموز لقائمة معدات واحدة</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/gmdn-umdns-vs-construction-classification/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/gmdn-umdns-vs-construction-classification/</guid><pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate><description>أنظمة تسمية الأجهزة مثل GMDN وUMDNS تحدد ما هو الجهاز، بينما يضعه MasterFormat وOmniClass في المشروع. نوضح كيف يتكاملان في قائمة معدات واحدة.</description><category>GMDN</category><category>UMDNS</category><category>التصنيف</category><category>تخطيط المعدات الطبية</category><content:encoded><![CDATA[<p>قد تحمل قائمة المعدات عدة رموز في عدة أعمدة، وكثيرًا ما تعامل الفرق هذه الرموز على أنها قابلة للتبادل. لكنها ليست كذلك. بعضها يقول ما هو الجهاز، وبعضها يقول أين مكانه في المشروع. ومعرفة الفرق توفر ساعات من العمل حين تنتقل البيانات من البرنامج إلى النموذج إلى سجل الأصول.</p>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/</link><description>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</description><language>ar</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/feed.xml" rel="self" type="application/rss+xml"/><item><title>مستوى الحاجة إلى المعلومات: توقف عن طلب كل شيء عن كل جهاز</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/level-of-information-need-medical-equipment/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/level-of-information-need-medical-equipment/</guid><pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate><description>المعيار ISO 7817-1 يسأل لماذا تحتاج المعلومة قبل أن يسأل كم تحتاج. كيف تطبق مستوى الحاجة إلى المعلومات على المعدات الطبية في مشروع BIM صحي.</description><category>ISO 19650</category><category>BIM للمنشآت الصحية</category><category>تخطيط المعدات الطبية</category><category>معايير BIM</category><content:encoded><![CDATA[<p>"املأ كل الخصائص لكل المعدات". يبدو طلبًا دقيقًا، لكنه ينتج عمليًا مئات الحقول الفارغة أو المخمنة، ولا أحد يستطيع تحديد المهم منها. أما مفهوم Level of information need فيبدأ من الطرف الآخر: لأي غرض هذه المعلومة؟</p>
+<h2>ما الذي يعرّفه المعيار</h2>
+<p>يعرّف المعيار ISO 7817-1:2024 مستوى الحاجة إلى المعلومات بأنه إطار يحدد مدى المعلومات ودرجة تفصيلها. وهو ينطبق على دورة حياة الأصل المبني كلها، ومرتبط بسلسلة ISO 19650.</p>
+<p>ويلخص دليل UK BIM Framework الخاص بـ ISO 19650، الصادر قبل نشر ISO 7817-1، القاعدة العملية بوضوح: حدد الحد الأدنى اللازم لكل غرض، وما زاد على ذلك هدر. كما أن طلب أقل مما يلزم خطر أيضًا.</p>
+<h2>أجب عن أربعة أسئلة أولًا</h2>
+<p>قبل تسمية أي خاصية، يشير المعيار إلى أربعة متطلبات مسبقة.</p>
+<p><img loading="lazy" alt="مخطط للمتطلبات الأربعة المسبقة: الغرض، ومرحلة التسليم، والأطراف، والعناصر" src="images/level-of-information-need-medical-equipment-prerequisites-ar.webp" /></p>
+<p><em>المتطلبات المسبقة الأربعة في ISO 7817-1 مع أمثلة من المعدات.</em></p>
+<ul>
+<li><strong>الغرض:</strong> لماذا نحتاجها؟ تخطيط الفراغ، وتنسيق الخدمات، والشراء، والصيانة أغراض مختلفة.</li>
+<li><strong>مرحلة التسليم (Milestone):</strong> متى؟</li>
+<li><strong>الأطراف:</strong> من يقدمها ومن يستلمها؟</li>
+<li><strong>العناصر:</strong> أي البنود، وضمن أي هيكل تصنيفي؟ مصباح جراحي واحد أم مجموعة المعلقات السقفية كلها؟</li>
+</ul>
+<p>ويضيف الدليل البريطاني أن تحديد مستوى الحاجة إلى المعلومات دون غرض واضح لا يتوافق مع ISO 19650-1.</p>
+<h2>ثم حدد ثلاثة أنواع من المعلومات</h2>
+<p><img loading="lazy" alt="رسم يوضح ثلاثة أنواع من المعلومات: الهندسية، والأبجدية الرقمية، والوثائق، مع جوانب كل منها" src="images/level-of-information-need-medical-equipment-types-ar.webp" /></p>
+<p><em>يُحدد كل نوع مستقلًا. قد يحتاج الشكل البسيط إلى بيانات غنية، والعكس.</em></p>
+<p><strong>المعلومات الهندسية (Geometrical)</strong> لها خمسة جوانب: التفصيل، والأبعاد، والموقع، والمظهر، والسلوك البارامتري. و<strong>المعلومات الأبجدية الرقمية (Alphanumerical)</strong> تشمل التعريف ومحتوى المعلومات، أي قائمة الخصائص المطلوبة. أما <strong>الوثائق (Documentation)</strong> فهي مجموعة المستندات المطلوبة عن العنصر.</p>
+<p>وهذا الفصل هو الجزء المفيد. فعبارة مثل "LOD 300" تتحدث أساسًا عن مدى إمكانية الاعتماد على الهندسة، ولا تخبر المورد بالبيانات أو المستندات التي عليه تسليمها.</p>
+<h2>مثال تطبيقي</h2>
+<p>خذ مصباحًا جراحيًا معلقًا بالسقف. المصفوفة التالية للتوضيح وليست نصًا من أي معيار، فأغراض مشروعك وعقوده هي التي تحدد البنود الفعلية.</p>
+<p><img loading="lazy" alt="مصفوفة توضيحية لمصباح جراحي سقفي في التصميم والتنسيق والتسليم: الهندسة والبيانات والمستندات" src="images/level-of-information-need-medical-equipment-matrix-ar.webp" /></p>
+<p><em>مثال توضيحي لعنصر واحد في ثلاث مراحل.</em></p>
+<p>لاحظ ما يتغير بين الأعمدة. في البداية يكفي حجم مبسط وموقع داخل الغرفة لاختبار الفراغ. وعند التنسيق تصبح الدعامات ونطاق الحركة ووصلات الخدمات أهم من المظهر. وعند التسليم تنتقل القيمة إلى الأرقام التسلسلية وأدلة التشغيل والشهادات، وقد لا يحتاج الشكل إلى أي تفصيل إضافي.</p>
+<h2>أين يأتي التحقق</h2>
+<p>لا تفيد المتطلبات إلا إذا أمكن فحصها، ويخصص ISO 7817-1 بندًا للتحقق والمصادقة. وللمعلومات المحفوظة في نماذج IFC، يتيح معيار Information Delivery Specification (IDS) من buildingSMART، المعتمد معيارًا نهائيًا بإصداره 1.0 في 2024، كتابة متطلبات تستطيع البرامج اختبارها.</p>
+<p>وكن واضحًا بشأن حدوده. قد ينجح النموذج لأن حقل الرقم التسلسلي ممتلئ، بينما الرقم يخص وحدة أخرى. الفحص الآلي يختبر ما في النموذج، أما التحقق في الموقع فيظل هو الذي يختبر صحته.</p>
+<h2>ابدأ صغيرًا</h2>
+<ol>
+<li>اختر خمس مجموعات من المعدات تسبب أكبر مخاطر في التنسيق أو التسليم.</li>
+<li>اكتب لكل منها الغرض في كل مرحلة في جملة واحدة.</li>
+<li>اذكر فقط الهندسة والخصائص والمستندات التي يحتاجها ذلك الغرض.</li>
+<li>سمِّ مقدم المعلومة ومستلمها.</li>
+<li>قرر كيف سيُفحص كل بند.</li>
+<li>احذف أي حقل لا يستطيع أحد تبريره.</li>
+</ol>
+<p>ثم أعد استخدام المصفوفة مع المجموعة التالية. متطلب قصير يُسلَّم فعلًا أنفع من متطلب طويل يُتجاهل.</p>
+<h2>أخطاء شائعة</h2>
+<ul>
+<li><strong>مستوى واحد للنموذج كله.</strong> موزع معقم معلق على الحائط وجهاز تصوير لا يحملان المخاطرة نفسها.</li>
+<li><strong>نسخ قائمة خصائص المشروع السابق.</strong> تنتقل الحقول القديمة دون أغراضها القديمة.</li>
+<li><strong>مطالبة المصمم ببيانات لا يملكها إلا المورد.</strong> لا توجد أرقام تسلسلية قبل اختيار المنتج وتوريده.</li>
+<li><strong>لا يوجد مستلم.</strong> إذا لم يكن أحد سيفتح الملف أو يقرأ الحقل، فاسأل عن سبب طلبه.</li>
+</ul>
+<h2>الخلاصة</h2>
+<p>اسأل "لماذا" قبل "كم". يأتي الغرض والمرحلة والأطراف والعناصر أولًا، ثم الهندسة والبيانات والمستندات، كلٌّ بشروطه. وفي المعدات الطبية، يبقي هذا المصممين والموردين منشغلين بمعلومات سيستخدمها أحد فعلًا.</p>
+<h2>المصادر</h2>
+<ul>
+<li><a href="https://cdn.standards.iteh.ai/samples/82914/ee2fa4d656da42b9a9e2d20a9895f6f4/ISO-7817-1-2024.pdf" target="_blank" rel="noopener">ISO 7817-1:2024, Level of information need: concepts and principles (preview)</a></li>
+<li><a href="https://www.ukbimframework.org/wp-content/uploads/2021/02/Guidance-Part-D_Developing-information-requirements_Edition-2.pdf" target="_blank" rel="noopener">UK BIM Framework: Guidance Part D, developing information requirements</a></li>
+<li><a href="https://itcon.org/papers/2024_14-ITcon-Oliveira.pdf" target="_blank" rel="noopener">ITcon 2024: research paper on level of information need</a></li>
+<li><a href="https://comms.buildingsmart.org/the-buildingsmart-newsletter-is-here-for-june-2024" target="_blank" rel="noopener">buildingSMART newsletter, June 2024: IDS 1.0 final standard</a></li>
+<li><a href="https://pbctoday.co.uk/news/digital-construction-news/bim-news/how-ids-checks-bim-information-requirements-automatically/168335/" target="_blank" rel="noopener">PBC Today: how IDS checks BIM information requirements</a></li>
+</ul>]]></content:encoded></item><item><title>متى تُستبدل المعدات الطبية؟ العمر مجرد مؤشر واحد</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/medical-equipment-replacement-planning-criteria/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/medical-equipment-replacement-planning-criteria/</guid><pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate><description>العمر وحده سبب ضعيف للاستبدال. كيف تستخدم حالة الجهاز والدعم الفني والحاجة الإكلينيكية ومعدل الاستخدام لبناء خطة إحلال يمكنك الدفاع عنها.</description><category>دورة حياة المعدات</category><category>تخطيط المعدات الطبية</category><category>المشتريات</category><category>تخطيط المستشفيات</category><content:encoded><![CDATA[<p>جهازان اشتُريا في اليوم نفسه. بعد سنوات، ما زالت قطع غيار الأول ودعمه الفني متاحين ومستخدموه راضين، بينما فقد الثاني هذه الثلاثة. الخطة التي تستبدل الاثنين لمجرد أنهما بلغا العمر نفسه ستنفق المال بالترتيب الخطأ.</p>
+<h2>ابدأ بالعمر المتوقع ثم اختبره</h2>
+<p>العمر مهم. يذكر دليل MHRA لإدارة الأجهزة الطبية أن دورة الحياة المتوقعة للجهاز ينبغي أن تُسجل في سجل الجرد حيثما كان ذلك مناسبًا، ثم تُراجع مقابل سجلات الاستخدام والصيانة والإصلاح لمعرفة ما إذا كان تاريخ الانتهاء يحتاج إلى تعديل.</p>
+<p>وتنطلق دائرة الصحة الهندية الأمريكية (IHS) من نقطة مشابهة، إذ يستخدم تعميمها الخاص بالمعدات الطبية تقديرات جمعية المستشفيات الأمريكية (AHA) للأعمار الافتراضية للأصول لتقدير نهاية العمر النافع تقريبيًا. ثم يطلب مراعاة عوامل أخرى مستمدة من المعيار ANSI/AAMI EQ56، منها الاعتمادية وتكلفة الملكية والتوافق.</p>
+<p>لذلك تعامل مع العمر المتوقع على أنه موعد لإلقاء نظرة أدق، لا على أنه الحكم النهائي.</p>
+<h2>ما الذي يستدعي المراجعة</h2>
+<p>يعرض دليل MHRA مجموعة واسعة من العوامل. ويصنفها الرسم التالي في أربع مجموعات لتسهيل استخدامها. هذا التصنيف أداة تخطيطية وليس جزءًا من الدليل.</p>
+<p><img loading="lazy" alt="رسم: عوامل الاستبدال من دليل MHRA مقسمة إلى الحالة، والدعم، والعامل الإكلينيكي والتقني، والطلب على الخدمة" src="images/medical-equipment-replacement-planning-criteria-triggers-ar.webp" /></p>
+<p><em>عوامل مختارة من دليل MHRA (يناير 2021)، مصنفة لأغراض التخطيط.</em></p>
+<p>وهناك إشارتان تستحقان التحرك المبكر. خطاب الشركة المصنعة بشأن "انتهاء الدعم" أو "نهاية العمر" ينبغي، بحسب تعميم IHS، أن يطلق تقييمًا دقيقًا لمدى توافر قطع الغيار والدعم الفني. كما يشير دليل MHRA إلى أن الاستدعاء (Recall) من الشركة المصنعة يتقدم على الاعتبارات الأخرى.</p>
+<h2>حوّل الآراء إلى درجات</h2>
+<p>كثيرًا ما تتحول قوائم الإحلال إلى سباق: من يطلب بصوت أعلى. التقييم الموزون يجعل المفاضلة ظاهرة للجميع.</p>
+<p>في دراسة منشورة عام 2025 في مجلة <em>Risk Management and Healthcare Policy</em>، طلب الباحثون من خبراء في مستشفيات من المستوى الثالث في كوريا وزن خمسة عوامل باستخدام Analytic Hierarchy Process (AHP)، وحللوا 71 استجابة.</p>
+<p><img loading="lazy" alt="رسم بياني لأوزان قرار الاستبدال في دراسة كورية عام 2025: الإكلينيكي 34%، السلامة 27%، التقنية 17%، الدعم 16%، التكلفة 6%" src="images/medical-equipment-replacement-planning-criteria-weights-ar.webp" /></p>
+<p><em>الأوزان كما أوردها Park وزملاؤه عام 2025، من دولة واحدة ونوع واحد من المستشفيات.</em></p>
+<p>جاءت العوامل الإكلينيكية، مثل أداء الوظيفة الأساسية وتوافر أجهزة بديلة، في المرتبة الأولى، وجاءت التكلفة أخيرًا. لا تنقل هذه الأرقام إلى مستشفاك كما هي، فالدراسة شملت نوعًا واحدًا من المنشآت في دولة واحدة. ما يمكن نقله هو المنهج: اتفقوا على العوامل وأوزانها <strong>قبل</strong> أن يرى أحد قائمة الأجهزة.</p>
+<p>نسخة عملية مبسطة:</p>
+<ul>
+<li>أعطِ كل عامل درجة على مقياس قصير، مثلًا من 1 إلى 5، مع تعريف مكتوب لكل درجة.</li>
+<li>سجل الدليل وراء كل درجة: تاريخ الإصلاح، وفترات التوقف، وخطابات المورد، وملاحظات المستخدمين.</li>
+<li>افصل حالات السلامة العاجلة عن القائمة المرتبة، حتى لا تنتظر دورة الميزانية.</li>
+</ul>
+<h2>خطة لعدة سنوات بدل السباق السنوي</h2>
+<p>ينصح دليل MHRA بأن يتم الشراء وفق خطة استثمار وإحلال متعددة السنوات، مع تقييم تكلفة العمر الكامل ودعم الصيانة والتدريب قبل الشراء. وتتيح الخطة المتجددة توزيع الإنفاق وتجميع المشتريات المتشابهة.</p>
+<p><img loading="lazy" alt="مخطط عملية: سجل الجرد، ثم مؤشرات المراجعة، ثم التقييم الموزون، ثم الخطة متعددة السنوات، ثم فحص الغرفة والخدمات، ثم العودة إلى السجل" src="images/medical-equipment-replacement-planning-criteria-loop-ar.webp" /></p>
+<p><em>دورة مراجعة مقترحة لفرق التخطيط.</em></p>
+<h2>لا تنسَ الغرفة</h2>
+<p>نادرًا ما يكون الإحلال تبديلًا مطابقًا على الرسومات. قد يختلف الطراز الأحدث في المقاس أو الوزن أو القدرة الكهربائية أو وصلات البيانات أو التبريد أو مسافات الخدمة. قبل اعتماد الميزانية، قارن المتطلبات الجديدة بورقة بيانات الغرفة (RDS) ومخطط الغرفة الحالي، وقدّر تكلفة أي أعمال إنشائية مع الجهاز. وفي أجهزة التصوير الكبيرة، يدخل مسار الإخراج والإدخال داخل المبنى في الفحص نفسه.</p>
+<p>وخطط كذلك للخروج من الخدمة. فالإخراج من الخدمة يحتاج إلى سياسة، والأجهزة التي تخزن بيانات المرضى يجب جعل بياناتها غير قابلة للاسترجاع قبل البيع أو التخلص، وفق دليل MHRA.</p>
+<h2>اعرض الخطة بصورة تسهّل اعتمادها</h2>
+<p>نادرًا ما يحتاج متخذ القرار إلى جدول التقييم كاملًا. قدم له صفحة واحدة لكل سنة:</p>
+<ul>
+<li>ما الذي سيُستبدل، والدليل وراء كل بند؛</li>
+<li>ماذا يحدث لو أُجّل، مثل زيادة فترات التوقف أو فقدان خدمة؛</li>
+<li>ما الذي يحتاجه الإحلال غير الجهاز، بما في ذلك الأعمال الإنشائية والتدريب؛</li>
+<li>ما الذي دُرس وأُجّل إلى سنة لاحقة.</li>
+</ul>
+<p>وأعد مراجعة القائمة عند حدوث تغيير، مثل خطاب دعم جديد أو خدمة إكلينيكية جديدة. فالخطة التي تُراجع باستمرار أسهل في الثقة بها من خطة تُكتب من الصفر في كل موسم ميزانية.</p>
+<h2>الخلاصة</h2>
+<p>سجّل عمرًا متوقعًا لكل أصل، وراجعه مقابل السجلات الفعلية، وقيّم المرشحين بعوامل متفق عليها مسبقًا، وافحص الغرفة قبل الطلب. العمر يفتح النقاش، والأدلة تحسمه.</p>
+<h2>المصادر</h2>
+<ul>
+<li><a href="https://assets.publishing.service.gov.uk/media/6089dc938fa8f51b91f3d82f/Managing_medical_devices.pdf" target="_blank" rel="noopener">MHRA: Managing medical devices, January 2021 (PDF)</a></li>
+<li><a href="https://www.ihs.gov/ihm/circulars/2024/medical-equipment/" target="_blank" rel="noopener">Indian Health Service: Medical Equipment circular, 2024</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12228516/" target="_blank" rel="noopener">Park et al.: Evaluation of medical device aging and replacement decisions, 2025</a></li>
+</ul>]]></content:encoded></item><item><title>UDI وEUDAMED: الحلقة المفقودة في سجل أصول المعدات الطبية</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/udi-eudamed-medical-equipment-asset-register/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/udi-eudamed-medical-equipment-asset-register/</guid><pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate><description>أصبحت أول أربع وحدات في EUDAMED إلزامية في 2026. ما الذي يخبرك به رمز UDI على الجهاز وما الذي لا يخبرك به، وكيف تسجله عند التسليم.</description><category>UDI</category><category>بيانات الأصول</category><category>تخطيط المعدات الطبية</category><category>التشغيل التجريبي</category><content:encoded><![CDATA[<p>يصل إشعار سلامة يخص دفعة إنتاج واحدة من أحد الأجهزة. في أي الغرف توجد؟ إذا كان سجل الأصول لا يحوي إلا اسم المنتج والشركة المصنعة، فسيقضي أحدهم يومه في قراءة الملصقات. أما رمز UDI المسجل عند التسليم فيحول هذا البحث إلى عملية فرز سريعة.</p>
+<h2>ما الذي يعرّفه رمز UDI فعلًا</h2>
+<p>المعرّف الفريد للجهاز (Unique Device Identifier) رمز رقمي أو أبجدي رقمي مرتبط بجهاز طبي. ويتكون من جزأين تصفهما المفوضية الأوروبية وهيئة FDA الأمريكية بصورة متقاربة:</p>
+<ul>
+<li><strong>UDI-DI</strong>، معرّف الجهاز: الجزء الثابت الذي يشير إلى الشركة المصنعة والإصدار أو الطراز المحدد.</li>
+<li><strong>UDI-PI</strong>، معرّف الإنتاج: الجزء المتغير الذي يعرّف وحدة الإنتاج، مثل رقم الدفعة أو الرقم التسلسلي أو تاريخ التصنيع أو انتهاء الصلاحية.</li>
+</ul>
+<p><img loading="lazy" alt="مخطط لرمز UDI مقسمًا إلى معرف الجهاز الذي يحدد المصنع والطراز، ومعرف الإنتاج الذي يحدد الدفعة والرقم التسلسلي والتواريخ" src="images/udi-eudamed-medical-equipment-asset-register-anatomy-ar.webp" /></p>
+<p><em>جزآ رمز UDI. القيم في المثال افتراضية للتوضيح.</em></p>
+<p>وتشترط FDA أن يظهر الرمز على الملصق نصًا مقروءًا وبصيغة تقرؤها الآلة لالتقاط البيانات تلقائيًا، أي أنه يمكن غالبًا مسحه بدل كتابته.</p>
+<h2>ما الذي تغير في الاتحاد الأوروبي في 2026</h2>
+<p>EUDAMED هي قاعدة البيانات الأوروبية للأجهزة الطبية. وقد أكد قرار المفوضية (EU) 2025/2371، المنشور في 27 نوفمبر 2025، أن أربع وحدات أصبحت تعمل بكامل وظائفها: تسجيل الجهات الفاعلة، وتسجيل UDI والأجهزة، والجهات المُبلَّغة والشهادات، ومراقبة السوق. وأصبح استخدامها إلزاميًا في <strong>28 مايو 2026</strong>.</p>
+<p><img loading="lazy" alt="خط زمني: نشر القرار في نوفمبر 2025، وإلزامية أربع وحدات في مايو 2026، ومهلة تسجيل الأجهزة السابقة في نوفمبر 2026، ورفع الشهادات السابقة في مايو 2027" src="images/udi-eudamed-medical-equipment-asset-register-timeline-ar.webp" /></p>
+<p><em>أهم تواريخ أول أربع وحدات في EUDAMED.</em></p>
+<p>أما الأجهزة التي كانت مطروحة في السوق قبل ذلك التاريخ فكانت مهلة تسجيلها حتى 28 نوفمبر 2026، بحسب DNV وTÜV NORD. وتقع واجبات التسجيل أساسًا على المصنعين والجهات المُبلَّغة، ويسجل المصنعون أجهزتهم باستخدام التصنيف الأوروبي EMDN.</p>
+<h2>ما الذي يجب أن تحتفظ به المستشفيات</h2>
+<p>وفق المادة 27 من لائحة الأجهزة الطبية الأوروبية (MDR)، يجب على المؤسسات الصحية أن تخزن وتحتفظ، ويفضل إلكترونيًا، برمز UDI للأجهزة <strong>المزروعة من الفئة الثالثة (class III implantable)</strong> التي وردتها أو وُرّدت إليها. أما الأجهزة الأخرى فعلى الدول الأعضاء تشجيع ذلك، ولها أن تشترطه.</p>
+<p>إذن تسجيل UDI لمعظم المعدات الرأسمالية ليس واجبًا قانونيًا تلقائيًا بموجب تلك المادة، فراجع اللوائح الوطنية. ومع ذلك فهو اشتراط منطقي يستحق إدراجه في المشروع.</p>
+<p>والفكرة نفسها تنطبق خارج الاتحاد الأوروبي. ففي الولايات المتحدة يمكن البحث في قاعدة FDA العامة عبر AccessGUDID. وتختلف القواعد من سوق لآخر، فتأكد مما ينطبق في بلد المستشفى.</p>
+<h2>قاعدة البيانات لا تعرف وحدتك أنت</h2>
+<p>هنا النقطة التي تفوت كثيرين. تذكر FDA أن قاعدة GUDID تحتوي على معرّف الجهاز فقط، <strong>لا</strong> على معرّف الإنتاج. يمكن لقاعدة البيانات أن تصف الطراز، لكنها لا تخبرك بالرقم التسلسلي للوحدة الموجودة في غرفة العمليات رقم 3.</p>
+<p>هذا الجزء يجب التقاطه في الموقع من الملصق أثناء الاستلام أو التشغيل التجريبي.</p>
+<p><img loading="lazy" alt="جدول: حقول سجل الأصول، يوضح ما يصف الطراز وما يجب التقاطه من الوحدة نفسها في الموقع" src="images/udi-eudamed-medical-equipment-asset-register-fields-ar.webp" /></p>
+<p><em>حد أدنى مقترح من الحقول ضمن متطلبات التسليم.</em></p>
+<h2>كيف تدرجه في المشروع</h2>
+<ol>
+<li><strong>اطلبه في المناقصة.</strong> ألزم المورد بتقديم UDI-DI لكل طراز إن وجد، ورمز UDI على كل وحدة مسلَّمة.</li>
+<li><strong>امسحه عند الاستلام أو التشغيل.</strong> التقط الرمز الكامل والرقم التسلسلي معًا، واربطهما بالغرفة وبكود المعدة في التخطيط.</li>
+<li><strong>افصل بين المعرّفات.</strong> كود التخطيط، وكود التصنيف، ورمز UDI، ورقم أصل المستشفى تجيب عن أسئلة مختلفة، فخصص لكل منها حقلًا.</li>
+<li><strong>خزّنه كنص.</strong> قد تحذف برامج الجداول الأصفار في البداية أو تحول الأكواد الطويلة إلى صيغة علمية.</li>
+<li><strong>حدد المسؤول.</strong> قرر من يحدّث السجل عند نقل الوحدة أو استبدالها.</li>
+</ol>
+<p>وليس لكل بند رمز UDI، مثل الأثاث أو المعدات غير الطبية، لذا خصص قيمة واضحة "لا ينطبق" بدل ترك الحقل فارغًا.</p>
+<h2>اختبر العملية قبل يوم التسليم</h2>
+<p>لا تنتظر الأسبوع الأخير لتكتشف أن الحقل لا يعمل. جرّب العملية على عينة صغيرة من البنود المسلَّمة:</p>
+<ul>
+<li>هل يستطيع الماسح قراءة الملصق في الموضع النهائي للجهاز، أم يجب مسحه عند الاستلام؟</li>
+<li>هل يحتفظ البرنامج بالرمز كاملًا بما فيه الأصفار في البداية؟</li>
+<li>هل يمكن البحث برقم الدفعة والحصول على قائمة بالغرف؟</li>
+<li>هل من الواضح ما يُسجل حين لا يحمل الملصق رقمًا تسلسليًا؟</li>
+</ul>
+<p>السؤال الثالث هو الاختبار الحقيقي. إذا تعذر الرد على إشعار يخص دفعة من السجل، فقد جُمعت البيانات لكنها لم تصبح مفيدة.</p>
+<h2>الخلاصة</h2>
+<p>يربط رمز UDI الوحدة الفعلية بمعلومات طرازها، ويجعل EUDAMED مزيدًا من معلومات الطراز منظمة في الاتحاد الأوروبي. لكن الربط لا يعمل إلا إذا سجل أحدهم الرمز في الموقع، فأضف الحقل ولحظة التقاطه ومسؤوله إلى متطلبات التسليم من الآن.</p>
+<h2>المصادر</h2>
+<ul>
+<li><a href="https://health.ec.europa.eu/medical-devices-topics-interest/unique-device-identifier-udi_en" target="_blank" rel="noopener">European Commission: Unique Device Identifier</a></li>
+<li><a href="https://health.ec.europa.eu/medical-devices-eudamed/udidevice-registration_en" target="_blank" rel="noopener">European Commission: EUDAMED UDI/Device registration</a></li>
+<li><a href="https://www.dnv.com/article/eudamed-mandatory-use-what-manufacturers-need-to-know/" target="_blank" rel="noopener">DNV: EUDAMED mandatory use</a></li>
+<li><a href="https://www.tuev-nord.de/en/knowledge/standards-in-focus/eudamed-mandatory-use-of-first-four-modules-from-may-28-2026/" target="_blank" rel="noopener">TÜV NORD: Four EUDAMED modules mandatory from 28 May 2026</a></li>
+<li><a href="https://www.medical-device-regulation.eu/2019/07/08/mdr-article-27-unique-device-identification-system/" target="_blank" rel="noopener">EU MDR Article 27: UDI system</a></li>
+<li><a href="https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics" target="_blank" rel="noopener">FDA: UDI Basics</a></li>
+</ul>]]></content:encoded></item><item><title>GMDN وUMDNS وMasterFormat: نوعان من الرموز لقائمة معدات واحدة</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/gmdn-umdns-vs-construction-classification/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/gmdn-umdns-vs-construction-classification/</guid><pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate><description>أنظمة تسمية الأجهزة مثل GMDN وUMDNS تحدد ما هو الجهاز، بينما يضعه MasterFormat وOmniClass في المشروع. نوضح كيف يتكاملان في قائمة معدات واحدة.</description><category>GMDN</category><category>UMDNS</category><category>التصنيف</category><category>تخطيط المعدات الطبية</category><content:encoded><![CDATA[<p>قد تحمل قائمة المعدات عدة رموز في عدة أعمدة، وكثيرًا ما تعامل الفرق هذه الرموز على أنها قابلة للتبادل. لكنها ليست كذلك. بعضها يقول ما هو الجهاز، وبعضها يقول أين مكانه في المشروع. ومعرفة الفرق توفر ساعات من العمل حين تنتقل البيانات من البرنامج إلى النموذج إلى سجل الأصول.</p>
 <h2>سؤالان ونوعان من الأنظمة</h2>
 <p>نظام تسمية الأجهزة (device nomenclature) يجيب عن سؤال: ما هذا الجهاز؟ فهو يعطي كل نوع من الأجهزة اسمًا قياسيًا وتعريفًا ورمزًا، ليصف المنظمون والمستشفيات والمصنّعون الشيء نفسه بالطريقة نفسها. ومن هذا النوع GMDN وUMDNS وEMDN.</p>
 <p>أما التصنيف الإنشائي فيجيب عن سؤال: أين يقع هذا في المشروع؟ فـ CSI MasterFormat مع OmniClass ينظّمان نتائج الأعمال والمنتجات في المواصفات وتقديرات التكلفة والنماذج. وتناول مقال سابق في هذا الموقع هذا الجانب بالتفصيل: <a href="../masterformat-omniclass-medical-equipment-lists/">MasterFormat وUniFormat وOmniClass لقوائم المعدات الطبية</a>.</p>

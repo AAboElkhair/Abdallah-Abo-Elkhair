@@ -1,5 +1,156 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/</link><description>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</description><language>en</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/feed.xml" rel="self" type="application/rss+xml"/><item><title>GMDN, UMDNS and MasterFormat: Two Kinds of Codes for One Equipment List</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/gmdn-umdns-vs-construction-classification/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/gmdn-umdns-vs-construction-classification/</guid><pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate><description>Device nomenclatures such as GMDN and UMDNS name what a device is. MasterFormat and OmniClass place it in the project. Here is how the two fit one equipment list.</description><category>GMDN</category><category>UMDNS</category><category>Classification</category><category>Medical equipment planning</category><content:encoded><![CDATA[<p>An equipment list can carry several codes in several columns, and teams often treat them as interchangeable. They are not. Some codes say what a device is. Others say where it belongs in the project. Knowing the difference saves hours when data moves from a brief to a model to an asset register.</p>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/</link><description>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</description><language>en</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/feed.xml" rel="self" type="application/rss+xml"/><item><title>Level of Information Need: Stop Asking for Everything About Every Device</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/level-of-information-need-medical-equipment/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/level-of-information-need-medical-equipment/</guid><pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate><description>ISO 7817-1 asks why information is needed before how much. How to apply level of information need to medical equipment in a healthcare BIM project.</description><category>ISO 19650</category><category>Healthcare BIM</category><category>Medical equipment planning</category><category>BIM standards</category><content:encoded><![CDATA[<p>"Fill in all the parameters for all the equipment." It sounds thorough. In practice it produces hundreds of empty or guessed fields, and nobody can say which ones matter. Level of information need starts from the opposite end: what is this information for?</p>
+<h2>What the standard defines</h2>
+<p>ISO 7817-1:2024 defines level of information need as a framework which defines the extent and granularity of information. It applies across the life cycle of a built asset, and it is linked to the ISO 19650 series.</p>
+<p>UK BIM Framework guidance on ISO 19650, which introduced the idea to many UK teams before ISO 7817-1 was published, puts the practical rule plainly: set the minimum needed for each purpose. Anything beyond that is waste. Asking for too little is also a risk.</p>
+<h2>Answer four questions first</h2>
+<p>Before naming a single property, the standard points to four prerequisites.</p>
+<p><img loading="lazy" alt="Diagram of the four prerequisites: purpose, delivery milestone, actors and objects" src="images/level-of-information-need-medical-equipment-prerequisites.webp" /></p>
+<p><em>The four prerequisites in ISO 7817-1, with equipment examples.</em></p>
+<ul>
+<li><strong>Purpose:</strong> why is it needed? Space planning, services coordination, procurement and maintenance are different purposes.</li>
+<li><strong>Milestone:</strong> by when?</li>
+<li><strong>Actors:</strong> who provides it, and who receives it?</li>
+<li><strong>Objects:</strong> which items, in which breakdown structure? One surgical light, or the whole ceiling-mounted group?</li>
+</ul>
+<p>The UK guidance adds that setting a level of information need without a clear purpose does not comply with ISO 19650-1.</p>
+<h2>Then specify three kinds of information</h2>
+<p><img loading="lazy" alt="Graphic showing three kinds of information: geometrical, alphanumerical and documentation, with their aspects" src="images/level-of-information-need-medical-equipment-types.webp" /></p>
+<p><em>Each can be set separately. A simple shape may need rich data, and the reverse.</em></p>
+<p><strong>Geometrical information</strong> has five aspects: detail, dimensionality, location, appearance and parametric behaviour. <strong>Alphanumerical information</strong> covers identification and information content, meaning the list of required properties. <strong>Documentation</strong> is the set of documents required about the object.</p>
+<p>This separation is the useful part. A label such as "LOD 300" mainly speaks about how far geometry can be relied on. It does not tell a supplier which data or documents to hand over.</p>
+<h2>A worked example</h2>
+<p>Take a ceiling-mounted surgical light. The matrix below is an illustration, not text from any standard. Your project's purposes and contracts decide the real entries.</p>
+<p><img loading="lazy" alt="Illustrative matrix for a ceiling-mounted surgical light at design, coordination and handover: geometry, data and documents" src="images/level-of-information-need-medical-equipment-matrix.webp" /></p>
+<p><em>An illustrative example for one object at three milestones.</em></p>
+<p>Notice what changes between columns. Early on, a simple volume and a room location are enough to test space. At coordination, supports, reach and service connections matter more than appearance. At handover, the value moves to serial numbers, manuals and certificates, while the shape may need no further detail at all.</p>
+<h2>Where checking fits</h2>
+<p>A requirement is only useful if someone can check it, and ISO 7817-1 has a clause on verification and validation. For information held in IFC models, buildingSMART's Information Delivery Specification (IDS), approved as a final standard in version 1.0 in 2024, lets teams write requirements that software can test.</p>
+<p>Be clear about the limit. A model can pass because a serial number field is filled, while the number belongs to a different unit. Automated checks test what is in the model. Site verification still tests whether it is true.</p>
+<h2>Start small</h2>
+<ol>
+<li>Pick five equipment groups that drive the most coordination or handover risk.</li>
+<li>For each, write the purpose at each milestone in one sentence.</li>
+<li>List only the geometry, properties and documents that purpose needs.</li>
+<li>Name the provider and the receiver.</li>
+<li>Decide how each entry will be checked.</li>
+<li>Delete any field nobody can explain.</li>
+</ol>
+<p>Then reuse the matrix on the next group. A short requirement that is actually delivered is worth more than a long one that is ignored.</p>
+<h2>Common traps</h2>
+<ul>
+<li><strong>One level for the whole model.</strong> A wall-mounted dispenser and an imaging system do not carry the same risk.</li>
+<li><strong>Copying last project's parameter list.</strong> Old fields arrive without their old purposes.</li>
+<li><strong>Asking the designer for data only a supplier has.</strong> Serial numbers do not exist before the product is chosen and delivered.</li>
+<li><strong>No receiver.</strong> If nobody will open the file or read the field, question why it is requested.</li>
+</ul>
+<h2>Takeaway</h2>
+<p>Ask why before asking how much. Purpose, milestone, actor and object come first. Geometry, data and documents follow, each on its own terms. For medical equipment, that keeps modellers and suppliers working on information someone will use.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://cdn.standards.iteh.ai/samples/82914/ee2fa4d656da42b9a9e2d20a9895f6f4/ISO-7817-1-2024.pdf" target="_blank" rel="noopener">ISO 7817-1:2024, Level of information need: concepts and principles (preview)</a></li>
+<li><a href="https://www.ukbimframework.org/wp-content/uploads/2021/02/Guidance-Part-D_Developing-information-requirements_Edition-2.pdf" target="_blank" rel="noopener">UK BIM Framework: Guidance Part D, developing information requirements</a></li>
+<li><a href="https://itcon.org/papers/2024_14-ITcon-Oliveira.pdf" target="_blank" rel="noopener">ITcon 2024: research paper on level of information need</a></li>
+<li><a href="https://comms.buildingsmart.org/the-buildingsmart-newsletter-is-here-for-june-2024" target="_blank" rel="noopener">buildingSMART newsletter, June 2024: IDS 1.0 final standard</a></li>
+<li><a href="https://pbctoday.co.uk/news/digital-construction-news/bim-news/how-ids-checks-bim-information-requirements-automatically/168335/" target="_blank" rel="noopener">PBC Today: how IDS checks BIM information requirements</a></li>
+</ul>]]></content:encoded></item><item><title>When Should Medical Equipment Be Replaced? Age Is Only One Clue</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/medical-equipment-replacement-planning-criteria/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/medical-equipment-replacement-planning-criteria/</guid><pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate><description>Age alone is a weak reason to replace a device. How to use condition, support, clinical need and utilisation to build a replacement plan you can defend.</description><category>Equipment lifecycle</category><category>Medical equipment planning</category><category>Procurement</category><category>Hospital planning</category><content:encoded><![CDATA[<p>Two devices are bought on the same day. Years later, one still has parts, support and satisfied users. The other has none of the three. A plan that replaces both because they reached the same birthday will spend money in the wrong order.</p>
+<h2>Start with the expected life, then test it</h2>
+<p>Age still matters. The MHRA's guidance on managing medical devices says the expected life cycle of a device should be held in the inventory record where appropriate. It should then be reviewed against usage, maintenance and repair records, to see whether the end date needs to change.</p>
+<p>The US Indian Health Service takes a similar starting point. Its medical equipment circular uses the American Hospital Association's estimated useful lives of depreciable assets to approximate the end of useful life. It then asks teams to weigh other factors, drawn from the ANSI/AAMI EQ56 standard, including dependability, cost of ownership and compatibility.</p>
+<p>So treat the expected life as the date to take a closer look, not as the verdict.</p>
+<h2>What should trigger a review</h2>
+<p>The MHRA lists a wide set of factors to consider. The graphic below sorts them into four groups to make them easier to use. The grouping is a planning aid, not part of the guidance.</p>
+<p><img loading="lazy" alt="Graphic: replacement factors from MHRA guidance grouped into condition, support, clinical and technology, and service demand" src="images/medical-equipment-replacement-planning-criteria-triggers.webp" /></p>
+<p><em>Selected factors from MHRA guidance (January 2021), grouped for planning use.</em></p>
+<p>Two signals deserve early action. A manufacturer's "end of support" or "end of life" letter should, in the IHS circular's words, trigger a careful evaluation of parts and technical support availability. And the MHRA notes that a manufacturer's recall takes precedence over other considerations.</p>
+<h2>Turn opinions into a score</h2>
+<p>Replacement lists often become a contest of who asks loudest. A weighted score makes the trade-offs visible.</p>
+<p>A 2025 study in <em>Risk Management and Healthcare Policy</em> asked experts in tertiary hospitals in Korea to weigh five factors using the analytic hierarchy process. It analysed 71 responses.</p>
+<p><img loading="lazy" alt="Bar chart of replacement decision weights from a 2025 Korean study: clinical 34 percent, safety 27 percent, technology 17 percent, support 16 percent, cost 6 percent" src="images/medical-equipment-replacement-planning-criteria-weights.webp" /></p>
+<p><em>Weights reported by Park and colleagues, 2025. One country and one type of hospital.</em></p>
+<p>Clinical factors, such as core function and the availability of backup devices, came first. Cost came last. Do not copy these numbers into your own hospital. The authors studied one kind of institution in one country. What travels well is the method: agree the factors and weights <strong>before</strong> anyone sees the device list.</p>
+<p>A simple working version:</p>
+<ul>
+<li>Score each factor on a short scale, for example 1 to 5, with a written meaning for each number.</li>
+<li>Record the evidence behind each score: repair history, downtime, supplier letters, user reports.</li>
+<li>Separate urgent safety cases from the ranked list, so they do not wait for a budget cycle.</li>
+</ul>
+<h2>Build a multi-year plan, not a yearly scramble</h2>
+<p>The MHRA advises that acquisition should follow a multi-year investment and replacement plan, with whole-life cost, maintenance support and training assessed before purchase. A rolling plan lets a hospital spread spending and group similar purchases.</p>
+<p><img loading="lazy" alt="Process diagram: inventory record, review triggers, weighted score, multi-year plan, room and services check, then back to the inventory" src="images/medical-equipment-replacement-planning-criteria-loop.webp" /></p>
+<p><em>A suggested review loop for planning teams.</em></p>
+<h2>Do not forget the room</h2>
+<p>A replacement is rarely a like-for-like swap on the drawing. A newer model may differ in size, weight, power, data connections, cooling or service clearances. Before the budget is approved, compare the new requirements with the current room data sheet and room layout, and price any building work with the device. For large imaging systems, the route in and out of the building belongs in the same check.</p>
+<p>Also plan the exit. Removal from service needs a policy, and devices that hold patient data need that data made unrecoverable before sale or disposal, according to the MHRA.</p>
+<h2>Present the plan so it can be approved</h2>
+<p>Decision makers rarely need the full scoring sheet. Give them one page per year:</p>
+<ul>
+<li>what is being replaced, and the evidence behind each item;</li>
+<li>what happens if it is deferred, such as longer downtime or loss of a service;</li>
+<li>what the replacement needs beyond the device, including building work and training;</li>
+<li>what was considered and left for a later year.</li>
+</ul>
+<p>Review the list again when something changes, for example a new support letter or a new clinical service. A plan that is revisited is easier to trust than one that is rewritten from nothing each budget season.</p>
+<h2>Takeaway</h2>
+<p>Keep an expected life for every asset, review it against real records, score the candidates with factors agreed in advance, and check the room before you order. Age opens the conversation. Evidence closes it.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://assets.publishing.service.gov.uk/media/6089dc938fa8f51b91f3d82f/Managing_medical_devices.pdf" target="_blank" rel="noopener">MHRA: Managing medical devices, January 2021 (PDF)</a></li>
+<li><a href="https://www.ihs.gov/ihm/circulars/2024/medical-equipment/" target="_blank" rel="noopener">Indian Health Service: Medical Equipment circular, 2024</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12228516/" target="_blank" rel="noopener">Park et al.: Evaluation of medical device aging and replacement decisions, 2025</a></li>
+</ul>]]></content:encoded></item><item><title>UDI and EUDAMED: The Missing Link in Your Equipment Asset Register</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/udi-eudamed-medical-equipment-asset-register/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/udi-eudamed-medical-equipment-asset-register/</guid><pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate><description>EUDAMED&#x27;s first four modules became mandatory in 2026. What the UDI on a device label can and cannot tell you, and how to capture it at handover.</description><category>UDI</category><category>Asset data</category><category>Medical equipment planning</category><category>Commissioning</category><content:encoded><![CDATA[<p>A safety notice arrives about one production lot of a device. Which rooms have it? If the asset register holds only a product name and a manufacturer, someone is about to spend the day reading labels. A UDI captured at handover can turn that search into a filter.</p>
+<h2>What a UDI actually identifies</h2>
+<p>A Unique Device Identifier is a numeric or alphanumeric code tied to a medical device. It has two parts, described in similar terms by the European Commission and the US FDA:</p>
+<ul>
+<li><strong>UDI-DI</strong>, the device identifier: the fixed part that points to the manufacturer and the specific version or model.</li>
+<li><strong>UDI-PI</strong>, the production identifier: the variable part that identifies the unit of production, such as a lot or serial number, or a manufacture or expiry date.</li>
+</ul>
+<p><img loading="lazy" alt="Diagram of a UDI split into the device identifier, which names manufacturer and model, and the production identifier, which names lot, serial number and dates" src="images/udi-eudamed-medical-equipment-asset-register-anatomy.webp" /></p>
+<p><em>The two parts of a UDI. The example values are invented placeholders.</em></p>
+<p>The FDA requires labellers to show the UDI as plain text and in a machine-readable form for automatic data capture. That means it can often be scanned rather than typed.</p>
+<h2>What changed in the EU in 2026</h2>
+<p>EUDAMED is the European database on medical devices. Commission Decision (EU) 2025/2371, published on 27 November 2025, confirmed that four modules were fully functional: actor registration, UDI and device registration, notified bodies and certificates, and market surveillance. Their use became mandatory on <strong>28 May 2026</strong>.</p>
+<p><img loading="lazy" alt="Timeline: November 2025 decision published, May 2026 four modules mandatory, November 2026 legacy device registration deadline, May 2027 earlier certificates uploaded" src="images/udi-eudamed-medical-equipment-asset-register-timeline.webp" /></p>
+<p><em>Key dates for the first four EUDAMED modules.</em></p>
+<p>Devices already on the market before that date had until 28 November 2026 to be registered, according to DNV and TÜV NORD. The registration duties sit mainly with manufacturers and notified bodies. Manufacturers also register devices using the European Medical Device Nomenclature (EMDN).</p>
+<h2>What hospitals must keep</h2>
+<p>Under Article 27 of the EU Medical Device Regulation, health institutions must store and keep, preferably electronically, the UDI of the <strong>class III implantable</strong> devices they have supplied or been supplied with. For other devices, Member States are to encourage this and may require it.</p>
+<p>So for most capital equipment, recording the UDI is not automatically a legal duty under that article. Check national rules. It is still a sensible requirement to write into a project.</p>
+<p>The same thinking applies outside the EU. In the United States, the FDA's public database is searchable as AccessGUDID. Rules differ by market, so confirm what applies where the hospital is.</p>
+<h2>The database will not know your unit</h2>
+<p>Here is the point planners often miss. The FDA states that its GUDID database contains only the device identifier, <strong>not</strong> the production identifier. A database can describe the model. It cannot tell you which serial number is standing in operating room 3.</p>
+<p>That part has to be captured on site, from the label, during delivery or commissioning.</p>
+<p><img loading="lazy" alt="Table: asset register fields, showing which describe the model and which must be captured from the unit on site" src="images/udi-eudamed-medical-equipment-asset-register-fields.webp" /></p>
+<p><em>A suggested minimum set of fields for a handover requirement.</em></p>
+<h2>How to write it into the project</h2>
+<ol>
+<li><strong>Ask in the tender.</strong> Require the supplier to provide the UDI-DI for each model where one exists, and the UDI on each delivered unit.</li>
+<li><strong>Scan at receipt or commissioning.</strong> Capture the full UDI and the serial number together, and link them to the room and the planning equipment code.</li>
+<li><strong>Keep identifiers separate.</strong> A planning code, a nomenclature code, a UDI and a hospital asset tag answer different questions. Give each its own field.</li>
+<li><strong>Store it as text.</strong> Spreadsheets can strip leading zeros or convert long codes into scientific notation.</li>
+<li><strong>Name an owner.</strong> Decide who updates the record when a unit is moved or replaced.</li>
+</ol>
+<p>Not every item will have a UDI, for example furniture or non-medical equipment, so allow a clear "not applicable" value instead of a blank.</p>
+<h2>Test it before handover day</h2>
+<p>Do not wait for the last week to discover that the field does not work. Try the process on a small sample of delivered items:</p>
+<ul>
+<li>Can the scanner read the label where the device will finally sit, or must it be scanned at receipt?</li>
+<li>Does the software keep the whole code, including leading zeros?</li>
+<li>Can someone search by lot number and get a list of rooms?</li>
+<li>Is it clear what to record when a label carries no serial number?</li>
+</ul>
+<p>The third question is the real test. If a lot-based notice cannot be answered from the register, the data was collected but not made useful.</p>
+<h2>Takeaway</h2>
+<p>The UDI connects a physical unit to information about its model. EUDAMED makes more of that model information structured in the EU. The connection only works if someone records the code on site, so put the field, the moment of capture and the owner into the handover requirement now.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://health.ec.europa.eu/medical-devices-topics-interest/unique-device-identifier-udi_en" target="_blank" rel="noopener">European Commission: Unique Device Identifier</a></li>
+<li><a href="https://health.ec.europa.eu/medical-devices-eudamed/udidevice-registration_en" target="_blank" rel="noopener">European Commission: EUDAMED UDI/Device registration</a></li>
+<li><a href="https://www.dnv.com/article/eudamed-mandatory-use-what-manufacturers-need-to-know/" target="_blank" rel="noopener">DNV: EUDAMED mandatory use</a></li>
+<li><a href="https://www.tuev-nord.de/en/knowledge/standards-in-focus/eudamed-mandatory-use-of-first-four-modules-from-may-28-2026/" target="_blank" rel="noopener">TÜV NORD: Four EUDAMED modules mandatory from 28 May 2026</a></li>
+<li><a href="https://www.medical-device-regulation.eu/2019/07/08/mdr-article-27-unique-device-identification-system/" target="_blank" rel="noopener">EU MDR Article 27: UDI system</a></li>
+<li><a href="https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics" target="_blank" rel="noopener">FDA: UDI Basics</a></li>
+</ul>]]></content:encoded></item><item><title>GMDN, UMDNS and MasterFormat: Two Kinds of Codes for One Equipment List</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/gmdn-umdns-vs-construction-classification/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/gmdn-umdns-vs-construction-classification/</guid><pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate><description>Device nomenclatures such as GMDN and UMDNS name what a device is. MasterFormat and OmniClass place it in the project. Here is how the two fit one equipment list.</description><category>GMDN</category><category>UMDNS</category><category>Classification</category><category>Medical equipment planning</category><content:encoded><![CDATA[<p>An equipment list can carry several codes in several columns, and teams often treat them as interchangeable. They are not. Some codes say what a device is. Others say where it belongs in the project. Knowing the difference saves hours when data moves from a brief to a model to an asset register.</p>
 <h2>Two questions, two kinds of system</h2>
 <p>A device nomenclature answers "what is this device?" It gives each type of device a standard name, definition and code, so that regulators, hospitals and manufacturers describe the same thing the same way. GMDN, UMDNS and EMDN are of this kind.</p>
 <p>A construction classification answers "where does this sit in the project?" CSI MasterFormat, together with OmniClass, organises work results and products for specifications, cost plans and models. An earlier article on this site, <a href="../masterformat-omniclass-medical-equipment-lists/">MasterFormat, UniFormat and OmniClass for medical equipment lists</a>, covers that side in detail.</p>
