@@ -1,68 +1,68 @@
 {
   "v": 1,
-  "version": "0.63.0",
+  "version": "0.64.0",
   "file": "a-plus-mq-trial.bin",
-  "name": "A\u002B MQ Setup 0.63.0.exe",
-  "size": 32689528,
-  "sha256": "ba3d41a4049bdedfc4819a686a8fa6bca82202e3207614b1cc6a2beff08d9784",
+  "name": "A\u002B MQ Setup 0.64.0.exe",
+  "size": 33667448,
+  "sha256": "0befb3dc89a0532cc2cf3d42d224278f006773880e8abb2c72a0ca2ac28a75cc",
   "iter": 310000,
-  "notes": "Project Dashboard for sheets models: sheets per room, by level and status | Room Layout Sheet: power, data and nurse call outlet counts fixed | Drawing List finds older room sheets by their plan",
+  "notes": "Project Dashboard now in Revit 2023 and 2024 | Room Layout Sheet: outlets on the wall now show in the plan, counts and schedules (run Parameters only again)",
   "released": "2026-12-22",
   "keys": {
     "53990bc65ab09f3a": {
-      "s": "l5qDayf6ob0q2XQUCvY4Ew==",
-      "i": "Iy8PeVGVUkLt1zhM",
-      "k": "Ww50ohs1hycL5bvDOw0qoyCkRZqkfuvjyErfgJYOqbDlRXbltaY3kwR39Kq76TER"
+      "s": "GuBBo3eTt7yvldBHpp/0yA==",
+      "i": "v39liQMHbzXuPJuO",
+      "k": "QwXPdauRr2w2AY1oKp\u002BgguEHsw0zysVbv987fOm/cMQhmScxrtsDKEQ0XA/JJYZp"
     },
     "0cc52f50927d1be8": {
-      "s": "kwUybBfhW5qvMYS0NFEsEA==",
-      "i": "Au\u002BfZTH7x\u002B/WxzWx",
-      "k": "ykg18SBLz3d37uk0WzuHFx5Ct/Pt\u002BGUzXhcZokJIwRt9QjOmQH/IOpUShepqywF5"
+      "s": "4kVgyZaUb8QXA6SfntEXcw==",
+      "i": "FB6ixENkRwdoumBN",
+      "k": "WxHW2yXpDoVI3epQUBgwZXuLVnjCgOiwYqKmnuC2UxPuLG3/cVIQNeMdBLCb3YYJ"
     },
     "b84268165bab93c8": {
-      "s": "w95gOqGFzK6xtlgUzJvWvw==",
-      "i": "spu\u002ByYCQPPmKYmjZ",
-      "k": "AbdJRDt5jcPXTWH32BEjzXRgR7VPsrJjnNxNnM\u002BXjyK1y5mxXFwErrH\u002Bk\u002Be7002X"
+      "s": "2\u002BYIzNbdbXSeN1b\u002BXsomdg==",
+      "i": "4P6jXMApTdvKMMq7",
+      "k": "O0ByZBTVA/2lCwZFObqLdpmNP0VHDxNbMd2TRtw3Bm38nToP\u002B9uDusG4S8Dg4Kbj"
     },
     "5ec5889c60798bfc": {
-      "s": "UGJRi/gIIR/i9T9wshojGA==",
-      "i": "o9WtNNzWKymdwoD1",
-      "k": "x47w1XE3YXn3i94/fYknP\u002BupgLr1FLY3cD8DMMbNWAXXNkRFzVcWd94R08YG6/5k"
+      "s": "Ngy8C3EpuDBJD64aHWwZsw==",
+      "i": "a\u002BzRGzcKcRX0iDRN",
+      "k": "TSArAko2TEgjLJ2qDsaucXi8OIi\u002Bi/z9knA6uVnsgFEaCatHu42mWpQ1vQDfRxgv"
     },
     "a2534d1b777eb83c": {
-      "s": "xE/zHH4yD//xfuzna2WOMw==",
-      "i": "CByS\u002BikKiAzb3Ubv",
-      "k": "BtmDG9Efic3WX\u002Ba40AOsJDh4Fy4NipT6\u002BIZjeMD8YJgA8mwTFjRW/VQNeVMe30OT"
+      "s": "NP8FKEtQbiEXwWVCXir6ew==",
+      "i": "BM8UTDiglzT1maa3",
+      "k": "b6VFXIYo0CBCyTY2MLIC2vA6zrXiw6eFrAZ5qdYSoKa3pkRqA58nZu6gzy3aQgL4"
     },
     "dc967148cf11b372": {
-      "s": "yyTKZx/phAI9lZOFlvqjCw==",
-      "i": "KdayMzCAvKpilkZO",
-      "k": "ey1yMGyJaDD0EHp\u002Bq4WukoKcw8MZgAspFhKgUfITjWaB1FqiBA2\u002BmFyg\u002BtBIb7WH"
+      "s": "psUnb0R65NSe06TVL\u002BOQaQ==",
+      "i": "YmGnwybkmQmuVSMf",
+      "k": "Q4VjseqGdecI\u002BgvuCWfOZY4OyRWSys1EUTmCDnVV5RDSOUFe9ECRrJoGs8PSy\u002Bye"
     },
     "2c2dc244b4eab701": {
-      "s": "qalxMn\u002BN81cWsaRDgUJ2Jg==",
-      "i": "5eK0V5Ywwy438NCl",
-      "k": "13HziIhTAF\u002B1As8Ye9MEHLaiFTvsgQErFlZymNLtxqbZfukUErriw943rNB9lts7"
+      "s": "THxGc5YqLfCE/Ii6XD5nGQ==",
+      "i": "Cn0Cqma00iuTyBeO",
+      "k": "5pacKzsYAa714BnmI/Toel5v9ZuXOZiHwdX2335LH7ytNDDPTCaUB8/japUBe2Fx"
     },
     "5b7ed24d15ec48c5": {
-      "s": "2WOG22KDCPMz0p9LfddWbA==",
-      "i": "xRcElHomFAkpLbq6",
-      "k": "TzixXBcKzKMy/ooK5blvf\u002BuLYyxl/U9w5CgWeYYR/as4IFNhBMH8zkyu\u002BQbnifEZ"
+      "s": "HxXHWwLPlQqrtPRDfOXDJA==",
+      "i": "\u002BODYTjRIGc8x2XgR",
+      "k": "rmEtjteeLAzVDkc5MadcrANhcj41ejlPR71L3pomurDQ/BSZU1B/K3I7K0RpE1VP"
     },
     "93dbcb9833dcba57": {
-      "s": "Uj3HmzSNZ74/ssx6prexQg==",
-      "i": "2cinv/2o5ISn/xRQ",
-      "k": "DQVWTmTaiHhNe9hPO0t9D/XCal\u002BTrHNktWwZlYB2CZ6j0JaUGmYGbLidxDgqnhdA"
+      "s": "K7DvwJLrMN9zr1JWV\u002BVFgw==",
+      "i": "tupzxy8ed4F5do\u002B7",
+      "k": "wCiNLZCR8m6TQ05PQVgqULRypnHAWKf2XXys\u002BpNjUC0ta2fet/uSR11GzJxzrDoj"
     },
     "cd1dd2f98c06c3e5": {
-      "s": "cjqAuch4uVQaVMeE/6Bk7Q==",
-      "i": "HQg8Xv9P4ebQc5fe",
-      "k": "cAu1mAkl\u002Bt/1lY1KncWK\u002BtLw/lRiNnBtP2XYUa0/lDIFP092uS8h77CiBf6t2Gdc"
+      "s": "dAYNBBL8TFwaDCEVyitJKg==",
+      "i": "cc71yV/F0mq66Qpp",
+      "k": "oxvlDh4feWwdKMNaczki84tM\u002B2Q63vBfCmLxbMsQfaLULxjKdfQWgwUVSDXMQZym"
     },
     "b4a0b6037ae5aebf": {
-      "s": "qKqktUz1hVfCXggV7z0qvw==",
-      "i": "yhLyZazNjAORYdTb",
-      "k": "fKnV0bpTCFbDYjKt71ngpkVvb4EmfOSiRyLrfvTClOqNxm89xo/TnwtQDrHb99VW"
+      "s": "gtAbJCDDMc/OEyEvROtBFQ==",
+      "i": "kIDmPwKh14ulw5Sx",
+      "k": "GTtGTkcvnQ1uJoa3eHp\u002BU4W1dZn2eZO8aoHIDhlEJfsroc07HL8Y3u9pd\u002BfkkMgM"
     }
   }
 }
