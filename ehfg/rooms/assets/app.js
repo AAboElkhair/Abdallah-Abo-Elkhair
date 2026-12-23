@@ -14,6 +14,11 @@ const T={
  reqs:['اشتراطات الكود','Code requirements'],clause:['بند','Clause'],tabCode:['نص الكود','Code text'],tabRooms:['نماذج الغرف','Room models'],fulltext:['افتح نص البند في الكود الكامل','Open this clause in the full code text'],page:['ص','p.'],
  chk:['اختبر أبعاد غرفتك','Check your room size'],w:['العرض (م)','Width (m)'],d:['العمق (م)','Depth (m)'],reset:['رجوع للنموذج','Back to model'],
  area:['المساحة','Area'],dimc:['أقل بعد','Smallest side'],
+ poA:['الكود لا يحدد مساحة دنيا لهذه الغرفة؛ مساحة المسقط للرسم فقط.','The code sets no minimum area for this room; the plan area is for the drawing only.'],
+ poD:['الكود لا يحدد أقل بعد لهذه الغرفة؛ أبعاد المسقط للرسم فقط.','The code sets no minimum side for this room; the plan sides are for the drawing only.'],
+ poAD:['الكود لا يحدد مساحة دنيا ولا أقل بعد لهذه الغرفة؛ أبعاد المسقط للرسم فقط.','The code sets no minimum area or side for this room; the plan size is for the drawing only.'],
+ poS:['غير محدد في الكود','not set by the code'],poP:['للرسم فقط','drawing only'],poC:['لا يوجد حد أدنى في الكود لاختباره.','The code sets no minimum to check.'],
+ withIn:['المساحة لو بداخلها','Area if it includes the'],sepN:['يلزم فراغ منفصل','Needs a separate space'],
  ok:['يحقق','Pass'],no:['لا يحقق','Fail'],
  meets:['المسقط يحقق الحد الأدنى للمساحة','The plan meets the minimum area'],
  fin:['التشطيبات','Finishes'],cls:['تصنيف الجدول','Table category'],floor:['الأرضيات','Floors'],wall:['الحوائط','Walls'],ceil:['الأسقف','Ceilings'],nos:['لا اشتراط خاص','No special criterion'],
@@ -69,12 +74,12 @@ function nav(){
  $('#rooms').innerHTML=R.length?R.map(r=>`<button class="chip" data-r="${r.id}" aria-pressed="${r===cur}">${esc(tx(r.n))}</button>`).join(''):`<div class="none">${t('none')}</div>`;
 }
 function info(){
- const r=cur,a=r.W*r.H;
+ const r=cur,a=r.W*r.H,po=k=>(r.po||'').includes(k);
  $('#info').innerHTML=`<p class="kick">${tx(DEPTS[r.d])} · ${typeof r.ref==='string'?`<a href="${CODE}${LG==='en'?'en/':''}#s${r.ref.split('/').reverse().join('.')}" target="_blank" rel="noopener" title="${esc(t('fulltext'))}">${t('clause')} ${esc(r.ref)} ↗</a>`:`${t('clause')} ${esc(tx(r.ref))}`} · <a href="${CODE}${LG==='en'?'en/':''}#p${r.p}" target="_blank" rel="noopener">${t('page')}${nf(r.p)}</a></p><h2>${esc(tx(r.n))}</h2><p class="alt">${esc(LG==='ar'?r.n[1]:r.n[0])}</p>
- <div class="figs"><div><b>${r.min?nf(r.min)+' '+t('m2'):'—'}</b><small>${t('min')}${r.per?` · ${nf(r.per)} ${t('m2')} ${t('perbed')}`:''}</small></div>
- <div><b>${r.dim?f2(r.dim)+' '+t('m'):'—'}</b><small>${r.dimL?t('bedw'):t('mindim')}</small></div>
+ <div class="figs"><div><b>${r.min?nf(r.min)+' '+t('m2'):'—'}</b><small>${t('min')}${r.per?` · ${nf(r.per)} ${t('m2')} ${t('perbed')}`:''}${r.mx?' · '+tx(r.mx):''}${r.add?` · + ${nf(r.add.a)} ${t('m2')} ${tx(r.add.l)}`:''}${po('a')?' · '+t('poS'):''}</small></div>
+ <div><b>${r.dim?f2(r.dim)+' '+t('m'):'—'}</b><small>${r.dimL?t('bedw'):t('mindim')}${r.dx?' · '+tx(r.dx):''}${po('d')?' · '+t('poS'):''}</small></div>
  <div><b>${f2(r.ht||(r.svc?2.3:2.7))} ${t('m')}</b><small>${t('ht')}</small></div>
- <div><b>${f2(a)} ${t('m2')}</b><small>${t('plan')} ${f2(r.W)}×${f2(r.H)}</small></div></div>
+ <div><b>${f2(a)} ${t('m2')}</b><small>${t('plan')} ${f2(r.W)}×${f2(r.H)}${r.po?' · '+t('poP'):''}</small></div></div>${r.po?`<p class="note po">${t({a:'poA',d:'poD',ad:'poAD'}[r.po])}</p>`:''}
  <div class="check"><h3>${t('chk')}</h3><div class="inputs"><label>${t('w')}<input id="cw" type="number" step="0.1" min="1" max="20" inputmode="decimal" value="${CW??r.W}"></label><label>${t('d')}<input id="ch" type="number" step="0.1" min="1" max="20" inputmode="decimal" value="${CH??r.H}"></label><button class="reset" id="creset" type="button">${t('reset')}</button></div><ul class="res" id="res"></ul></div>
  <h3>${t('reqs')}</h3><ol class="reqs">${r.rq.map(x=>`<li><span>${hl(tx(x))}</span></li>`).join('')}</ol>`;
  result();
@@ -107,10 +112,10 @@ function mep(r){
  return `<section class="card mep"><h3>${t('mep')} <span class="tag">${t('p2')}</span></h3><div class="mcols">${out}</div><p class="note">${t('mepN')}</p></section>`;
 }
 function result(){
- const r=cur,w=CW??r.W,h=CH??r.H,a=w*h;const ok1=a+1e-6>=r.min;
+ const r=cur,w=CW??r.W,h=CH??r.H,a=w*h;const ok1=!r.min||a+1e-6>=r.min;
  const sd=r.dimL?w:Math.min(w,h);const ok2=!r.dim||sd+1e-6>=r.dim;
  const li=(n,v,ok)=>`<li><span>${n}: ${v}</span><span class="${ok?'pass':'fail'}">${ok?'✓ '+t('ok'):'✕ '+t('no')}</span></li>`;
- $('#res').innerHTML=(r.min?li(t('area'),`${f2(a)} / ${nf(r.min)} ${t('m2')}`,ok1):'')+(r.dim?li(r.dimL?t('bedw'):t('dimc'),`${f2(sd)} / ${f2(r.dim)} ${t('m')}`,ok2):'');
+ $('#res').innerHTML=(r.min?li(t('area'),`${f2(a)} / ${nf(r.min)} ${t('m2')}`,ok1):'')+(r.add?(q=>`<li><span>${t('withIn')} ${tx(r.add.l)}: ${f2(a)} / ${nf(q)} ${t('m2')}</span><span class="${a+1e-6>=q?'pass':'dash'}">${a+1e-6>=q?'✓ '+t('ok'):t('sepN')}</span></li>`)(r.min+r.add.a):'')+(r.dim?li(r.dimL?t('bedw'):t('dimc'),`${f2(sd)} / ${f2(r.dim)} ${t('m')}`,ok2):'')||`<li><span class="dash">${t('poC')}</span></li>`;
 }
 /* ---------- drawing ---------- */
 const svg=$('#svg'),fig=$('#fig'),tip=$('#tip');
@@ -281,7 +286,7 @@ function draw(){
  const ln=r.pb?[r.pb,'#6b7584']:r.lin;if(ln){const k=Math.max(4,.12*s)/2+2;o+=hit(tx(ln[0]),`<rect x="${X(0)+k}" y="${Y(0)+k}" width="${r.W*s-2*k}" height="${r.H*s-2*k}" fill="none" stroke="${ln[1]}" stroke-width="3"/>`)}
  r.it.filter(i=>i.t==='window').forEach(i=>{if(i.v){o+=hit(t('window'),`<line x1="${X(i.x)}" y1="${Y(i.y-i.w/2)}" x2="${X(i.x)}" y2="${Y(i.y+i.w/2)}" stroke="var(--card)" stroke-width="${Math.max(3,.1*s)}"/><line x1="${X(i.x)}" y1="${Y(i.y-i.w/2)}" x2="${X(i.x)}" y2="${Y(i.y+i.w/2)}" stroke="#7cc0e0" stroke-width="2"/>`);return}o+=hit(t('window'),`<line x1="${X(i.x-i.w/2)}" y1="${Y(i.y)}" x2="${X(i.x+i.w/2)}" y2="${Y(i.y)}" stroke="var(--card)" stroke-width="${Math.max(3,.1*s)}"/><line x1="${X(i.x-i.w/2)}" y1="${Y(i.y)}" x2="${X(i.x+i.w/2)}" y2="${Y(i.y)}" stroke="#7cc0e0" stroke-width="2"/>`)});
  [r.door,...(r.doors||[])].filter(Boolean).forEach(dr=>{o+=door(dr)});
- if(ghost){const ok=cw*chh+1e-6>=r.min&&(!r.dim||(r.dimL?cw:Math.min(cw,chh))+1e-6>=r.dim);o+=`<rect x="${X(0)}" y="${Y(0)}" width="${cw*s}" height="${chh*s}" fill="none" stroke="${ok?'var(--ok)':'var(--bad)'}" stroke-width="2.5" stroke-dasharray="8 5"/><text x="${X(cw)-6}" y="${Y(chh)-8}" text-anchor="end" font-size="${fs}" font-weight="700" fill="${ok?'var(--ok)':'var(--bad)'}">${f2(cw)}×${f2(chh)}</text>`}
+ if(ghost){const okc=r.min||r.dim?0:'var(--goldt)',ok=(!r.min||cw*chh+1e-6>=r.min)&&(!r.dim||(r.dimL?cw:Math.min(cw,chh))+1e-6>=r.dim);o+=`<rect x="${X(0)}" y="${Y(0)}" width="${cw*s}" height="${chh*s}" fill="none" stroke="${okc||(ok?'var(--ok)':'var(--bad)')}" stroke-width="2.5" stroke-dasharray="8 5"/><text x="${X(cw)-6}" y="${Y(chh)-8}" text-anchor="end" font-size="${fs}" font-weight="700" fill="${okc||(ok?'var(--ok)':'var(--bad)')}">${f2(cw)}×${f2(chh)}</text>`}
  if(L.dims){const dim=(xa,ya,xb,yb,txt,v)=>{const tk=(x,y)=>`<line x1="${x-4}" y1="${y+4}" x2="${x+4}" y2="${y-4}" stroke="var(--ink)" stroke-width="1.4"/>`;const cx=(xa+xb)/2,cy=(ya+yb)/2;return `<line x1="${xa}" y1="${ya}" x2="${xb}" y2="${yb}" stroke="var(--ink)"/>${tk(xa,ya)}${tk(xb,yb)}<text x="${cx}" y="${cy}" text-anchor="middle" dominant-baseline="middle" font-size="${fs}" font-weight="700" fill="var(--ink)"${v?` transform="rotate(-90 ${cx} ${cy})"`:''}>${txt}</text>`};
   const ty=Y(Math.min(0,y0))-22;o+=dim(X(0),ty,X(r.W),ty,`${f2(r.W)} ${t('m')}`);const lx=X(Math.min(0,x0))-22;o+=dim(lx,Y(0),lx,Y(r.H),`${f2(r.H)} ${t('m')}`,1);
   const bx=W-m-s+20,by=H-12;o+=`<rect x="${bx}" y="${by}" width="${s/2}" height="5" fill="var(--ink)"/><rect x="${bx+s/2}" y="${by}" width="${s/2}" height="5" fill="none" stroke="var(--ink)"/><text x="${bx-6}" y="${by+4}" font-size="11" fill="var(--muted)" dominant-baseline="middle" text-anchor="end">1 ${t('m')}</text>`}

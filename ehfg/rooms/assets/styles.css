@@ -56,7 +56,7 @@ main{padding-block:28px 40px}
 .tip{position:absolute;pointer-events:none;background:var(--navy);color:#EEEADF;font-size:13px;padding:6px 10px;border-radius:8px;white-space:nowrap;transform:translate(-50%,-130%);opacity:0;transition:opacity .15s;z-index:3}
 .tip.on{opacity:1}
 .cap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
-.pass{color:var(--ok);font-weight:700}.fail{color:var(--bad);font-weight:700}
+.res li>span:last-child:not(:first-child){white-space:nowrap}.pass{color:var(--ok);font-weight:700}.fail{color:var(--bad);font-weight:700}
 .hit{cursor:pointer}
 .hit:hover>*{filter:brightness(1.08)}
 .info{padding:22px}
@@ -94,6 +94,7 @@ mark{background:var(--gold);color:#0B1626;border-radius:3px;padding:0 2px}
 .gas div{display:grid;grid-template-columns:16px minmax(0,1fr) auto;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line);font-size:14.5px}
 .dot{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--ink)}
 .gas b{font-size:17px}
+.info .note.po{margin:-4px 0 14px;padding:8px 12px;border-inline-start:3px solid var(--gold);background:var(--bg)}
 .note{font-size:13px;color:var(--muted);margin:10px 0 0}
 .eq{list-style:none;margin:0;padding:0}
 .eq li{padding:7px 0;border-top:1px solid var(--line);font-size:14.5px;display:flex;justify-content:space-between;gap:8px}
