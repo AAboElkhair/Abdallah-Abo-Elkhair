@@ -18,6 +18,7 @@ const T={
  poD:['الكود لا يحدد أقل بعد لهذه الغرفة؛ أبعاد المسقط للرسم فقط.','The code sets no minimum side for this room; the plan sides are for the drawing only.'],
  poAD:['الكود لا يحدد مساحة دنيا ولا أقل بعد لهذه الغرفة؛ أبعاد المسقط للرسم فقط.','The code sets no minimum area or side for this room; the plan size is for the drawing only.'],
  poS:['غير محدد في الكود','not set by the code'],poP:['للرسم فقط','drawing only'],poC:['لا يوجد حد أدنى في الكود لاختباره.','The code sets no minimum to check.'],
+ altF:['لجهاز','For'],altN:['لا تكفي','Not enough'],
  withIn:['المساحة لو بداخلها','Area if it includes the'],sepN:['يلزم فراغ منفصل','Needs a separate space'],
  ok:['يحقق','Pass'],no:['لا يحقق','Fail'],
  meets:['المسقط يحقق الحد الأدنى للمساحة','The plan meets the minimum area'],
@@ -115,7 +116,7 @@ function result(){
  const r=cur,w=CW??r.W,h=CH??r.H,a=w*h;const ok1=!r.min||a+1e-6>=r.min;
  const sd=r.dimL?w:Math.min(w,h);const ok2=!r.dim||sd+1e-6>=r.dim;
  const li=(n,v,ok)=>`<li><span>${n}: ${v}</span><span class="${ok?'pass':'fail'}">${ok?'✓ '+t('ok'):'✕ '+t('no')}</span></li>`;
- $('#res').innerHTML=(r.min?li(t('area'),`${f2(a)} / ${nf(r.min)} ${t('m2')}`,ok1):'')+(r.add?(q=>`<li><span>${t('withIn')} ${tx(r.add.l)}: ${f2(a)} / ${nf(q)} ${t('m2')}</span><span class="${a+1e-6>=q?'pass':'dash'}">${a+1e-6>=q?'✓ '+t('ok'):t('sepN')}</span></li>`)(r.min+r.add.a):'')+(r.dim?li(r.dimL?t('bedw'):t('dimc'),`${f2(sd)} / ${f2(r.dim)} ${t('m')}`,ok2):'')||`<li><span class="dash">${t('poC')}</span></li>`;
+ $('#res').innerHTML=(r.min?li(t('area'),`${f2(a)} / ${nf(r.min)} ${t('m2')}`,ok1):'')+(r.add?(q=>`<li><span>${t('withIn')} ${tx(r.add.l)}: ${f2(a)} / ${nf(q)} ${t('m2')}</span><span class="${a+1e-6>=q?'pass':'dash'}">${a+1e-6>=q?'✓ '+t('ok'):t('sepN')}</span></li>`)(r.min+r.add.a):'')+(r.dim?li(r.dimL?t('bedw'):t('dimc'),`${f2(sd)} / ${f2(r.dim)} ${t('m')}`,ok2):'')+(r.alt?(q=>`<li><span>${t('altF')} ${r.alt.n}: ${nf(r.alt.min)} ${t('m2')} · ${f2(r.alt.dim)} ${t('m')}</span><span class="${q?'pass':'dash'}">${q?'✓ '+t('ok'):t('altN')}</span></li>`)(a+1e-6>=r.alt.min&&Math.min(w,h)+1e-6>=r.alt.dim):'')||`<li><span class="dash">${t('poC')}</span></li>`;
 }
 /* ---------- drawing ---------- */
 const svg=$('#svg'),fig=$('#fig'),tip=$('#tip');
