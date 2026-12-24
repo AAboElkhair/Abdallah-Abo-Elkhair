@@ -32,6 +32,7 @@ ICONS = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true
 <symbol id="z" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L4 14h7l-1 7 9-11h-7z"/></symbol>
 <symbol id="v" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
 <symbol id="h" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-8-4.5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.5 12 20 12 20z"/><path d="M12 10v5M9.5 12.5h5"/></symbol>
+<symbol id="ra" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="12" height="12" rx="1"/><path d="M4 4h12M4 2.5v3M16 2.5v3M20 8v12M18.5 8h3M18.5 20h3"/></symbol>
 <symbol id="w1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
 <symbol id="w2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0 1 14 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 13.5a7 7 0 0 1 4 6.5"/></symbol>
 <symbol id="w3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M10 21v-5h4v5M12 8v4M10 10h4"/></symbol>
@@ -53,7 +54,7 @@ SHOTS = {
 def ribbon(more):
     tl = lambda i, n: f'<div class="tl"><svg><use href="#{i}"/></svg>{n}</div>'
     t = (tl('b','Building Explorer') + tl('l','Room Layout Sheet') + tl('y','RDS Sync') +
-         tl('u','Utility Matrix') + tl('x','Clearance Check') + f'<div class="tl more"><b>+11</b>{more}</div>')
+         tl('u','Utility Matrix') + tl('x','Clearance Check') + f'<div class="tl more"><b>+12</b>{more}</div>')
     return ('<div class="card ribbon" dir="ltr" aria-hidden="true"><div class="tabs"><span class="f">File</span><span>Architecture</span><span>Systems</span><span>Annotate</span><span>View</span><span class="on">A+ MQ</span></div>'
             f'<div class="tools">{t}</div></div>')
 
@@ -63,7 +64,7 @@ TOOLS = [
  ('r','Furnishing Report','ex','Furnished rooms and missing items in one clear report, ready to review and share.','الغرف المفروشة والعناصر الناقصة في تقرير واحد واضح، جاهز للمراجعة والإرسال.'),
  ('d','Equipment Datasheet','ex','Generate equipment datasheets straight from the equipment database, always up to date.','داتا شيت لكل جهاز مباشرة من قاعدة بيانات المعدات، ومتحدثة دايمًا.'),
  ('l','Room Layout Sheet','sh','A ready layout sheet for every room in one click, views and titles included.','Layout Sheet جاهز لكل غرفة بضغطة واحدة، بالـ views والعناوين.'),
- ('t','Room Tags Auto Leader','sh','Place room tags with clean automatic leaders, without dragging each one by hand.','تاجات الغرف بـ leaders أوتوماتيك ونظيفة، من غير ما تسحب كل واحدة بإيدك.'),
+ ('t','Shop Drawing Toolkit','sh','Room tags with automatic leaders, device notes, detail callouts and wall backing, four drawing tools in one button.','تاجات الغرف بـ leaders أوتوماتيك، وملاحظات الأجهزة، والـ Detail Callout، والـ Wall Backing: أربع أدوات رسم في زرار واحد.'),
  ('e','Sheet Export','sh','Export sheets to CAD or PDF in one click, named and organized.','تصدير الشيتات CAD أو PDF بضغطة واحدة، بأسماء مرتبة.'),
  ('a','As-Built Tracker','sh','Track equipment changes through construction and keep as-built sheets in step with the site.','متابعة تغييرات المعدات أثناء التنفيذ، وشيتات الـ As-Built ماشية مع الموقع.'),
  ('p','Smart Placement','pl','Place equipment in rooms faster and more consistently across similar room types.','وضع المعدات في الغرف أسرع وبشكل موحد في الغرف المتشابهة.'),
@@ -74,21 +75,22 @@ TOOLS = [
  ('m','Medical Gas Map','co','Medical gas requirements mapped room by room for clear coordination with MEP.','احتياجات الغازات الطبية غرفة غرفة، لتنسيق واضح مع الـ MEP.'),
  ('c','Ceiling Load Map','co','Ceiling-mounted equipment mapped with its loads for structural coordination.','المعدات المعلقة في السقف بأحمالها، للتنسيق مع الإنشائي.'),
  ('x','Clearance Check','co','Check equipment service and access clearances before they become site problems.','مراجعة مسافات الخدمة والوصول حوالين المعدات قبل ما تبقى مشكلة في الموقع.'),
- ('g','Item Code Guard','qa','Catch missing, duplicate or wrong equipment item codes before they reach schedules.','اكتشاف أكواد المعدات الناقصة أو المكررة أو الغلط قبل ما توصل للجداول.'),
+ ('g','Item Code Guard','qa','Find missing, duplicate or wrong equipment item codes and names, and fix them after a preview.','اكتشاف أكواد وأسماء المعدات الناقصة أو المكررة أو الغلط، وتصليحها بعد ما تراجع التغييرات.'),
+ ('ra','Room Area Check','qa','Compare every room area with the Egyptian code 2026, Part 1. Values you have not verified yet show as Review.','مقارنة مساحة كل غرفة بالكود المصري 2026، الجزء الأول. القيم اللي لسه ماراجعتهاش بتظهر Review.'),
 ]
 
 L = {
 'en': dict(
  lang='en', dir='ltr', rel='', home=BASE + 'aplus-mq/', other_href='ar/', other_label='العربية', portfolio='../',
  title='A+ MQ: Revit Plugin for Medical Equipment Planners',
- desc='A+ MQ puts 16 Revit tools for medical equipment planners in one tab: furnishing status, datasheets, layout sheets, schedules, BOQ, utilities and QA. Launching soon.',
+ desc='A+ MQ puts 17 Revit tools for medical equipment planners in one tab: furnishing status, datasheets, layout sheets, schedules, BOQ, utilities and QA. Launching soon.',
  nav=[('#tools','Tools'),('#how','How it works'),('#licensing','Licensing'),('#faq','FAQ'),('#demo','Try it')],
  demo='Request a demo', demo_sub='A+ MQ demo request', demo_body='Name:\nCompany:\nTeam size:\nPreferred time for a demo:\n',
- cta='Start free trial', mail_l='Email the author', mail_sub='A+ MQ early access', see='Explore the 16 tools',
+ cta='Start free trial', mail_l='Email the author', mail_sub='A+ MQ early access', see='Explore the 17 tools',
  kick='Revit plugin for medical equipment planning · Free 30-day trial',
  h1='Medical equipment planning in Revit, <em>done faster.</em>',
- lede='A+ MQ puts 16 tools in one Revit tab: furnishing status, datasheets, layout sheets, schedules, BOQ, utilities, medical gases and QA checks. Less clicking, cleaner deliverables, and more time for the planning decisions that matter.',
- trust=['Built by a medical equipment planner','16 tools in one Revit tab','Team and company licenses'],
+ lede='A+ MQ puts 17 tools in one Revit tab: furnishing status, datasheets, layout sheets, schedules, BOQ, utilities, medical gases and QA checks. Less clicking, cleaner deliverables, and more time for the planning decisions that matter.',
+ trust=['Built by a medical equipment planner','17 tools in one Revit tab','Team and company licenses'],
  more='more tools',
  out_h='Deliver hospital projects faster, and better', out_s='Repetitive Revit work slows every healthcare project down. A+ MQ automates it, so your team spends its time on planning, not on clicking.',
  out=[('z','Faster delivery','Tasks that take hours of manual work run in a click, so packages reach the client sooner.'),
@@ -102,7 +104,7 @@ L = {
      ('RDS and schedules','Keeping spreadsheets and the model aligned manually','RDS, RBR schedules and BOQ synced with the model'),
      ('MEP coordination','Rebuilding utility and gas lists for every issue','Utility matrix and medical gas map from the model'),
      ('QA and export','Manual reviews, then exporting sheets one by one','Codes and clearances checked, sheets exported in one click')],
- tools_h='16 tools. One tab. Every stage of planning.', tools_s='From the first room survey to as-built sheets, A+ MQ covers the repetitive work of medical equipment planning in Revit.',
+ tools_h='17 tools. One tab. Every stage of planning.', tools_s='From the first room survey to as-built sheets, A+ MQ covers the repetitive work of medical equipment planning in Revit.',
  cats=[('all','All tools'),('ex','Explore and report'),('sh','Sheets and documentation'),('pl','Planning'),('co','Coordination'),('qa','Healthcare QA')],
  show_h='See it in action', show_s='A look at how some of the tools present your model data.',
  shows=[('explorer','Building Explorer'),('report','Furnishing Report'),('datasheet','Equipment Datasheet'),('layout','Room Layout Sheet'),('tags','Room Tags Auto Leader'),('export','Sheet Export')],
@@ -111,13 +113,13 @@ L = {
  who_h='Made for the people who equip hospitals', who=[('w1','Medical equipment planners','Spend less time on Revit chores and more on planning.'),('w2','Healthcare BIM teams','Standard outputs across every model and every team member.'),('w3','Hospital design firms','Faster equipment packages and smoother MEP coordination.'),('w4','Contractors and suppliers','Clear schedules, BOQ and as-built records for delivery and handover.')],
  by_h='Built by a planner, for planners', by_p='A+ MQ grew out of the day-to-day work of Abdallah Abo-Elkhair, a Medical Equipment Planning Engineer on large hospital projects. Every tool solves a task planners repeat on every project.', by_a='About the author',
  lic_h='Licensing for individuals, teams and companies', lic_s='Pricing is announced at launch. The bigger your team, the lower the price per seat.',
- lic=[('Individual','For a single planner or BIM specialist.',['One user','All 16 tools'],False,'cta'),
-      ('Team','For planning teams on shared projects.',['Several seats under one license','All 16 tools','Lower price per seat'],True,'demo'),
-      ('Company','For firms rolling it out across projects.',['Seats for the whole company','All 16 tools','Lowest price per seat'],False,'demo')],
+ lic=[('Individual','For a single planner or BIM specialist.',['One user','All 17 tools'],False,'cta'),
+      ('Team','For planning teams on shared projects.',['Several seats under one license','All 17 tools','Lower price per seat'],True,'demo'),
+      ('Company','For firms rolling it out across projects.',['Seats for the whole company','All 17 tools','Lowest price per seat'],False,'demo')],
  licbadge='Best for teams', licprice='Pricing at launch',
  faq_h='Questions', faq=[
   ('Who is A+ MQ for?','Medical equipment planners, healthcare BIM teams, hospital design firms and contractors who plan equipment in Revit.'),
-  ('How does the free trial work?','Fill in the form and you get a personal code straight away. Install A+ MQ, open any tool in Revit and enter the code: all 16 tools work for 30 days on that computer. One trial per person and per computer.'),
+  ('How does the free trial work?','Fill in the form and you get a personal code straight away. Install A+ MQ, open any tool in Revit and enter the code: all 17 tools work for 30 days on that computer. One trial per person and per computer.'),
   ('Does it need the internet?','Only to activate, and then about once a day in the background. Offline, A+ MQ keeps working for up to 14 days between checks.'),
   ('How do updates work?','When a new version is out, A+ MQ tells you in Revit. Press Update and it installs itself the next time you close Revit. Data you edited is kept.'),
   ('What data does A+ MQ send?','The licence check, and anonymous usage data: which tools run and the errors they stop on, so problems get fixed faster. Never model data, file names or project names. You can switch usage data off in the Licence window.'),
@@ -143,14 +145,14 @@ L = {
 'ar': dict(
  lang='ar', dir='rtl', rel='../', home=BASE + 'aplus-mq/ar/', other_href='../', other_label='English', portfolio='../../ar/',
  title='A+ MQ: إضافة Revit لمخططي المعدات الطبية',
- desc='A+ MQ بتجمع 16 أداة على Revit لمخططي المعدات الطبية في تبويب واحد: حالة الفرش، الداتا شيت، الشيتات، الجداول، الـ BOQ، الخدمات والـ QA. تُطلق قريبًا.',
+ desc='A+ MQ بتجمع 17 أداة على Revit لمخططي المعدات الطبية في تبويب واحد: حالة الفرش، الداتا شيت، الشيتات، الجداول، الـ BOQ، الخدمات والـ QA. تُطلق قريبًا.',
  nav=[('#tools','الأدوات'),('#how','إزاي بتشتغل'),('#licensing','التراخيص'),('#faq','أسئلة'),('#demo','جرّبها')],
  demo='اطلب ديمو', demo_sub='طلب ديمو A+ MQ', demo_body='الاسم:\nالشركة:\nعدد الفريق:\nالوقت المناسب للديمو:\n',
- cta='ابدأ التجربة المجانية', mail_l='ابعت إيميل للمؤلف', mail_sub='وصول مبكر A+ MQ', see='اكتشف الـ 16 أداة',
+ cta='ابدأ التجربة المجانية', mail_l='ابعت إيميل للمؤلف', mail_sub='وصول مبكر A+ MQ', see='اكتشف الـ 17 أداة',
  kick='إضافة Revit لتخطيط المعدات الطبية · تجربة مجانية 30 يوم',
  h1='تخطيط المعدات الطبية على Revit، <em>أسرع بكتير.</em>',
- lede='A+ MQ بتجمعلك 16 أداة في تبويب واحد على Revit: حالة الفرش، الداتا شيت، الـ Layout Sheets، الجداول، الـ BOQ، الخدمات، الغازات الطبية ومراجعات الجودة. ضغطات أقل، مخرجات أنضف، ووقت أكتر لقرارات التخطيط المهمة.',
- trust=['مبنية بإيد مخطط معدات طبية','16 أداة في تبويب واحد','تراخيص للفرق والشركات'],
+ lede='A+ MQ بتجمعلك 17 أداة في تبويب واحد على Revit: حالة الفرش، الداتا شيت، الـ Layout Sheets، الجداول، الـ BOQ، الخدمات، الغازات الطبية ومراجعات الجودة. ضغطات أقل، مخرجات أنضف، ووقت أكتر لقرارات التخطيط المهمة.',
+ trust=['مبنية بإيد مخطط معدات طبية','17 أداة في تبويب واحد','تراخيص للفرق والشركات'],
  more='more tools',
  out_h='سلّم مشاريع المستشفيات أسرع، وبجودة أعلى', out_s='الشغل المتكرر على Revit بيأخر أي مشروع صحي. A+ MQ بتعمله أوتوماتيك، عشان فريقك يركز في التخطيط مش في الضغط على الماوس.',
  out=[('z','تسليم أسرع','مهام بتاخد ساعات شغل يدوي بتخلص بضغطة، والباكدجات توصل للعميل بدري.'),
@@ -164,7 +166,7 @@ L = {
      ('الـ RDS والجداول','مطابقة الإكسيل مع الموديل بالإيد','RDS وجداول RBR والـ BOQ متزامنين مع الموديل'),
      ('تنسيق الـ MEP','إعادة عمل قوائم الخدمات والغازات مع كل تعديل','Utility Matrix وخريطة غازات طبية من الموديل'),
      ('المراجعة والتصدير','مراجعة يدوية وتصدير الشيتات واحد واحد','الأكواد والمسافات متراجعة والتصدير بضغطة')],
- tools_h='16 أداة. تبويب واحد. كل مراحل التخطيط.', tools_s='A+ MQ بتغطي الشغل المتكرر في تخطيط المعدات الطبية على Revit، من أول حصر الغرف لحد شيتات الـ As-Built.',
+ tools_h='17 أداة. تبويب واحد. كل مراحل التخطيط.', tools_s='A+ MQ بتغطي الشغل المتكرر في تخطيط المعدات الطبية على Revit، من أول حصر الغرف لحد شيتات الـ As-Built.',
  cats=[('all','كل الأدوات'),('ex','الاستكشاف والتقارير'),('sh','الشيتات والتوثيق'),('pl','التخطيط'),('co','التنسيق'),('qa','جودة المشاريع الصحية')],
  show_h='شوفها وهي شغالة', show_s='نظرة على طريقة عرض بعض الأدوات لبيانات الموديل.',
  shows=[('explorer','Building Explorer'),('report','Furnishing Report'),('datasheet','Equipment Datasheet'),('layout','Room Layout Sheet'),('tags','Room Tags Auto Leader'),('export','Sheet Export')],
@@ -173,13 +175,13 @@ L = {
  who_h='معمولة للناس اللي بتجهز المستشفيات', who=[('w1','مخططي المعدات الطبية','وقت أقل في شغل Revit الروتيني، ووقت أكتر للتخطيط.'),('w2','فرق BIM الصحية','مخرجات بستاندرد واحد في كل موديل ومع كل الفريق.'),('w3','مكاتب تصميم المستشفيات','باكدجات معدات أسرع وتنسيق MEP أسهل.'),('w4','المقاولين والموردين','جداول وBOQ وسجلات As-Built واضحة للتوريد والتسليم.')],
  by_h='مبنية بإيد مخطط، لمخططين', by_p='A+ MQ خرجت من الشغل اليومي لعبدالله أبو الخير، مهندس تخطيط معدات طبية في مشاريع مستشفيات كبيرة. كل أداة بتحل مهمة المخطط بيكررها في كل مشروع.', by_a='عن المؤلف',
  lic_h='تراخيص للأفراد والفرق والشركات', lic_s='الأسعار تُعلن عند الإطلاق. كل ما الفريق يكبر، سعر المقعد يقل.',
- lic=[('فرد','لمخطط أو BIM specialist واحد.',['مستخدم واحد','الـ 16 أداة كاملة'],False,'cta'),
-      ('فريق','لفرق التخطيط على مشاريع مشتركة.',['عدة مقاعد في ترخيص واحد','الـ 16 أداة كاملة','سعر أقل للمقعد'],True,'demo'),
-      ('شركة','للشركات اللي هتطبقها على مشاريع كتير.',['مقاعد للشركة كلها','الـ 16 أداة كاملة','أقل سعر للمقعد'],False,'demo')],
+ lic=[('فرد','لمخطط أو BIM specialist واحد.',['مستخدم واحد','الـ 17 أداة كاملة'],False,'cta'),
+      ('فريق','لفرق التخطيط على مشاريع مشتركة.',['عدة مقاعد في ترخيص واحد','الـ 17 أداة كاملة','سعر أقل للمقعد'],True,'demo'),
+      ('شركة','للشركات اللي هتطبقها على مشاريع كتير.',['مقاعد للشركة كلها','الـ 17 أداة كاملة','أقل سعر للمقعد'],False,'demo')],
  licbadge='الأنسب للفرق', licprice='السعر عند الإطلاق',
  faq_h='أسئلة', faq=[
   ('A+ MQ لمين؟','لمخططي المعدات الطبية وفرق BIM الصحية ومكاتب تصميم المستشفيات والمقاولين اللي بيخططوا المعدات على Revit.'),
-  ('التجربة المجانية بتشتغل إزاي؟','املا الفورم وهيطلعلك كود شخصي على طول. سطّب A+ MQ، افتح أي أداة في Revit واكتب الكود: الـ 16 أداة هيشتغلوا 30 يوم على الجهاز ده. تجربة واحدة لكل شخص ولكل جهاز.'),
+  ('التجربة المجانية بتشتغل إزاي؟','املا الفورم وهيطلعلك كود شخصي على طول. سطّب A+ MQ، افتح أي أداة في Revit واكتب الكود: الـ 17 أداة هيشتغلوا 30 يوم على الجهاز ده. تجربة واحدة لكل شخص ولكل جهاز.'),
   ('محتاجة إنترنت؟','بس وقت التفعيل، وبعدين مرة في اليوم تقريبًا في الخلفية. من غير نت، A+ MQ بتفضل شغالة لحد 14 يوم بين كل مراجعة والتانية.'),
   ('التحديثات بتنزل إزاي؟','لما تنزل نسخة جديدة، A+ MQ بتعرّفك جوه Revit. دوس Update وهتتسطب لوحدها أول ما تقفل Revit. البيانات اللي عدلتها بتفضل زي ما هي.'),
   ('A+ MQ بتبعت بيانات إيه؟','مراجعة الترخيص، وبيانات استخدام من غير أسماء: أنهي أدوات اشتغلت والأخطاء اللي وقفتها، عشان المشاكل تتصلح أسرع. أبدًا مش بيانات الموديل ولا أسماء الملفات أو المشاريع. تقدر تقفل بيانات الاستخدام من نافذة Licence.'),
