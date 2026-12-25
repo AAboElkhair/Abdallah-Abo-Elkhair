@@ -1,68 +1,68 @@
 {
   "v": 1,
-  "version": "0.69.0",
+  "version": "0.97.0",
   "file": "a-plus-mq-trial.bin",
-  "name": "A\u002B MQ Setup 0.69.0.exe",
-  "size": 34108280,
-  "sha256": "c9a0d7d1b42eb0fe1567cc5af8c64ad4585a60210284e4e2ce9222b688e35e59",
+  "name": "A\u002B MQ Setup 0.97.0.exe",
+  "size": 36318584,
+  "sha256": "e1e84965735dbd9ca96d5fd21b27d42a946eb8210f9a03efcb25a6aa8ff32386",
   "iter": 310000,
-  "notes": "New: Item Code Guard finds missing, duplicate and wrong item codes, and fixes them after a preview | New: Room Area Check compares room areas with the Egyptian code 2026, Part 1 (check the values with the book first) | New: Shop Drawing Toolkit, four drawing tools in one button (set your keyboard shortcuts for them again)",
-  "released": "2026-12-23",
+  "notes": "Rooms: Room QC, 46 room templates, Room Views, 3D Box, Room Assign | MEP: Medical Gas Check, Utility Check, Ceiling Load, Outlet Placer | Operating rooms: Modular OR Designer, with elevations and BOQ | Data: Code Mapping, Parameter Manager, Excel Sync, Equipment Numbering | Sheets: new Sheet Export, Sheet Batch, View Manager, Auto Tagging | Schedules: Deliverable makes BOQ and room list in one click; Compare Issues | New look, shorter ribbon. New tools: check the results before you issue",
+  "released": "2026-12-25",
   "keys": {
     "53990bc65ab09f3a": {
-      "s": "UMj\u002BlU7Q08VTfmrd0CogyA==",
-      "i": "up7f1HC/t1p04D96",
-      "k": "XHp3k/AM7CmY9kJTq5lS9c3XEMPjqWZKatmRi3tUpLYZPTh\u002BLY8bLv4W5k\u002B7PuHb"
+      "s": "TFqMCDqYlHWHbfmUFBNyOA==",
+      "i": "/6CFlCX/CLlrfgwU",
+      "k": "AiGbPlP9va8EsRD13zA7lhPPp1qqBSJnp0\u002B8fI1lDmEoZcFPP4X4uLJW992uapp2"
     },
     "0cc52f50927d1be8": {
-      "s": "7htHDKlBdi0nyvAKnf2O9g==",
-      "i": "Zk5yaRQYadKWi77A",
-      "k": "bqgTl\u002BPJuGHiygSFk\u002B28c5wjEBFOnb\u002Bpt5BoqgbHAAzlxAIOygAiEpsJ\u002B9uatfkd"
+      "s": "5W8Iewi7qpx2AZPjZbz07w==",
+      "i": "UnzD45uCjpfm58jy",
+      "k": "JMq8HlJCK1XV7kOZTEbPwup\u002ByIV8byG7DYRrIa0qgo/005z6wOq1qv8d15lRDbt/"
     },
     "b84268165bab93c8": {
-      "s": "CIEWHRL0Q1i4kY5yTd\u002BvRA==",
-      "i": "eqDqDG9nkPpL8z/L",
-      "k": "WO\u002BIM0vzp1izW/CE5pLYKyXGUtKniGHnz5IiLr0AsUTajeP\u002BDWhSglsKDX83q5BX"
+      "s": "j0VNnFYvES5b8vdPCXxc2A==",
+      "i": "XMzi91/8ojQqiyYT",
+      "k": "RSDTIQM7n8f\u002BG2yXUfNcrH4okJdD9qbAz/y41OxFY4uz\u002Bg6SI3xWIcZp8FYkC0gi"
     },
     "5ec5889c60798bfc": {
-      "s": "ojlVKlptqRhauvTgWzRvQw==",
-      "i": "V4NsffZ96HLXysgJ",
-      "k": "4VY9SfWi7U9Cv92Q5phhPq7FlLSe9auz0NReYgLkwK4t7SkwDDhSuZ/MzC4/pXwT"
+      "s": "/aAydf0CTcfFA32yU2qt9g==",
+      "i": "qmPsAUYOMKGq5f0a",
+      "k": "\u002B7kGH6o7T3pcmzr4Xrh/6AyK\u002B8JzKYUsNaZAQk1UaqfDrGeZpCAzhuNLRHBV4PyM"
     },
     "a2534d1b777eb83c": {
-      "s": "bsQv\u002Bc/4QT7avUqGmRoNJA==",
-      "i": "VX3d23WKpD07e6fq",
-      "k": "CMzIXpWUk3TU\u002BXCT/lOS0laau9\u002BarvCt83ArH3PCFGwLuv0s3QKPms/W/NtkWGXY"
+      "s": "Nd9fQ9Pfiqb5/DINsgA6QQ==",
+      "i": "eZo3A5yDGscbXarC",
+      "k": "gCTWcc9mwqZUiv7SVwoFJ58RdPRS53lnMH/JONvp/vxPEtffNisYaOreOtwx7cOT"
     },
     "dc967148cf11b372": {
-      "s": "gJShzAYb2cMqVC4Htq6cZA==",
-      "i": "SJo4ghHbZ834TJA3",
-      "k": "tSaglZtiSffE3JkcY3s26Fv9aTDYHpCVEJpPXY3Ki2Fzwe2hdf0ufyWmSrUQvHHj"
+      "s": "MC\u002BOrdoEewNQDHYmXfEaAA==",
+      "i": "4Zg0vhpaGQJAZKmk",
+      "k": "GKufcwu03rbQL0Z5hT5o2IN0XgxhaqCBa2Le0GPZMLxRFOxEnBDyOksx5QE\u002B0x0F"
     },
     "2c2dc244b4eab701": {
-      "s": "aXA1Fv8FdL0DI3kumiR9Fw==",
-      "i": "J9XiS8O2HoPStynm",
-      "k": "a1NC2lsH1JsmSGViBrtFiUA5IMMcZpZwMJ3KgPKXgRg7Jj9RGomO1XXoOxnCVGmV"
+      "s": "RiYM8dMkdjd8fTdp4SYHPQ==",
+      "i": "ZVU3w4LTfLuEtrvg",
+      "k": "xjkN\u002BpT3ejZhv35svxLSFw6yIjkaEKqbGb\u002BUHDYGzOyD9DGlug\u002BKFv/OtKEYO2LZ"
     },
     "5b7ed24d15ec48c5": {
-      "s": "8uwxDbzIVbJyTVB01p78fA==",
-      "i": "RIooMYO/wemK215G",
-      "k": "xeMblJNP3wVgEqlgn38zScd35wyiJ6EgVQZgFXVqbw\u002BbAKxHMyQxms9Lu672LLuv"
+      "s": "QIkX0aAE4g/V9107X3GQxQ==",
+      "i": "4B5JO8iNKEG5YVXK",
+      "k": "ua34LW1czi5JkclDulmFD\u002BsbEuVxL3CyGsNFDfRyFTREIWC2X4SvZZ9\u002B5lfZ52oz"
     },
     "93dbcb9833dcba57": {
-      "s": "Lpt5w7aoU6IbtZrLlGQYLA==",
-      "i": "oz7CwMDCFg4zlM\u002Bo",
-      "k": "Gxery/JsbxdsjEsQi4kuJdb28tw1TF61coIjpkbbakSrWstSLGNb9QKEFd/utrCm"
+      "s": "Kq5wL5X7aivrK52Y8zBRcg==",
+      "i": "eLjkoGihH/bKijdI",
+      "k": "oBGMWh5Tznjm9OdU3zfpoMS9KhbbN47EJHF8znqhWKdqgoTb6bHIQclCT37e8MRo"
     },
     "cd1dd2f98c06c3e5": {
-      "s": "\u002BPI9cb8b8RSwMa9glA6VFg==",
-      "i": "ET/wTd4bZrWdgr5f",
-      "k": "WwJTgjvQAi4nVpuzkonJ\u002Boe\u002BpcktmMqYDwbuHKcHIhazd3OKBbWzW3wHS/ZwkKcF"
+      "s": "YjAEfXqRTv5k9JuCAt24oA==",
+      "i": "E38nnJKw273O05tz",
+      "k": "qCCFWLVl1J49Q5u06r1waL/gXIfhd7IHYBhySJXrmMF0X\u002BQdrrjnYXw/zk4Zz22g"
     },
     "b4a0b6037ae5aebf": {
-      "s": "JEgr8OVshP8Wr6tiKzQP3Q==",
-      "i": "/B78Ig\u002BMmwrw7UYf",
-      "k": "ucpeLUASGpACjGu\u002B\u002BK8nOjvnURpKGZumR5Sn6ONx\u002BM78g34uqanxydkH8myEhnyC"
+      "s": "rP5l8enM2F5K1uZs9d1EUA==",
+      "i": "\u002BclVFSS2v2yT/98W",
+      "k": "8Q5GuWNz9FpaYFA450kGVcUnO\u002BRrrM7dvUlIhu5K6EdDNy9Bctm8\u002BXZv3yyg6SEP"
     }
   }
 }
