@@ -1,5 +1,117 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/</link><description>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</description><language>en</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/feed.xml" rel="self" type="application/rss+xml"/><item><title>Level of Information Need: Stop Asking for Everything About Every Device</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/level-of-information-need-medical-equipment/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/level-of-information-need-medical-equipment/</guid><pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate><description>ISO 7817-1 asks why information is needed before how much. How to apply level of information need to medical equipment in a healthcare BIM project.</description><category>ISO 19650</category><category>Healthcare BIM</category><category>Medical equipment planning</category><category>BIM standards</category><content:encoded><![CDATA[<p>"Fill in all the parameters for all the equipment." It sounds thorough. In practice it produces hundreds of empty or guessed fields, and nobody can say which ones matter. Level of information need starts from the opposite end: what is this information for?</p>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/</link><description>Articles on Medical Equipment Planning | Abdallah Abo-Elkhair</description><language>en</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/feed.xml" rel="self" type="application/rss+xml"/><item><title>Will It Fit? Plan the Delivery Route Before You Plan the Room</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/delivery-route-planning-large-medical-equipment/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/delivery-route-planning-large-medical-equipment/</guid><pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate><description>A scanner room can be perfect and still be unreachable. How to check doors, corridors, lifts, floors and future replacement for large medical equipment.</description><category>Medical equipment planning</category><category>Hospital planning</category><category>Commissioning</category><content:encoded><![CDATA[<p>The room is shielded, powered and cooled. Then the truck arrives, and the gantry cannot turn the last corner. A delivery route is part of the equipment's space requirement, and it deserves a drawing of its own.</p>
+<h2>Treat the route as a design item</h2>
+<p>The US National Institutes of Health advises planners to set the move path during conceptual design and to check that it has adequate size and load-bearing capacity. It lists ceiling heights including bulkheads, door widths, floor load capacity, and lift capacity and cab height. It also asks for the path from delivery point to final position to be shown on a drawing sheet.</p>
+<p><img loading="lazy" alt="Annotated plan of a delivery route from loading bay to scan room with five check points" src="images/delivery-route-planning-large-medical-equipment-route.webp" /></p>
+<p><em>A schematic route with the checks at each point. Not to scale.</em></p>
+<p>Walk the route on the drawings from the truck to the final position. Each door, turn, ramp, lift and slab is a possible stop.</p>
+<h2>Width is not only about the door</h2>
+<p>A narrow door can still work, but only if the corridor in front of it is wide enough to turn the load. One manufacturer's pre-installation manual for a PET/CT system shows this clearly. It asks for at least one scan room doorway with a clear opening of 1,067 mm wide and 2,032 mm high, and it gives a hallway width for each door width.</p>
+<p><img loading="lazy" alt="Bar chart: a 1067 mm door needs a 3048 mm hallway, 1219 needs 2591, 1397 needs 2438, 1829 needs 1803" src="images/delivery-route-planning-large-medical-equipment-widths.webp" /></p>
+<p><em>Figures from one GE PET/CT pre-installation manual. Other models differ.</em></p>
+<p>Read the chart from left to right: as the door gets wider, the corridor can get narrower. The same manual asks for 2,439 mm of unobstructed hallway height, floor protection along the path, and confirmation by the buyer or their structural engineer that the floors can carry the parts.</p>
+<h2>Check weight along the whole path</h2>
+<p>The floor under the final position is usually designed for the machine. The corridors on the way there may not be. In the manual above, the CT gantry on dollies weighs about 2,050 kg.</p>
+<p>MRI raises the stakes. A site planning sheet for one 3.0T system lists a magnet of 7,443 kg, a recommended opening of 2.5 m by 2.5 m, and states that the floor must carry it as a moving load. The US Department of Veterans Affairs MRI design guide notes that most MRI equipment is too large for interior doorways and often enters through knock-out wall panels or roof hatches.</p>
+<p><img loading="lazy" alt="Comparison of two examples: PET/CT gantry and 3.0T MRI magnet with weight, opening and typical entry" src="images/delivery-route-planning-large-medical-equipment-compare.webp" /></p>
+<p><em>Two manufacturer examples. Always use the data sheet of the actual or worst-case model.</em></p>
+<h2>Design for the worst case, then for replacement</h2>
+<p>The supplier is often unknown when walls are drawn. NIH guidance is to design clearances for the worst-case requirement, so every specified manufacturer can be accommodated, not only the basis of design.</p>
+<p>Then think ahead. The equipment will leave the building one day, and its successor must get in. The VA guide asks sites installing 1.5T MRI scanners to anticipate a future replacement or upgrade. Keep the knock-out panel or hatch accessible, and avoid building permanent services or landscaping across it.</p>
+<h2>A short checklist</h2>
+<ul>
+<li>Draw the route from the truck to the final position, with every dimension.</li>
+<li>List worst-case size and weight for each large item, including dollies and packaging.</li>
+<li>Check doors, turns, ceiling obstructions, ramps and lift cab size and rating.</li>
+<li>Ask the structural engineer to confirm floor capacity along the path.</li>
+<li>State who provides rigging, cranes, floor protection and road closure permits.</li>
+<li>Recheck the route when the model changes, and again on site before shipping.</li>
+<li>Mark the replacement route in the handover documents.</li>
+</ul>
+<h2>Takeaway</h2>
+<p>A room is ready only when the equipment can reach it. Put the route on a drawing early, size it for the worst case, and keep it open for the next generation of machine.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://orf.od.nih.gov/TechnicalResources/Documents/News%20to%20Use%20PDF%20Files/2018%20NTU/Planning%20for%20Oversized%20Equipment%20-%20December%202018%20News%20to%20Use_508.pdf" target="_blank" rel="noopener">NIH Office of Research Facilities: Planning for Oversized Equipment</a></li>
+<li><a href="https://mriquestions.com/uploads/3/4/5/7/34572113/va_mri_design_guide.pdf" target="_blank" rel="noopener">US Department of Veterans Affairs: MRI Design Guide</a></li>
+<li><a href="https://www.gehealthcare.com/content/dam/gehc/global/support/site-planning/documents/Discovery-MI-Digital-Ready-PET-CT-Pre-Installation-PIM-5746684-1EN-5-ds-en.pdf" target="_blank" rel="noopener">GE HealthCare: PET/CT pre-installation manual (Discovery MI Digital Ready)</a></li>
+<li><a href="https://www.gehealthcare.com/content/dam/gehc/global/support/site-planning/documents/GEHC-SP-MR750W-8-246F-ds-en.pdf" target="_blank" rel="noopener">GE HealthCare: MR750w site planning data sheet</a></li>
+</ul>]]></content:encoded></item><item><title>Buying Connected Equipment? Put Cybersecurity in the Specification</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/enisa-cybersecurity-procurement-connected-medical-equipment/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/enisa-cybersecurity-procurement-connected-medical-equipment/</guid><pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate><description>ENISA updated its cybersecurity procurement guidelines for hospitals in July 2026. What equipment planners can carry into specifications and room data.</description><category>Medical equipment planning</category><category>Procurement</category><category>Cybersecurity</category><content:encoded><![CDATA[<p>An imaging system is bought for image quality and lives for years on the hospital network. If security is first discussed at installation, the contract is already signed. The better moment is the specification.</p>
+<h2>What changed</h2>
+<p>In July 2026 ENISA, the European Union Agency for Cybersecurity, published updated Procurement Guidelines for the Cybersecurity of Hospitals and Healthcare Providers. They build on the agency's 2020 version and follow the European Commission's action plan on healthcare cybersecurity. Medical devices are one of the procurement types covered, and one worked scenario is a hospital buying networked radiology equipment.</p>
+<p>This is guidance. The document says it does not itself impose regulatory obligations, and binding duties come from laws such as national rules implementing the NIS2 Directive.</p>
+<p><img loading="lazy" alt="Process graphic: Plan 6 measures, Source 6 measures, Manage 5 measures, plus 7 general measures" src="images/enisa-cybersecurity-procurement-connected-medical-equipment-phases.webp" /></p>
+<p><em>The measures are grouped into three procurement phases plus general measures.</em></p>
+<h2>Plan: define it before the tender</h2>
+<p>The planning measures cover risks, legal requirements, supply chain policy, requirement definition and contract clauses. Two points matter early:</p>
+<ul>
+<li>Ask for the <strong>MDS2</strong> form, the manufacturer's disclosure of a medical device's security features.</li>
+<li>Require security updates across the product life cycle, with an end-of-life plan.</li>
+</ul>
+<h2>Source: compare bidders on it</h2>
+<p>The sourcing measures move security into supplier selection and technical requirements, including secure remote maintenance and transparency about third-party software and firmware.</p>
+<p><img loading="lazy" alt="Table graphic mapping six procurement asks to the ENISA measure and the planning document that can carry it" src="images/enisa-cybersecurity-procurement-connected-medical-equipment-asks.webp" /></p>
+<p><em>The measure references are from ENISA. The "carry it in" column is a suggestion.</em></p>
+<h2>The network is a room requirement</h2>
+<p>Among the general measures, ENISA asks hospitals to keep medical device networks isolated or on dedicated segments, to replace suppliers' default credentials, and to control and log remote maintenance access, for example through a VPN with multi-factor authentication, using time-limited sessions rather than permanent accounts.</p>
+<p><img loading="lazy" alt="Diagram: medical devices on a dedicated network segment, separated from general networks, with logged time-limited supplier access" src="images/enisa-cybersecurity-procurement-connected-medical-equipment-network.webp" /></p>
+<p><em>A simplified picture. The real architecture belongs to the hospital's IT and security team.</em></p>
+<p>For planners this turns a "data outlet" into a few concrete questions. Which network segment does the device join? Does the supplier need remote access? Who approves it? Room data sheets can record the answers beside power and medical gases, so the IT design does not start from a guess.</p>
+<h2>Manage: the work after handover</h2>
+<p>The last group covers vulnerability and patch management, maintenance, incident monitoring, improvement, and secure disposal. ENISA expects an up-to-date inventory of assets, including new purchases, and patient data sanitised from decommissioned devices. An equipment register that already records software, network identity and support dates gives this work a starting point.</p>
+<h2>What to do on your next package</h2>
+<ol>
+<li>Mark every item that connects to a network or stores patient data.</li>
+<li>Add a security schedule to those specifications, agreed with IT and biomedical engineering.</li>
+<li>Ask for the MDS2 and the stated security support period with the bid.</li>
+<li>Record network and remote access needs in the room and equipment data.</li>
+<li>Hand the information over to the asset register, not to a folder of PDFs.</li>
+</ol>
+<h2>Takeaway</h2>
+<p>Cybersecurity is now a procurement question, not only an IT one. Planners cannot design the network alone, but they can make sure the right questions reach suppliers while the answers can still change the choice.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.enisa.europa.eu/sites/default/files/2026-07/Procurement%20guidelines%20for%20the%20cybersecurity%20of%20hospitals%20and%20healthcare%20providers.pdf" target="_blank" rel="noopener">ENISA: Procurement guidelines for the cybersecurity of hospitals and healthcare providers, July 2026</a></li>
+<li><a href="https://healthmanagement.org/c/hospital/news/cybersecurity-embedded-across-healthcare-procurement" target="_blank" rel="noopener">HealthManagement.org: Cybersecurity embedded across healthcare procurement</a></li>
+<li><a href="https://sbomify.com/2026/07/23/enisa-healthcare-procurement-guidelines/" target="_blank" rel="noopener">sbomify: ENISA healthcare procurement guidelines</a></li>
+</ul>]]></content:encoded></item><item><title>FGI, HTM or AusHFG? What Each One Gives an Equipment Planner</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/fgi-htm-aushfg-what-equipment-planners-take/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/fgi-htm-aushfg-what-equipment-planners-take/</guid><pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate><description>Three widely used healthcare facility references do different jobs. What each contains, how binding it is, and how to combine them without contradictions.</description><category>Healthcare standards</category><category>Hospital planning</category><category>Medical equipment planning</category><content:encoded><![CDATA[<p>"Design to international standards." It appears in many briefs and answers nothing. FGI, the UK's HBN and HTM series and AusHFG are built differently. Knowing what each is for saves weeks of argument over room requirements.</p>
+<h2>Three references, three jobs</h2>
+<p><img loading="lazy" alt="Comparison table of FGI, HBN and HTM, and AusHFG: origin, what it covers, what planners take from it" src="images/fgi-htm-aushfg-what-equipment-planners-take-compare.webp" /></p>
+<p><em>A quick comparison. Check the current edition and your contract.</em></p>
+<h2>FGI: minimum requirements</h2>
+<p>The Facility Guidelines Institute released its 2026 editions on 31 August 2026. There are three Codes: hospitals, outpatient settings, and residential care and support settings. The Codes now contain only minimum planning and design requirements and are intended for adoption by authorities. The Handbooks carry the Code text plus explanation, diagrams and tools, and the hospital set includes room checklists.</p>
+<p>For equipment planning, use the Code to test whether a room meets a minimum, and the Handbook to understand why.</p>
+<h2>HBN and HTM: space and engineering</h2>
+<p>In NHS England's library, Health Building Notes give best practice guidance on designing and planning new healthcare buildings and adapting existing ones. Health Technical Memoranda cover the design, installation and operation of specialised building and engineering technology. HTM 00 says they should be read together with the relevant HBNs.</p>
+<p><img loading="lazy" alt="Grid of the HTM series from 00 to 08: principles, decontamination, medical gases, ventilation, water, fire, electrical, environment, specialist services" src="images/fgi-htm-aushfg-what-equipment-planners-take-htm.webp" /></p>
+<p><em>The HTM series as listed in HTM 00.</em></p>
+<p>For an equipment list, this is where many service interfaces are decided: gases, ventilation, electrical supply and decontamination. HTM 00 calls itself best practice advice. An organisation that departs from it should document how the expectations are met by equal or alternative means.</p>
+<h2>AusHFG: rooms you can start from</h2>
+<p>The Australasian Health Facility Guidelines are freely available, maintained by the Australasian Health Infrastructure Alliance and used by project teams in Australia and New Zealand. They have six parts. Part B holds the Health Planning Units for departments and the Standard Components for common rooms, each with a Room Data Sheet and a Room Layout Sheet.</p>
+<p>This is the most direct starting point for room-by-room equipment. Read both sheets together. Health New Zealand, for example, notes that the standard Room Data Sheets do not include ceiling heights, which are on the Room Layout Sheets. It also asks projects to record each departure from the AusHFG example with its date and reason. How AusHFG applies varies by jurisdiction.</p>
+<h2>Combine them without contradictions</h2>
+<p><img loading="lazy" alt="Decision flow: check what is mandatory, choose one primary reference, fill gaps, record departures" src="images/fgi-htm-aushfg-what-equipment-planners-take-flow.webp" /></p>
+<p><em>A simple order of work when several references appear in one brief.</em></p>
+<ol>
+<li><strong>Find what is binding.</strong> Local law, the health authority and the contract come before any international reference.</li>
+<li><strong>Name one primary reference</strong> for room planning.</li>
+<li><strong>Use the others for named gaps,</strong> such as engineering detail, and write down which clause or sheet was used.</li>
+<li><strong>Do not mix room sizes from one source with equipment lists from another</strong> without checking clearances again.</li>
+<li><strong>Keep a departure log</strong> with reason, date and approver.</li>
+<li><strong>Record the edition</strong> of every reference in the brief.</li>
+</ol>
+<h2>Takeaway</h2>
+<p>None of the three is "the standard" everywhere. FGI sets minimums, HBN and HTM pair space guidance with engineering depth, and AusHFG offers room-level starting points. Choose a primary source on purpose, and make every exception visible.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://fgicodes.org/press-release/fgi-launches-2026-fgi-codes-and-handbooks-and-introduces-fgi-onesource/" target="_blank" rel="noopener">FGI: launch of the 2026 Codes and Handbooks</a></li>
+<li><a href="https://www.hfmmagazine.com/transformation-fgi-codes" target="_blank" rel="noopener">HFM Magazine: the transformation of the FGI codes</a></li>
+<li><a href="https://www.england.nhs.uk/estates/health-building-notes/" target="_blank" rel="noopener">NHS England: Health Building Notes</a></li>
+<li><a href="https://www.england.nhs.uk/wp-content/uploads/2021/05/HTM_00.pdf" target="_blank" rel="noopener">NHS England: HTM 00, Policies and principles of healthcare engineering</a></li>
+<li><a href="https://healthfacilityguidelines.com.au/aushfg-parts" target="_blank" rel="noopener">AusHFG: parts of the guideline</a></li>
+<li><a href="https://www.hqsc.govt.nz/assets/Consumer-hub/Consumer-opportunities/AusHFG-Fact-Sheet.pdf" target="_blank" rel="noopener">Health Quality and Safety Commission New Zealand: AusHFG fact sheet</a></li>
+<li><a href="https://tewhatuora.govt.nz/assets/Health-services-and-programmes/Infrastructure-and-Investment/Room-data-sheets.pdf" target="_blank" rel="noopener">Health New Zealand: Room data sheets</a></li>
+</ul>]]></content:encoded></item><item><title>Level of Information Need: Stop Asking for Everything About Every Device</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/level-of-information-need-medical-equipment/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/articles/level-of-information-need-medical-equipment/</guid><pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate><description>ISO 7817-1 asks why information is needed before how much. How to apply level of information need to medical equipment in a healthcare BIM project.</description><category>ISO 19650</category><category>Healthcare BIM</category><category>Medical equipment planning</category><category>BIM standards</category><content:encoded><![CDATA[<p>"Fill in all the parameters for all the equipment." It sounds thorough. In practice it produces hundreds of empty or guessed fields, and nobody can say which ones matter. Level of information need starts from the opposite end: what is this information for?</p>
 <h2>What the standard defines</h2>
 <p>ISO 7817-1:2024 defines level of information need as a framework which defines the extent and granularity of information. It applies across the life cycle of a built asset, and it is linked to the ISO 19650 series.</p>
 <p>UK BIM Framework guidance on ISO 19650, which introduced the idea to many UK teams before ISO 7817-1 was published, puts the practical rule plainly: set the minimum needed for each purpose. Anything beyond that is waste. Asking for too little is also a risk.</p>

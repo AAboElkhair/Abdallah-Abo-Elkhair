@@ -1,6 +1,9 @@
 # Topic log (the weekly job reads this first and appends to it)
 
 ## Published
+- 2026-12-27 · delivery-route-planning-large-medical-equipment · delivery and replacement route checklist (EN + AR; NIH ORF, VA MRI design guide, GE PET/CT PIM and MR750w site data sheet)
+- 2026-12-27 · enisa-cybersecurity-procurement-connected-medical-equipment · ENISA July 2026 hospital cybersecurity procurement guidelines (EN + AR; ENISA PDF, HealthManagement, sbomify)
+- 2026-12-27 · fgi-htm-aushfg-what-equipment-planners-take · comparison of FGI, HBN/HTM and AusHFG (EN + AR; FGI, HFM, NHS England HBN + HTM 00, AusHFG, HQSC, Health NZ)
 - 2026-12-22 · medical-equipment-replacement-planning-criteria · replacement planning criteria and multi-year plan (EN + AR; MHRA 2021, IHS circular 2024, Park et al. 2025)
 - 2026-12-22 · udi-eudamed-medical-equipment-asset-register · UDI and EUDAMED for the equipment asset register (EN + AR; European Commission, DNV, TUV NORD, MDR Art 27, FDA)
 - 2026-12-22 · level-of-information-need-medical-equipment · ISO 7817-1 level of information need for equipment, IDS checking (EN + AR; standard preview only, UK BIM Framework Part D, ITcon 2024)
@@ -24,12 +27,12 @@
 
 ## Idea backlog (verify every fact with sources before writing)
 - Clash coordination: what equipment planners check with MEP teams
-- Reading a healthcare facility guideline (FGI, HTM, AusHFG): what planners take from each
 - Common mistakes in room data sheets and how to avoid them
 - ISO 19650 follow-up: Parts 3 to 5 and CDE states incl. Archive (verify on iso.org / UK BIM Framework current pages)
 - FGI 2026 hospital code: specific new requirements (incident command center, wearable duress alarms), needs fgicodes.org verification
 - COBie vs buildingSMART IDS for checking equipment information requirements
 - MRI follow-up: quench pipe and RF cabin acceptance in more depth (MHRA appendix 1, sections 6.2 to 6.4)
 - HTM 02-01 2026 follow-ups: Part B operational management, decommissioning chapter 16, QC testing chapter 20, Table 1 department provision (read rest of the PDF)
-- Equipment access and delivery routes for large medical equipment (verify sources)
 - Planned preventive maintenance data: what planners should ask for at tender (verify WHO technical series)
+- MDS2 explained: how planners and biomedical teams read a manufacturer security disclosure
+- Room Data Sheet vs Room Layout Sheet ceiling heights and other fields that live in only one of the two

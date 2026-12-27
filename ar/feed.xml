@@ -1,5 +1,117 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/</link><description>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</description><language>ar</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/feed.xml" rel="self" type="application/rss+xml"/><item><title>مستوى الحاجة إلى المعلومات: توقف عن طلب كل شيء عن كل جهاز</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/level-of-information-need-medical-equipment/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/level-of-information-need-medical-equipment/</guid><pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate><description>المعيار ISO 7817-1 يسأل لماذا تحتاج المعلومة قبل أن يسأل كم تحتاج. كيف تطبق مستوى الحاجة إلى المعلومات على المعدات الطبية في مشروع BIM صحي.</description><category>ISO 19650</category><category>BIM للمنشآت الصحية</category><category>تخطيط المعدات الطبية</category><category>معايير BIM</category><content:encoded><![CDATA[<p>"املأ كل الخصائص لكل المعدات". يبدو طلبًا دقيقًا، لكنه ينتج عمليًا مئات الحقول الفارغة أو المخمنة، ولا أحد يستطيع تحديد المهم منها. أما مفهوم Level of information need فيبدأ من الطرف الآخر: لأي غرض هذه المعلومة؟</p>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/</link><description>مقالات عن تخطيط المعدات الطبية | عبدالله أبو الخير</description><language>ar</language><atom:link href="https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/feed.xml" rel="self" type="application/rss+xml"/><item><title>هل سيدخل الجهاز؟ خطط مسار التوصيل قبل أن تخطط الغرفة</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/delivery-route-planning-large-medical-equipment/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/delivery-route-planning-large-medical-equipment/</guid><pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate><description>قد تكون غرفة الأشعة مثالية ولا يمكن الوصول إليها. كيف تراجع الأبواب والممرات والمصاعد وأحمال الأرضيات واستبدال الأجهزة الكبيرة مستقبلًا.</description><category>تخطيط المعدات الطبية</category><category>تخطيط المستشفيات</category><category>التشغيل والاستلام</category><content:encoded><![CDATA[<p>الغرفة معزولة ومغذاة بالكهرباء والتبريد. ثم تصل الشاحنة، فلا يستطيع الـ Gantry تجاوز المنعطف الأخير. مسار التوصيل جزء من متطلبات المساحة للجهاز، ويستحق لوحة خاصة به.</p>
+<h2>تعامل مع المسار كعنصر تصميمي</h2>
+<p>توصي المعاهد الوطنية الأمريكية للصحة (NIH) بتحديد مسار النقل في مرحلة التصميم المفاهيمي، والتأكد من كفاية أبعاده وقدرته على تحمل الأحمال. وتذكر ارتفاعات الأسقف بما فيها البروزات، وعرض الأبواب، وتحمل الأرضيات، وحمولة المصعد وارتفاع الكابينة. كما تطلب إظهار المسار من نقطة التسليم إلى الموقع النهائي على لوحة مستقلة.</p>
+<p><img loading="lazy" alt="مخطط توضيحي لمسار التوصيل من رصيف التحميل إلى غرفة الفحص مع خمس نقاط مراجعة" src="images/delivery-route-planning-large-medical-equipment-route-ar.webp" /></p>
+<p><em>مسار تخطيطي مع المراجعة المطلوبة عند كل نقطة. ليس بمقياس رسم.</em></p>
+<p>تتبع المسار على اللوحات من الشاحنة حتى الموقع النهائي. فكل باب ومنعطف ومنحدر ومصعد وبلاطة قد يكون نقطة توقف.</p>
+<h2>العرض ليس مسألة الباب وحده</h2>
+<p>قد ينجح الباب الضيق، بشرط أن يكون الممر أمامه واسعًا بما يكفي لتدوير الحمل. ويوضح ذلك دليل ما قبل التركيب لأحد أنظمة PET/CT من إحدى الشركات المصنعة: فهو يطلب بابًا واحدًا على الأقل لغرفة الفحص بفتحة صافية عرضها 1,067 mm وارتفاعها 2,032 mm، ويحدد عرض الممر المقابل لكل عرض باب.</p>
+<p><img loading="lazy" alt="رسم بياني: باب 1067 مم يحتاج ممرًا 3048 مم، و1219 يحتاج 2591، و1397 يحتاج 2438، و1829 يحتاج 1803" src="images/delivery-route-planning-large-medical-equipment-widths-ar.webp" /></p>
+<p><em>أرقام من دليل ما قبل التركيب لنظام PET/CT واحد من GE. تختلف الموديلات الأخرى.</em></p>
+<p>كلما زاد عرض الباب أمكن تقليل عرض الممر. ويطلب الدليل نفسه ارتفاعًا خاليًا من العوائق في الممر قدره 2,439 mm، وحماية للأرضيات على طول المسار، وتأكيدًا من المشتري أو مهندسه الإنشائي بأن الأرضيات تتحمل أجزاء النظام.</p>
+<h2>راجع الأحمال على المسار كله</h2>
+<p>الأرضية تحت الموقع النهائي تُصمم عادة للجهاز، أما الممرات المؤدية إليه فقد لا تكون كذلك. في الدليل السابق يبلغ وزن CT gantry على عربات النقل نحو 2,050 kg.</p>
+<p>ويرفع MRI مستوى التحدي. تذكر ورقة تخطيط الموقع لأحد أنظمة 3.0T مغناطيسًا وزنه 7,443 kg، وفتحة موصى بها 2.5 × 2.5 m، وتشترط أن تتحمله الأرضية كحمل متحرك. ويشير دليل تصميم MRI الصادر عن وزارة شؤون المحاربين القدامى الأمريكية (VA) إلى أن معظم معدات MRI أكبر من الأبواب الداخلية، وكثيرًا ما تدخل عبر ألواح جدارية قابلة للفك (knock-out panels) أو فتحات في السقف.</p>
+<p><img loading="lazy" alt="مقارنة بين مثالين: PET/CT gantry ومغناطيس MRI بقوة 3.0T من حيث الوزن والفتحة وطريقة الدخول" src="images/delivery-route-planning-large-medical-equipment-compare-ar.webp" /></p>
+<p><em>مثالان من الشركات المصنعة. استخدم دائمًا ورقة بيانات الموديل الفعلي أو الأسوأ حالة.</em></p>
+<h2>صمم لأسوأ حالة، ثم للاستبدال</h2>
+<p>غالبًا لا يكون المورد معروفًا عند رسم الجدران. وتوصي NIH بتصميم الخلوصات على أساس أسوأ المتطلبات، حتى تستوعب كل الشركات المحددة، لا الموديل المعتمد في التصميم فقط.</p>
+<p>ثم فكر في المستقبل. سيخرج الجهاز من المبنى يومًا ما، ويجب أن يدخل بديله. ويطلب دليل VA من المواقع التي تركب أجهزة 1.5T MRI أن تتوقع استبدالًا أو ترقية مستقبلية. حافظ على إمكانية الوصول إلى اللوح القابل للفك أو الفتحة، وتجنب تمرير خدمات دائمة أو تنسيق موقع أمامها.</p>
+<h2>قائمة مراجعة قصيرة</h2>
+<ul>
+<li>ارسم المسار من الشاحنة إلى الموقع النهائي مع كل الأبعاد.</li>
+<li>سجل أسوأ مقاس ووزن لكل جهاز كبير، شاملًا العربات والتغليف.</li>
+<li>راجع الأبواب والمنعطفات وعوائق السقف والمنحدرات وأبعاد كابينة المصعد وحمولته.</li>
+<li>اطلب من المهندس الإنشائي تأكيد تحمل الأرضيات على طول المسار.</li>
+<li>حدد المسؤول عن الرفع والأوناش وحماية الأرضيات وتصاريح إغلاق الطرق.</li>
+<li>أعد مراجعة المسار عند تغيير الموديل، ثم في الموقع قبل الشحن.</li>
+<li>سجل مسار الاستبدال في وثائق التسليم.</li>
+</ul>
+<h2>الخلاصة</h2>
+<p>لا تكون الغرفة جاهزة إلا إذا استطاع الجهاز الوصول إليها. ارسم المسار مبكرًا، وصممه لأسوأ حالة، وأبقه مفتوحًا للجيل التالي من الأجهزة.</p>
+<h2>المصادر</h2>
+<ul>
+<li><a href="https://orf.od.nih.gov/TechnicalResources/Documents/News%20to%20Use%20PDF%20Files/2018%20NTU/Planning%20for%20Oversized%20Equipment%20-%20December%202018%20News%20to%20Use_508.pdf" target="_blank" rel="noopener">NIH Office of Research Facilities: Planning for Oversized Equipment</a></li>
+<li><a href="https://mriquestions.com/uploads/3/4/5/7/34572113/va_mri_design_guide.pdf" target="_blank" rel="noopener">US Department of Veterans Affairs: MRI Design Guide</a></li>
+<li><a href="https://www.gehealthcare.com/content/dam/gehc/global/support/site-planning/documents/Discovery-MI-Digital-Ready-PET-CT-Pre-Installation-PIM-5746684-1EN-5-ds-en.pdf" target="_blank" rel="noopener">GE HealthCare: PET/CT pre-installation manual (Discovery MI Digital Ready)</a></li>
+<li><a href="https://www.gehealthcare.com/content/dam/gehc/global/support/site-planning/documents/GEHC-SP-MR750W-8-246F-ds-en.pdf" target="_blank" rel="noopener">GE HealthCare: MR750w site planning data sheet</a></li>
+</ul>]]></content:encoded></item><item><title>تشتري أجهزة متصلة؟ ضع الأمن السيبراني في المواصفات</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/enisa-cybersecurity-procurement-connected-medical-equipment/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/enisa-cybersecurity-procurement-connected-medical-equipment/</guid><pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate><description>حدّثت ENISA في يوليو 2026 إرشادات الشراء الخاصة بالأمن السيبراني للمستشفيات. ما الذي ينقله مخطط المعدات إلى المواصفات وبيانات الغرف.</description><category>تخطيط المعدات الطبية</category><category>المشتريات</category><category>الأمن السيبراني</category><content:encoded><![CDATA[<p>يُشترى جهاز الأشعة من أجل جودة الصورة، ثم يعيش سنوات على شبكة المستشفى. فإذا بدأ الحديث عن الأمن عند التركيب، يكون العقد قد وُقّع. اللحظة الأفضل هي كتابة المواصفات.</p>
+<h2>ما الذي تغيّر</h2>
+<p>في يوليو 2026 نشرت ENISA، وكالة الاتحاد الأوروبي للأمن السيبراني، إرشادات محدثة للأمن السيبراني في مشتريات المستشفيات ومقدمي الرعاية الصحية. وهي تبني على إصدار الوكالة لعام 2020، وتأتي ضمن خطة عمل المفوضية الأوروبية للأمن السيبراني الصحي. والأجهزة الطبية أحد أنواع المشتريات التي تغطيها، وأحد السيناريوهات التطبيقية فيها مستشفى يشتري أجهزة أشعة متصلة بالشبكة.</p>
+<p>وهي إرشادات: تنص الوثيقة على أنها لا تفرض بنفسها التزامات تنظيمية، أما الالتزامات الملزمة فمصدرها القوانين، مثل القواعد الوطنية المنفذة لتوجيه NIS2.</p>
+<p><img loading="lazy" alt="رسم للمراحل: التخطيط 6 تدابير، والتوريد 6، والإدارة 5، إضافة إلى 7 تدابير عامة" src="images/enisa-cybersecurity-procurement-connected-medical-equipment-phases-ar.webp" /></p>
+<p><em>التدابير مقسمة إلى ثلاث مراحل للشراء إضافة إلى تدابير عامة.</em></p>
+<h2>Plan: حدد المطلوب قبل الطرح</h2>
+<p>تغطي تدابير التخطيط المخاطر، والمتطلبات القانونية، وسياسة سلسلة الإمداد، وتعريف المتطلبات، وبنود العقد. ونقطتان مهمتان مبكرًا:</p>
+<ul>
+<li>اطلب نموذج <strong>MDS2</strong>، وهو إفصاح المصنّع عن خصائص الأمن في الجهاز الطبي.</li>
+<li>اشترط تحديثات أمنية طوال دورة حياة المنتج، مع خطة لنهاية العمر.</li>
+</ul>
+<h2>Source: قارن بين المتقدمين على أساسه</h2>
+<p>تنقل تدابير التوريد الأمن إلى اختيار المورد والمتطلبات الفنية، ومنها الصيانة الآمنة عن بعد والشفافية بشأن البرمجيات والـ firmware من أطراف ثالثة.</p>
+<p><img loading="lazy" alt="جدول يربط ستة طلبات شراء بتدبير ENISA والوثيقة التخطيطية التي يمكن أن تحملها" src="images/enisa-cybersecurity-procurement-connected-medical-equipment-asks-ar.webp" /></p>
+<p><em>مراجع التدابير من ENISA، وعمود "أين يُسجل" اقتراح.</em></p>
+<h2>الشبكة من متطلبات الغرفة</h2>
+<p>ضمن التدابير العامة تطلب ENISA من المستشفيات عزل شبكات الأجهزة الطبية أو وضعها على قطاعات (segments) مخصصة، واستبدال كلمات المرور الافتراضية للموردين، وضبط وتسجيل الوصول عن بعد للصيانة، مثلًا عبر VPN مع مصادقة متعددة العوامل، بجلسات محددة المدة بدلًا من الحسابات الدائمة.</p>
+<p><img loading="lazy" alt="مخطط: الأجهزة الطبية على قطاع شبكة مخصص منفصل عن الشبكات العامة، مع وصول للمورد محدد المدة ومسجل" src="images/enisa-cybersecurity-procurement-connected-medical-equipment-network-ar.webp" /></p>
+<p><em>صورة مبسطة. التصميم الفعلي مسؤولية فريق IT والأمن في المستشفى.</em></p>
+<p>بالنسبة للمخطط، تتحول "نقطة البيانات" إلى أسئلة محددة: على أي قطاع شبكة سيعمل الجهاز؟ هل يحتاج المورد إلى وصول عن بعد؟ ومن يوافق عليه؟ ويمكن تسجيل الإجابات في Room Data Sheets بجوار الكهرباء والغازات الطبية، حتى لا يبدأ تصميم IT من التخمين.</p>
+<h2>Manage: العمل بعد التسليم</h2>
+<p>تغطي المجموعة الأخيرة إدارة الثغرات والتحديثات، والصيانة، ومراقبة الحوادث، والتحسين المستمر، والتخلص الآمن. وتتوقع ENISA سجل أصول محدثًا يشمل المشتريات الجديدة، ومحو بيانات المرضى من الأجهزة المستبعدة. وسجل المعدات الذي يسجل البرمجيات وهوية الشبكة وتواريخ الدعم يمنح هذا العمل نقطة بداية.</p>
+<h2>ماذا تفعل في الحزمة القادمة</h2>
+<ol>
+<li>حدد كل بند يتصل بشبكة أو يخزن بيانات مرضى.</li>
+<li>أضف ملحقًا أمنيًا إلى مواصفاته، متفقًا عليه مع IT والهندسة الطبية.</li>
+<li>اطلب MDS2 ومدة الدعم الأمني المعلنة مع العرض.</li>
+<li>سجل احتياجات الشبكة والوصول عن بعد في بيانات الغرف والمعدات.</li>
+<li>سلّم المعلومات إلى سجل الأصول، لا إلى مجلد ملفات PDF.</li>
+</ol>
+<h2>الخلاصة</h2>
+<p>أصبح الأمن السيبراني سؤالًا من أسئلة الشراء، لا من أسئلة IT فقط. لا يصمم مخطط المعدات الشبكة وحده، لكنه يستطيع أن يضمن وصول الأسئلة الصحيحة إلى الموردين بينما لا تزال الإجابات قادرة على تغيير الاختيار.</p>
+<h2>المصادر</h2>
+<ul>
+<li><a href="https://www.enisa.europa.eu/sites/default/files/2026-07/Procurement%20guidelines%20for%20the%20cybersecurity%20of%20hospitals%20and%20healthcare%20providers.pdf" target="_blank" rel="noopener">ENISA: Procurement guidelines for the cybersecurity of hospitals and healthcare providers, July 2026</a></li>
+<li><a href="https://healthmanagement.org/c/hospital/news/cybersecurity-embedded-across-healthcare-procurement" target="_blank" rel="noopener">HealthManagement.org: Cybersecurity embedded across healthcare procurement</a></li>
+<li><a href="https://sbomify.com/2026/07/23/enisa-healthcare-procurement-guidelines/" target="_blank" rel="noopener">sbomify: ENISA healthcare procurement guidelines</a></li>
+</ul>]]></content:encoded></item><item><title>FGI أم HTM أم AusHFG؟ ماذا يقدم كل منها لمخطط المعدات</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/fgi-htm-aushfg-what-equipment-planners-take/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/fgi-htm-aushfg-what-equipment-planners-take/</guid><pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate><description>ثلاثة مراجع شائعة للمنشآت الصحية لكل منها وظيفة مختلفة. ماذا يحتوي كل منها، وما مدى إلزامه، وكيف تجمع بينها دون تعارض.</description><category>معايير المنشآت الصحية</category><category>تخطيط المستشفيات</category><category>تخطيط المعدات الطبية</category><content:encoded><![CDATA[<p>"صمم وفق المعايير العالمية". عبارة تظهر في كثير من وثائق المتطلبات ولا تجيب عن شيء. فمراجع FGI، وسلسلتا HBN وHTM البريطانيتان، وAusHFG مبنية بطرق مختلفة. ومعرفة وظيفة كل منها توفر أسابيع من الجدل حول متطلبات الغرف.</p>
+<h2>ثلاثة مراجع، ثلاث وظائف</h2>
+<p><img loading="lazy" alt="جدول مقارنة بين FGI وHBN/HTM وAusHFG: الجهة، وما يغطيه، وما يأخذه المخطط منه" src="images/fgi-htm-aushfg-what-equipment-planners-take-compare-ar.webp" /></p>
+<p><em>مقارنة سريعة. راجع الإصدار الحالي وعقدك.</em></p>
+<h2>FGI: الحد الأدنى من المتطلبات</h2>
+<p>أصدر Facility Guidelines Institute إصدارات 2026 في 31 أغسطس 2026. وهناك ثلاثة Codes: للمستشفيات، ومنشآت العيادات الخارجية، ومنشآت الرعاية السكنية والدعم. وأصبحت الـ Codes تقتصر على الحد الأدنى من متطلبات التخطيط والتصميم، وهي معدة لتعتمدها الجهات المختصة. أما الـ Handbooks فتضم نص الـ Code مع الشرح والرسومات والأدوات، وتشمل مجموعة المستشفيات قوائم مراجعة للغرف.</p>
+<p>في تخطيط المعدات، استخدم الـ Code لاختبار تحقيق الغرفة للحد الأدنى، والـ Handbook لفهم السبب.</p>
+<h2>HBN وHTM: المساحة والهندسة</h2>
+<p>في مكتبة NHS England، تقدم Health Building Notes إرشادات أفضل الممارسات لتصميم وتخطيط المباني الصحية الجديدة وتطوير القائمة. وتغطي Health Technical Memoranda تصميم وتركيب وتشغيل التقنيات الهندسية المتخصصة للمباني. وينص HTM 00 على قراءتها مع أجزاء HBN ذات الصلة.</p>
+<p><img loading="lazy" alt="شبكة لسلسلة HTM من 00 إلى 08: المبادئ، والتعقيم، والغازات الطبية، والتهوية، والمياه، والحريق، والكهرباء، والبيئة، والخدمات المتخصصة" src="images/fgi-htm-aushfg-what-equipment-planners-take-htm-ar.webp" /></p>
+<p><em>سلسلة HTM كما وردت في HTM 00.</em></p>
+<p>بالنسبة لقائمة المعدات، هنا تتحدد كثير من نقاط الربط بالخدمات: الغازات، والتهوية، والتغذية الكهربائية، وإزالة التلوث. ويصف HTM 00 نفسه بأنه نصيحة وفق أفضل الممارسات. والجهة التي تخرج عنه عليها توثيق كيف تحقق المتوقع بوسائل مكافئة أو بديلة.</p>
+<h2>AusHFG: غرف تبدأ منها</h2>
+<p>إرشادات Australasian Health Facility Guidelines متاحة مجانًا، ويشرف عليها Australasian Health Infrastructure Alliance، وتستخدمها فرق المشاريع في أستراليا ونيوزيلندا. وتتكون من ستة أجزاء. ويضم الجزء B وحدات التخطيط (Health Planning Units) للأقسام، والمكونات القياسية (Standard Components) للغرف الشائعة، ولكل منها Room Data Sheet وRoom Layout Sheet.</p>
+<p>وهي أقرب نقطة بداية مباشرة لمعدات كل غرفة. اقرأ الورقتين معًا. فمثلًا تشير Health New Zealand إلى أن Room Data Sheets القياسية لا تتضمن ارتفاعات الأسقف، وأنها موجودة في Room Layout Sheets. وتطلب أيضًا من المشاريع تسجيل كل خروج عن نموذج AusHFG مع تاريخه وسببه. ويختلف تطبيق AusHFG من ولاية قضائية إلى أخرى.</p>
+<h2>اجمع بينها دون تعارض</h2>
+<p><img loading="lazy" alt="مسار قرار: تحقق من الإلزامي، واختر مرجعًا أساسيًا، واملأ الفجوات، وسجل الخروج عن المرجع" src="images/fgi-htm-aushfg-what-equipment-planners-take-flow-ar.webp" /></p>
+<p><em>ترتيب عمل بسيط عندما يظهر أكثر من مرجع في وثيقة واحدة.</em></p>
+<ol>
+<li><strong>حدد الملزم.</strong> القانون المحلي والسلطة الصحية والعقد قبل أي مرجع دولي.</li>
+<li><strong>سمّ مرجعًا أساسيًا واحدًا</strong> لتخطيط الغرف.</li>
+<li><strong>استخدم الباقي لفجوات محددة،</strong> مثل التفاصيل الهندسية، ودوّن البند أو الورقة المستخدمة.</li>
+<li><strong>لا تخلط مساحات غرف من مصدر بقوائم معدات من آخر</strong> دون إعادة مراجعة الخلوصات.</li>
+<li><strong>احتفظ بسجل للخروج عن المرجع</strong> بالسبب والتاريخ والمعتمد.</li>
+<li><strong>سجل إصدار</strong> كل مرجع في وثيقة المتطلبات.</li>
+</ol>
+<h2>الخلاصة</h2>
+<p>لا يُعد أي من الثلاثة "المعيار" في كل مكان. FGI يضع الحدود الدنيا، وHBN وHTM يجمعان إرشادات المساحة مع العمق الهندسي، وAusHFG يقدم نقاط بداية على مستوى الغرفة. اختر مرجعك الأساسي عن قصد، واجعل كل استثناء مرئيًا.</p>
+<h2>المصادر</h2>
+<ul>
+<li><a href="https://fgicodes.org/press-release/fgi-launches-2026-fgi-codes-and-handbooks-and-introduces-fgi-onesource/" target="_blank" rel="noopener">FGI: إطلاق Codes وHandbooks لعام 2026</a></li>
+<li><a href="https://www.hfmmagazine.com/transformation-fgi-codes" target="_blank" rel="noopener">HFM Magazine: the transformation of the FGI codes</a></li>
+<li><a href="https://www.england.nhs.uk/estates/health-building-notes/" target="_blank" rel="noopener">NHS England: Health Building Notes</a></li>
+<li><a href="https://www.england.nhs.uk/wp-content/uploads/2021/05/HTM_00.pdf" target="_blank" rel="noopener">NHS England: HTM 00, Policies and principles of healthcare engineering</a></li>
+<li><a href="https://healthfacilityguidelines.com.au/aushfg-parts" target="_blank" rel="noopener">AusHFG: parts of the guideline</a></li>
+<li><a href="https://www.hqsc.govt.nz/assets/Consumer-hub/Consumer-opportunities/AusHFG-Fact-Sheet.pdf" target="_blank" rel="noopener">Health Quality and Safety Commission New Zealand: AusHFG fact sheet</a></li>
+<li><a href="https://tewhatuora.govt.nz/assets/Health-services-and-programmes/Infrastructure-and-Investment/Room-data-sheets.pdf" target="_blank" rel="noopener">Health New Zealand: Room data sheets</a></li>
+</ul>]]></content:encoded></item><item><title>مستوى الحاجة إلى المعلومات: توقف عن طلب كل شيء عن كل جهاز</title><link>https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/level-of-information-need-medical-equipment/</link><guid isPermaLink="true">https://aaboelkhair.github.io/Abdallah-Abo-Elkhair/ar/articles/level-of-information-need-medical-equipment/</guid><pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate><description>المعيار ISO 7817-1 يسأل لماذا تحتاج المعلومة قبل أن يسأل كم تحتاج. كيف تطبق مستوى الحاجة إلى المعلومات على المعدات الطبية في مشروع BIM صحي.</description><category>ISO 19650</category><category>BIM للمنشآت الصحية</category><category>تخطيط المعدات الطبية</category><category>معايير BIM</category><content:encoded><![CDATA[<p>"املأ كل الخصائص لكل المعدات". يبدو طلبًا دقيقًا، لكنه ينتج عمليًا مئات الحقول الفارغة أو المخمنة، ولا أحد يستطيع تحديد المهم منها. أما مفهوم Level of information need فيبدأ من الطرف الآخر: لأي غرض هذه المعلومة؟</p>
 <h2>ما الذي يعرّفه المعيار</h2>
 <p>يعرّف المعيار ISO 7817-1:2024 مستوى الحاجة إلى المعلومات بأنه إطار يحدد مدى المعلومات ودرجة تفصيلها. وهو ينطبق على دورة حياة الأصل المبني كلها، ومرتبط بسلسلة ISO 19650.</p>
 <p>ويلخص دليل UK BIM Framework الخاص بـ ISO 19650، الصادر قبل نشر ISO 7817-1، القاعدة العملية بوضوح: حدد الحد الأدنى اللازم لكل غرض، وما زاد على ذلك هدر. كما أن طلب أقل مما يلزم خطر أيضًا.</p>
